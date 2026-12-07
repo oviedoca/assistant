@@ -1,0 +1,617 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "link": "https://arxiv.org/abs/2612.07985v1",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti",
+      "published": "2026-12-04T18:59:58Z",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "link": "https://arxiv.org/abs/2612.07984v1",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinat",
+      "published": "2026-12-04T18:59:56Z",
+      "authors": [
+        "George Stoica",
+        "Yashas Samaga",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Judy Hoffman"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "link": "https://arxiv.org/abs/2612.07983v1",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
+      "published": "2026-12-04T18:59:52Z",
+      "authors": [
+        "Jaehyeok Kim",
+        "Dan Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+      "link": "https://arxiv.org/abs/2612.07982v1",
+      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples ",
+      "published": "2026-12-04T18:59:47Z",
+      "authors": [
+        "Mary Gerhardinger",
+        "Tanvi Karwal",
+        "Justin Khoury",
+        "Meng-Xiang Lin",
+        "Jeremy Sakstein"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "link": "https://arxiv.org/abs/2612.07981v1",
+      "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded s",
+      "published": "2026-12-04T18:59:46Z",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "link": "https://arxiv.org/abs/2612.07980v1",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+      "published": "2026-12-04T18:59:39Z",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+      "link": "https://arxiv.org/abs/2612.07979v1",
+      "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised",
+      "published": "2026-12-04T18:59:38Z",
+      "authors": [
+        "Roopshree Banchode",
+        "Swayam Mohta",
+        "Raghunathan Ramakrishnan",
+        "Shampa Raghunathan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "link": "https://arxiv.org/abs/2612.07976v1",
+      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from genera",
+      "published": "2026-12-04T18:59:07Z",
+      "authors": [
+        "Alican Karaomer",
+        "Yordanka Velikova",
+        "Liming Kuang",
+        "Luca Collorone",
+        "Sarah Parisot"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
+      "link": "https://arxiv.org/abs/2612.07973v1",
+      "summary": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and additional Coulomb-like interactions. The model is a many-body system that has only linear time-dependent or constant parameters in all $N$ commuting Hamiltonians.",
+      "published": "2026-12-04T18:57:26Z",
+      "authors": [
+        "Bhavay Tyagi",
+        "Nikolai A. Sinitsyn"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
+      "link": "https://arxiv.org/abs/2612.07971v1",
+      "summary": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-consistently providing the melt fraction, superadiabaticity, and melt-solid density contrast at every time step. The results highlight gravitational instability within the growing mushy layer as the leadi",
+      "published": "2026-12-04T18:56:59Z",
+      "authors": [
+        "Yoshinori Miyazaki"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Simple World Action Model",
+      "link": "https://arxiv.org/abs/2612.07966v1",
+      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fas",
+      "published": "2026-12-04T18:55:57Z",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+      "link": "https://arxiv.org/abs/2612.07965v1",
+      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectru",
+      "published": "2026-12-04T18:55:48Z",
+      "authors": [
+        "Myron Theocharakis",
+        "Hannah Lange",
+        "Tizian Blatz",
+        "Annabelle Bohrdt"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The 1:2:3 scaling relation for SOS level lines",
+      "link": "https://arxiv.org/abs/2612.07964v1",
+      "summary": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The macroscopic geometry of the surface is described by $\\asymp \\log L$-many nested level lines, whose joint scaling limit features four flat facets and non-Gaussian fluctuations from these flat facets. We prove that the fluctuations of the level lines of the SOS model from their flat fa",
+      "published": "2026-12-04T18:54:52Z",
+      "authors": [
+        "Joseph Chen",
+        "Milind Hegde",
+        "Yujin H. Kim",
+        "Christian Serio"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
+      "link": "https://arxiv.org/abs/2612.07962v1",
+      "summary": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical influence of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR and submillimeter wavelengths, the JWST now allows high-contrast imaging in the mid-IR providing new insights into these systems with potentially better sensitivity to cool planets. In this paper, we present new coronagraphic observations of HD 181327 obtained with the MIRI onbo",
+      "published": "2026-12-04T18:53:41Z",
+      "authors": [
+        "Margot Courtoux",
+        "Anthony Boccaletti",
+        "Eric Pantin",
+        "Clément Perrot",
+        "Daniel Rouan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Tensor diagrams and Ward identities in unitary matrix models",
+      "link": "https://arxiv.org/abs/2612.07961v1",
+      "summary": "We present a detailed study of correlation functions in unitary matrix models with Itzykson-Zuber (IZ) and Brezin-Gross-Witten (BGW) measures. We explore several approaches, ranging from explicit and Monte Carlo integration to character expansions. Particular attention is paid to Ward identities in the IZ model, with a brief discussion of their relation to Virasoro constraints. We relate IZ and BGW correlators through Gaussian integration. We also investigate the role of Cherednik operators in t",
+      "published": "2026-12-04T18:53:32Z",
+      "authors": [
+        "Alexei Morozov",
+        "Hasib Sifat"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+      "link": "https://arxiv.org/abs/2612.07960v1",
+      "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal, a Python docking eng",
+      "published": "2026-12-04T18:51:28Z",
+      "authors": [
+        "AkshatKumar Nigam",
+        "Jeffry Setiadi",
+        "Christoph Gorgulla"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Astrometric binary orbits of blue straggler stars from Gaia Data Release 4",
+      "link": "https://arxiv.org/abs/2612.07958v1",
+      "summary": "Context. Blue straggler stars (BSSs) occur above the main-sequence turn-off of their parent stellar populations and are generally understood to be products of binary interactions or stellar mergers. Whether they are in a binary orbit and the properties of the orbit provide important constraints on their progenitor history. However, few orbital properties of BSSs are available. Aims. We aim to construct a catalogue of BSSs in binary orbits using Gaia Data Release 4 (DR4) astrometry, followed by t",
+      "published": "2026-12-04T18:48:19Z",
+      "authors": [
+        "Haotian Wang",
+        "Kunal Deshmukh",
+        "Dario J. Fritzewski",
+        "Jasmine Vrancken",
+        "Hugues Sana"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Symmetry Reduction for Concurrent Stochastic Games",
+      "link": "https://arxiv.org/abs/2612.07957v1",
+      "summary": "In concurrent stochastic games (CSGs), the number of joint actions that need to be constructed can be exponential in the number of players. This can make the verification of a model computationally expensive even in the case where it has relatively few states. In this paper we focus on the cases where some of the players are symmetric, and show how to construct representative joint actions directly, without enumerating all their permutations. We refer to this construction as action orbit reducti",
+      "published": "2026-12-04T18:48:05Z",
+      "authors": [
+        "Alexandros Evangelidis",
+        "David Parker"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The first-order $\\mathcal{E}$-model for auxiliary field sigma models",
+      "link": "https://arxiv.org/abs/2612.07948v1",
+      "summary": "We construct the first-order auxiliary field $\\mathcal{E}$-model as a unifying framework for a large class of auxiliary field sigma models. The auxiliary field sigma models generalise the $\\mathrm{T\\bar{T}}$ deformation by coupling to an auxiliary Lie-algebra valued vector field $v_\\pm$ and introducing a function $E(v_\\pm)$ encoding the deformation. As for its standard counterpart, the auxiliary field $\\mathcal{E}$-model is defined on a Drinfel'd double target space, with the vector $v_\\pm$ now ",
+      "published": "2026-12-04T18:42:46Z",
+      "authors": [
+        "Nicola Baglioni",
+        "Ben Hoare",
+        "Parita Shah"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow",
+      "link": "https://arxiv.org/abs/2612.07947v1",
+      "summary": "Can a velocity field built from vortical elements reproduce the mean profile and drag of turbulent plane Couette flow? The plates have separation H and relative speed U. With fluid kinematic viscosity nu, the Reynolds number is Re = (U H)/nu. Four hairpin-shaped elements and a wavy spanwise tube form a divergence-free disturbance with adjustable strengths and geometry. For each initial arrangement, the unsteady incompressible Navier-Stokes equations advance the three-dimensional velocity subject",
+      "published": "2026-12-04T18:42:42Z",
+      "authors": [
+        "Tsung-Chow Su"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "link": "https://arxiv.org/abs/2612.07943v1",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardize",
+      "published": "2026-12-04T18:41:24Z",
+      "authors": [
+        "Raphaël Couronné",
+        "Nicolas Berkouk",
+        "Benoît Marion",
+        "Javier Rojas Balderrama",
+        "Aurélien Bellet"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "link": "https://arxiv.org/abs/2612.07941v1",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predict",
+      "published": "2026-12-04T18:41:07Z",
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "Ying Wang",
+        "Gaoyue Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Search for Invisible Decay Modes of Nuclear Excited States with BeEST",
+      "link": "https://arxiv.org/abs/2612.07940v1",
+      "summary": "We present a search for neutral, massive particles that may be emitted in a small fraction of nuclear de-excitations through an analysis of the nuclear recoil spectrum in data taken during Phase-III of the BeEST experiment. Such massive particles would impart a nuclear recoil momentum that differs from emission of a massless photon during the de-excitation of the 477.6 keV excited state of $^7$Li, which is populated by approximately 10% of electron capture decays of $^7$Be in BeEST. Analysis of ",
+      "published": "2026-12-04T18:39:55Z",
+      "authors": [
+        "Sierra Wilde",
+        "Connor Bray",
+        "Inwook Kim",
+        "Andrew Marino",
+        "David C. Moore"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+      "link": "https://arxiv.org/abs/2612.07939v1",
+      "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and",
+      "published": "2026-12-04T18:39:07Z",
+      "authors": [
+        "Ibrahim Ibrahim",
+        "Wilm Decré",
+        "Jan Swevers"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
+      "link": "https://arxiv.org/abs/2612.07937v1",
+      "summary": "In large heterogeneous multi-agent systems, task allocation becomes a critical problem that involves agent--task fit and task interactions, but the orchestrator's internal representation may be different from the real allocation objective. We ask in which cases assignment-derived adaptation can improve allocation quality compared to a static energy-based formulation and study one specific mechanism which keeps a representation of the environment, updates it and applies two different solvers. Our",
+      "published": "2026-12-04T18:37:36Z",
+      "authors": [
+        "Julius Vetter"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "link": "https://arxiv.org/abs/2612.07933v1",
+      "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretrain",
+      "published": "2026-12-04T18:34:30Z",
+      "authors": [
+        "Han Liu",
+        "Bogdan Georgescu",
+        "Pranjal Sahu",
+        "Michael Baumgartner",
+        "Ramona Muecke"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Two-field solitons as an analogue of Karch-Randall de Sitter branes",
+      "link": "https://arxiv.org/abs/2612.07932v1",
+      "summary": "We show that BPS solutions of a two-field model with $Z_2\\times Z_2$ symmetry provide an exact analogue of a de Sitter brane in four dimensions. On the outer branch of the first-order equations, bounded by a boundary that plays the role of the brane, the fluctuation problem of the second field coincides with the graviton problem of the Karch-Randall brane in $AdS_4$. The brane tension is set by the boundary value of the first field, and its ratio to the critical value is the Lorentz factor of th",
+      "published": "2026-12-04T18:33:42Z",
+      "authors": [
+        "F. A. Brito",
+        "M. L. F. Freire"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The number of labeled partial orders and topologies on 20 points",
+      "link": "https://arxiv.org/abs/2612.07927v1",
+      "summary": "The number of labeled partial orders, or equivalently labeled $T_0$ topologies, on a set of twenty points is $P(20)=2318349898859360533546006682188851320190219$. The Stirling transform gives $T(20)=2444993644239788020763559347254270305422234$ labeled topologies in all. Our previous computation for nineteen points already supplied all but one term in the Erné-Stege formula for $P(20)$. The missing term, $G(17,3)$, counts the ways to choose a partially ordered set (poset) on seventeen labeled poin",
+      "published": "2026-12-04T18:31:50Z",
+      "authors": [
+        "Rafael Ayala"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "link": "https://arxiv.org/abs/2612.07926v1",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
+      "published": "2026-12-04T18:31:24Z",
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "Yongxin Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+      "link": "https://arxiv.org/abs/2612.07925v1",
+      "summary": "We present proLearner, a safe reinforcement learning framework that conducts stunt-level vehicle control the way a professional driver practices: from coach instructions, inside a near-optimal safe action band, through structured phases. We cast the vehicle control problem as a constrained Markov decision process (CMDP) and solve it with a maximum-entropy Soft Actor-Critic (SAC) policy. The SAC support is restricted by coach instructions, and we chain independently specified phase environments w",
+      "published": "2026-12-04T18:29:34Z",
+      "authors": [
+        "Aliasghar Arab",
+        "Mohammad Rahimi Goloujeh",
+        "Kiruthiga Shekar",
+        "Jingang Yi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+      "link": "https://arxiv.org/abs/2612.07924v1",
+      "summary": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructi",
+      "published": "2026-12-04T18:29:22Z",
+      "authors": [
+        "Pierre Cagne"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "link": "https://arxiv.org/abs/2612.07921v1",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to re",
+      "published": "2026-12-04T18:24:57Z",
+      "authors": [
+        "Amartya Hatua"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+      "link": "https://arxiv.org/abs/2612.07918v1",
+      "summary": "Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity. As such these methods underperform when scenes rapidly change in the face of sudden camera motion, motion blur, or occlusion. In this paper, we introduce a",
+      "published": "2026-12-04T18:20:17Z",
+      "authors": [
+        "Aarush Umap",
+        "Bharath Hariharan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Quantum probabilities as a race of burning fuses",
+      "link": "https://arxiv.org/abs/2612.07917v1",
+      "summary": "In quantum mechanics, the outcome of a measurement can in general only be predicted in probability, by means of the Born rule. We present a simple model of how such probabilities can arise. A measurement with N possible outcomes is pictured as a race between N fuses, lit at the same instant, the outcome being the one whose fuse burns out first. For a given measurement, the speeds at which the fuses burn are fixed by the state of the measured entity, and are numerically equal to the Born probabil",
+      "published": "2026-12-04T18:19:21Z",
+      "authors": [
+        "Massimiliano Sassoli de Bianchi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SDFer: A Feed Forward Signed Distance Function Model",
+      "link": "https://arxiv.org/abs/2612.07916v1",
+      "summary": "Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each point in space to its distance to the nearest surface. Existing methods to construct an SDF are either optimization-based, requiring minutes per surface to converge to an accurate representation, or single-image feed-forward models that generate point clouds, NeRFs, or meshes, which must be post-process",
+      "published": "2026-12-04T18:19:12Z",
+      "authors": [
+        "Vikram Anantha",
+        "Seth Isaacson",
+        "Ram Vasudevan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Mutual Orbital Inclinations between Cold Jupiters and Inner Super-Earths from Gaia DR4",
+      "link": "https://arxiv.org/abs/2612.07913v1",
+      "summary": "We study 13 systems with short-period transiting super-Earths ($R_{\\rm p}<4\\,R_\\oplus$, $P_{\\rm in}<30\\,\\mathrm{days}$) and outer companions ($P_{\\rm out}=1.4$-$6.3\\,\\mathrm{yr}$) reported in Gaia Data Release 4, at least 10 of which are likely giant planets based on estimated masses $<13\\,M_\\mathrm{Jup}$. Gaia astrometry constrains each outer-orbit inclination, allowing us to infer the distribution of mutual inclinations between the outer and nearly edge-on inner orbits. We model this distribut",
+      "published": "2026-12-04T18:18:12Z",
+      "authors": [
+        "Kento Masuda"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming",
+      "link": "https://arxiv.org/abs/2612.07912v1",
+      "summary": "Integrated sensing and communication (ISAC) has emerged as a key enabling technology for future 6G networks. However, despite significant progress in ISAC system design, the robustness of the sensing function under malicious interference remains largely unexplored. This paper proposes a jamming-aware multistatic ISAC framework equipped with movable antennas (MAs) to enhance sensing performance under sensing-directed jamming attacks. A multi-antenna transmitting base station, equipped with MAs, s",
+      "published": "2026-12-04T18:17:50Z",
+      "authors": [
+        "Aya El Bokhary",
+        "Ali Amhaz",
+        "Sanaa Sharafeddine",
+        "Chadi Assi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Complexity Trichotomy for Distributed Testing of Minor-Closed Properties in Bounded-Degree Networks",
+      "link": "https://arxiv.org/abs/2612.07910v1",
+      "summary": "We study distributed property testing of minor-closed graph properties in the $\\textsf{CONGEST}$ model on bounded-degree networks. Minor-closed properties capture many fundamental graph classes, including planar graphs, series-parallel graphs, and bounded-treewidth graphs. Given a parameter $ε\\in (0,1)$ and a minor-closed property $\\mathcal{P}$, the goal is to accept every graph $G \\in \\mathcal{P}$ (all vertices output \\textsf{accept}) and to reject any graph that is $ε$-far from $\\mathcal{P}$ (",
+      "published": "2026-12-04T18:14:45Z",
+      "authors": [
+        "Yi-Jun Chang",
+        "Yi-Xuan Lee"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Gaia Data Release 4: monitoring the Basic Angle",
+      "link": "https://arxiv.org/abs/2612.07907v1",
+      "summary": "Context. Gaia uses two telescopes separated by the Basic Angle to provide absolute astrometry. Any variation has to be known at the microarcsec level and is measured by the Basic Angle Monitor (BAM). Data Release 4 provides BAM level 0 raw data covering the nominal mission.   Aims. First, present the BAM data. Second, explain how to generate level 1 products after doing: CCD reduction, cosmic ray filtering, fringe fitting using forward modeling and cross-correlation. Third, discuss the Basic Ang",
+      "published": "2026-12-04T18:10:50Z",
+      "authors": [
+        "A. Mora",
+        "Z. Balog",
+        "M. Altmann",
+        "M. Biermann",
+        "U. Bastian"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+      "link": "https://arxiv.org/abs/2612.07906v1",
+      "summary": "Long-horizon robotic manipulation requires consistent event intent across action chunks and control that responds to changes in execution tempo. Semantic events and action chunks operate at different timescales: one event can span multiple chunks, while the response to recent commands varies with interaction state. We introduce TempoLAM, an event-guided manipulation framework that combines stable event content with adaptive temporal conditioning. A causal Event Content Encoder (ECE) uses current",
+      "published": "2026-12-04T18:10:48Z",
+      "authors": [
+        "Ziheng Xu",
+        "Huaidong Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Neural Quantum States for Scalar Lattice Field Theories",
+      "link": "https://arxiv.org/abs/2612.07905v1",
+      "summary": "Lattice field theory allows for systematically improvable nonperturbative calculations in quantum field theories. However, its standard formulation as a Euclidean path integral suffers from a sign problem for real-time evolution and at nonzero baryon density. A Hamiltonian formulation with neural quantum states offers a way around this limitation, and we explore it here for a real scalar lattice field theory in $1+1$ dimensions with no, weak, and strong self-interaction. We first determine the l",
+      "published": "2026-12-04T18:10:17Z",
+      "authors": [
+        "Daniel Knüttel",
+        "Christoph Lehner",
+        "Simon Pfahler",
+        "Tilo Wettig"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Orbital Rashba-Edelstein effect in helical chains: Geometry and orbital hybridization",
+      "link": "https://arxiv.org/abs/2612.07903v1",
+      "summary": "Chiral geometry can produce a current-induced orbital polarization even in the absence of spin-orbit coupling. We investigate how geometry and orbital hybridization control this response through the orbital Rashba-Edelstein effect in helical chains. Using an $sp^3$ tight-binding model and semiclassical transport theory, we calculate the induced atomic orbital angular momentum and its relation to the electrical current. The orbital polarization reverses with the handedness of the helix, whereas t",
+      "published": "2026-12-04T18:09:53Z",
+      "authors": [
+        "Raymond J. Valencia",
+        "Kevin J. U. Vidarte",
+        "Tatiana G. Rappoport"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "link": "https://arxiv.org/abs/2612.07902v1",
+      "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token se",
+      "published": "2026-12-04T18:09:30Z",
+      "authors": [
+        "Hakbeom Jang",
+        "Inho Song",
+        "Younghun Min",
+        "Junki Park",
+        "Hoshik Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+      "link": "https://arxiv.org/abs/2612.07901v1",
+      "summary": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from $K$ VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or ma",
+      "published": "2026-12-04T18:07:22Z",
+      "authors": [
+        "Davide Fiorentini",
+        "Saptarshi Neil Sinha",
+        "Subhankar Roy"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
+      "link": "https://arxiv.org/abs/2612.07899v1",
+      "summary": "Superconducting nanowire single-photon detectors (SNSPDs) offer near-unity system detection efficiency, nanosecond reset times, picosecond timing jitter, and ultralow dark-count rates, but their few-kelvin operation demands cryogenics that dominate system size, weight, and power. Higher-transition-temperature superconductors could relax this requirement. Here, we demonstrate fast photodetection above liquid-helium temperature in an exfoliated, hexagonal boron nitride (hBN)-encapsulated microbrid",
+      "published": "2026-12-04T18:04:34Z",
+      "authors": [
+        "Aswini K. Pattanayak",
+        "Jagi Rout",
+        "Ethan G. Arnault",
+        "Sathwik Bharadwaj",
+        "Pankaj K. Jha"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "link": "https://arxiv.org/abs/2612.07896v1",
+      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on t",
+      "published": "2026-12-04T18:02:32Z",
+      "authors": [
+        "Amartya Hatua",
+        "Ashley Nicole Babjac",
+        "Adrienne Hoarfrost"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Strong converse for visible ensemble-source quantum state redistribution",
+      "link": "https://arxiv.org/abs/2612.07895v1",
+      "summary": "Strong converse is a remarkable phenomenon in information theory: the accuracy of an information-processing task drops abruptly to zero once one attempts to operate beyond the threshold at which faithful execution is possible. In this work, we investigate the strong converse property for visible ensemble-source quantum state redistribution. In this task, the sender attempts to transmit a quantum system to the receiver while maintaining correlations among quantum systems held by the sender, the r",
+      "published": "2026-12-04T18:02:03Z",
+      "authors": [
+        "Kohdai Kuroiwa"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "link": "https://arxiv.org/abs/2612.07894v1",
+      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction",
+      "published": "2026-12-04T18:01:50Z",
+      "authors": [
+        "Jungwon Choi",
+        "Juho Lee"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps",
+      "link": "https://arxiv.org/abs/2612.07893v1",
+      "summary": "We study the stability of steady states of a drift-diffusion-Poisson model for electrical discharge in MEMS micro-gaps, with Townsend ionisation and attachment. For steady states with bounded densities and field, small $L^2$ perturbations decay exponentially whenever an explicit number $Θ$ of the steady state and the physical constants is less than one; the criterion improves below the critical field, where ionisation balances attachment. It is sufficient but not sharp. For the quiescent (inject",
+      "published": "2026-12-04T17:59:42Z",
+      "authors": [
+        "Runan He"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Limits on Wino and Quintuplet Dark Matter with VERITAS Observations of Dwarf Spheroidal Galaxies",
+      "link": "https://arxiv.org/abs/2612.07892v1",
+      "summary": "We constrain two possible extensions of the Standard Model that provide weakly-interacting massive particle (WIMP) dark matter (DM) by means of a single electroweak multiplet. One case is the SU(2)$_L$ triplet fermion, or wino; the other is an SU(2)$_L$ quintuplet. We utilize their complete annihilation spectra to gamma rays, incorporating both line and continuum emission. These contributions are determined via effective field theory calculations that perform resummation at the next-to-leading l",
+      "published": "2026-12-04T17:58:58Z",
+      "authors": [
+        "A. Archer",
+        "P. Bangale",
+        "M. Baumgart",
+        "W. Benbow",
+        "N. R. Bond"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
