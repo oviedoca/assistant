@@ -1,0 +1,651 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "link": "https://arxiv.org/abs/2612.11716v1",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-condi",
+      "published": "2026-12-07T18:59:56Z",
+      "authors": [
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Low-overhead quantum memories with higher-weight stabilizers",
+      "link": "https://arxiv.org/abs/2612.11714v1",
+      "summary": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weig",
+      "published": "2026-12-07T18:59:47Z",
+      "authors": [
+        "Zijian Liang",
+        "Guangqi Zhao",
+        "Yiqiu Han",
+        "Xiaotong Ni",
+        "Yu-An Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "link": "https://arxiv.org/abs/2612.11715v1",
+      "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteratio",
+      "published": "2026-12-07T18:59:47Z",
+      "authors": [
+        "Xingyu Chen",
+        "Yue Chen",
+        "Huachen Gao",
+        "Baorui Ma",
+        "Andreas Geiger"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "link": "https://arxiv.org/abs/2612.11712v1",
+      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
+      "published": "2026-12-07T18:59:32Z",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Action Decision Models for Computer Use",
+      "link": "https://arxiv.org/abs/2612.11711v1",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with loca",
+      "published": "2026-12-07T18:59:22Z",
+      "authors": [
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
+        "Jiayuan Yan",
+        "Qijia He"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "link": "https://arxiv.org/abs/2612.11710v1",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
+      "published": "2026-12-07T18:59:22Z",
+      "authors": [
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin",
+        "Amir Zadeh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "link": "https://arxiv.org/abs/2612.11709v1",
+      "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
+      "published": "2026-12-07T18:59:18Z",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "link": "https://arxiv.org/abs/2612.11708v1",
+      "summary": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure an",
+      "published": "2026-12-07T18:59:10Z",
+      "authors": [
+        "Nathan Steinle",
+        "Aaron Rossi",
+        "Pablo Misael Contreras Barron",
+        "Margherita Maria Ferrari",
+        "Samar Safi-Harb"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits",
+      "link": "https://arxiv.org/abs/2612.11707v1",
+      "summary": "CPU-GPU superchips such as GH200 and GB200 connect the GPU to up to 480 GB of LPDDR5X through NVLink-C2C at 450 GB/s per direction, so swapping saved activations to host memory looks free. We test this with an analytical event-driven model of three Transformers at 8K-128K tokens per micro-batch and HBM capacity on four platforms, and find three limits. The device-to-host engine must write activations out during the forward pass; long sequences let a GH200 GPU, even one of a quad node with 170 GB",
+      "published": "2026-12-07T18:58:57Z",
+      "authors": [
+        "Xun Zhou",
+        "Zhufan Gu",
+        "Hui Feng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "link": "https://arxiv.org/abs/2612.11706v1",
+      "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and vi",
+      "published": "2026-12-07T18:58:55Z",
+      "authors": [
+        "Zixiang Zhao",
+        "Yanfei Gong",
+        "Hyojun Go",
+        "Ping Liu",
+        "Konrad Schindler"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "link": "https://arxiv.org/abs/2612.11705v1",
+      "summary": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge ",
+      "published": "2026-12-07T18:58:35Z",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "link": "https://arxiv.org/abs/2612.11704v1",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data n",
+      "published": "2026-12-07T18:58:19Z",
+      "authors": [
+        "Margarida Ferreira",
+        "Inês Lynce",
+        "Ruben Martins",
+        "Alessandro Gianola"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "link": "https://arxiv.org/abs/2612.11702v1",
+      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
+      "published": "2026-12-07T18:57:21Z",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu",
+        "Wenbo Hu",
+        "Xiao-Lei Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "link": "https://arxiv.org/abs/2612.11701v1",
+      "summary": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordinates. As the object count increases, this step-by-step decoding becomes slow because boxes are produced one at a time and each prediction reli",
+      "published": "2026-12-07T18:57:19Z",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Mustansar Fiaz",
+        "Hanoona Abdul Rasheed",
+        "Fahad Shahbaz Khan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+      "link": "https://arxiv.org/abs/2612.11698v1",
+      "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map predictor, repurposed from the editing diffusion transformer, predicts a sparse edit map in a single ",
+      "published": "2026-12-07T18:57:03Z",
+      "authors": [
+        "Chih-Hao Lin",
+        "Jin Huang",
+        "Haoxiang Li",
+        "Shenlong Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
+      "link": "https://arxiv.org/abs/2612.11697v1",
+      "summary": "Concurrent programming is central to modern language ecosystems, including Java, C++, Rust, and Go. Multi-producer multi-consumer (MPMC) queues are fundamental building blocks for message passing, concurrent collections, and coordination libraries, underpinning channel-based communication mechanisms such as Go channels. Their performance, progress guarantees, and memory bounds affect the scalability and predictability of systems built on top of them, while portability determines where they can b",
+      "published": "2026-12-07T18:56:51Z",
+      "authors": [
+        "Xi Wang",
+        "Ruslan Nikolaev"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Waveform inaccuracy and missing physics in LISA inference of heavy, aligned-spin black hole binaries",
+      "link": "https://arxiv.org/abs/2612.11696v1",
+      "summary": "The Laser Interferometer Space Antenna (LISA) will observe gravitational waves from massive black hole binaries (MBHBs) with signal-to-noise ratios (SNRs) up to $\\sim 10^4$. At such SNRs, modeling errors can bias the inferred parameters and compromise LISA's science goals. We study systematic biases in Bayesian parameter estimation of high-mass ($M \\sim 10^7 M_\\odot$), aligned-spin MBHBs, using noiseless injections and a time-domain LISA response. We consider two sources of error: waveform-model",
+      "published": "2026-12-07T18:55:30Z",
+      "authors": [
+        "Aurora Abbondanza",
+        "Arnab Dhani",
+        "Diganta Bandopadhyay",
+        "Lorenzo Pompili",
+        "Alessandra Buonanno"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "link": "https://arxiv.org/abs/2612.11691v1",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions",
+      "published": "2026-12-07T18:54:29Z",
+      "authors": [
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez",
+        "Eric A. Vance",
+        "Ashutosh Trivedi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "link": "https://arxiv.org/abs/2612.11688v1",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
+      "published": "2026-12-07T18:54:03Z",
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "link": "https://arxiv.org/abs/2612.11687v1",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
+      "published": "2026-12-07T18:53:35Z",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "link": "https://arxiv.org/abs/2612.11686v1",
+      "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs m",
+      "published": "2026-12-07T18:53:34Z",
+      "authors": [
+        "Jiahan Zhang",
+        "Shaoteng Liu",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Soo Ye Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Conformal soliton resolution for the 3D energy-critical wave equation: elliptic and geometric equivalences",
+      "link": "https://arxiv.org/abs/2612.11685v1",
+      "summary": "Soliton resolution predicts that a nonlinear wave eventually separates into free radiation and finitely many traveling waves whose shapes are fixed up to translation and rescaling. We study this problem for forward-global solutions of the three-dimensional focusing energy-critical wave equation that remain bounded in the energy space. Our earlier counterexamples exhibit a localized core whose shape continues to change through conformal transformations. We establish that allowing each core to var",
+      "published": "2026-12-07T18:53:09Z",
+      "authors": [
+        "Xuwen Chen",
+        "Justin Holmer",
+        "Shunlin Shen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "link": "https://arxiv.org/abs/2612.11683v1",
+      "summary": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor environments. Existing UAV-VLN methods often fail to fully exploit contextual signals across modality, time, and prior experience. This limitation manifests in three aspects: predominant reliance on RGB-only inputs, discrete-frame inputs unable to capture",
+      "published": "2026-12-07T18:52:54Z",
+      "authors": [
+        "Guangdao Zhu",
+        "Xu Chen",
+        "Shuhong Hou",
+        "Weili Guan",
+        "Bin Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "link": "https://arxiv.org/abs/2612.11681v1",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack perf",
+      "published": "2026-12-07T18:52:31Z",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
+      "link": "https://arxiv.org/abs/2612.11680v1",
+      "summary": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit",
+      "published": "2026-12-07T18:52:20Z",
+      "authors": [
+        "Tom Wagg",
+        "Danny Horta",
+        "Adrian M. Price-Whelan",
+        "Andrew R. Casey",
+        "Alexander Ji"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "link": "https://arxiv.org/abs/2612.11677v1",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single",
+      "published": "2026-12-07T18:51:25Z",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "Sophia Pi",
+        "Aaron Roth"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "link": "https://arxiv.org/abs/2612.11675v1",
+      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating age",
+      "published": "2026-12-07T18:50:24Z",
+      "authors": [
+        "Omer Haq"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "link": "https://arxiv.org/abs/2612.11674v1",
+      "summary": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, and an FP8 KV cache holds nearly twice as many tokens as a BF16 cache. To preserve model accuracy, the attention still computes in BF16, so every entry it reads must first be converted. Serving systems convert either the whole context before the attention, which suits fresh prefills, or each selected entry once per query, which suits decode. Appends fit neither: o",
+      "published": "2026-12-07T18:49:45Z",
+      "authors": [
+        "Siran Liu",
+        "Changxu Shao",
+        "Jie Hu",
+        "Qian Cheng",
+        "Guancheng Du"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Measures on Classes of Graphs I: Henson Graphs and Their Complements",
+      "link": "https://arxiv.org/abs/2612.11673v1",
+      "summary": "We compute the Harman--Snowden theta rings $Θ(\\mathcal{G}_n)$ of the classes of $K_n$-free graphs and $Θ(\\overline{\\mathcal{G}}_m)$ of their complements. In either family, when the forbidden graph has at least four vertices, the rationalized theta ring is not finitely generated as a $\\mathbb{Q}$-algebra. To our knowledge these are the first examples of this phenomenon in a finite relational language. Taking $n\\to\\infty$ for $K_n$-free graphs and $m\\to\\infty$ for $\\overline{K}_m$-free graphs, we ",
+      "published": "2026-12-07T18:49:39Z",
+      "authors": [
+        "Aaron Burnham-Schmidt",
+        "Ilia Nekrasov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Scenario-Adaptive Power Allocation for Channel-Charting-Based Secure Cell-Free MIMO",
+      "link": "https://arxiv.org/abs/2612.11669v1",
+      "summary": "Channel charting (CC) enables secure transmission without explicit eavesdropper channel state information (CSI) by constructing an exclusion region from CSI-derived neighborhood relations. However, existing CC-based secure precoding frameworks rely on fixed or conservative power allocation strategies when enforcing multi-point leakage constraints. In this paper, we consider a cell-free multi-antenna downlink system employing projected zero-forcing (pcZF) precoding to suppress leakage toward a CC",
+      "published": "2026-12-07T18:48:20Z",
+      "authors": [
+        "Muhammad Iqbal",
+        "Tabinda Ashraf",
+        "Ali Hassan Sodhro",
+        "Mohaned Adel Alamer",
+        "Ayaz Ahmad"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+      "link": "https://arxiv.org/abs/2612.11670v1",
+      "summary": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations limits model improvement and domain transfer. To address this challenge, we propose QuestSeg, a self-evolving framework that jointly improves task generation and target localization using only unlabeled images. The Questioner learns to generate direct descriptions and moderately challenging reasoning questions for the same target, guided b",
+      "published": "2026-12-07T18:48:20Z",
+      "authors": [
+        "Yueyang Li",
+        "Lingyu Lyu",
+        "Deyi Ji",
+        "Tianrun Chen",
+        "Qi Zhu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Can Today's Communication Technologies Support Tomorrow's Connected and Automated Vehicles?",
+      "link": "https://arxiv.org/abs/2612.11668v1",
+      "summary": "Intelligent transportation system (ITS) and connected vehicle (CV) applications exchange compact SAE J2735 messages as independent updates. Connected and automated vehicle (CAV) applications also use correlated operations that generate bursts or streams in either direction. Studies of individual applications leave a broader question. Can today's communication technologies support tomorrow's connected and automated vehicles? We investigate this question with controlled real-vehicle measurements i",
+      "published": "2026-12-07T18:48:08Z",
+      "authors": [
+        "Yuankai He",
+        "Zixuan Wang",
+        "Arpan Bhattacharjee",
+        "Humberto La Roche",
+        "Weisong Shi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "link": "https://arxiv.org/abs/2612.11667v1",
+      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about di",
+      "published": "2026-12-07T18:48:05Z",
+      "authors": [
+        "Olivier Gandouet",
+        "Paul Kelendji",
+        "Armelle Jezequel",
+        "Philip Gendreau",
+        "Yuriy Bodjov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Intrinsic Rates of Gamma-Ray Bursts",
+      "link": "https://arxiv.org/abs/2612.11665v1",
+      "summary": "Gamma-ray bursts (GRBs) are the most luminous events in the universe. Study of these extreme events has advanced our understanding of gravity, particle acceleration, dense matter, stellar evolution, and the origin of heavy elements. We utilize a holistic approach to calculate the range of local on-axis rates of GRB subpopulations. Forward models are normalized to the Fermi-GBM flux distributions, and are kept only if they also match samples of redshifts, luminosities, and peak energies, and resp",
+      "published": "2026-12-07T18:47:03Z",
+      "authors": [
+        "Eric Burns"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Reciprocal Approach to Coupling Design: Tuning the Brightness of Modes and the Influence of Silent Modes",
+      "link": "https://arxiv.org/abs/2612.11663v1",
+      "summary": "This paper outlines a unique and comprehensive strategy for novel microwave resonator design. This strategy is required because, when performing certain types of spectroscopy, it becomes necessary to excite molecules at two very different frequencies. For example, when transferring polarization from electron spins onto nuclear spins, as in Overhauser Dynamic Nuclear Polarization, one must design a microwave resonator that focuses the microwave magnetic field, $B_1$, on the sample, while also int",
+      "published": "2026-12-07T18:46:18Z",
+      "authors": [
+        "Warren Kincaid",
+        "Alec Beaton",
+        "Eldon Hard",
+        "John M Franck"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "link": "https://arxiv.org/abs/2612.11664v1",
+      "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly dete",
+      "published": "2026-12-07T18:46:18Z",
+      "authors": [
+        "Jayanth Shreekumar",
+        "Sabine Brunswicker"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies",
+      "link": "https://arxiv.org/abs/2612.11659v1",
+      "summary": "We investigate whether Einstein gravity in a finite region admits a local boundary description, using the semiclassical Euclidean path integral. In five bulk dimensions with boundary $S^1\\times S^3$, we impose conformal boundary conditions by fixing the conformal class of the boundary metric and the trace of the extrinsic curvature, while allowing for rotation and squashing of the three-sphere. We compute the leading semiclassical partition function of rotating saddles at high temperature and la",
+      "published": "2026-12-07T18:45:46Z",
+      "authors": [
+        "Damián A. Galante",
+        "Robert C. Myers",
+        "Bruno Sivilotti",
+        "Themistocles Zikopoulos"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "link": "https://arxiv.org/abs/2612.11656v1",
+      "summary": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly i",
+      "published": "2026-12-07T18:44:17Z",
+      "authors": [
+        "Yikun Miao",
+        "Hongrui Yin",
+        "Zhiming Liu",
+        "Teng Xi",
+        "Xiaoyi Pang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar",
+      "link": "https://arxiv.org/abs/2612.11655v1",
+      "summary": "Multi-person activity recognition requires separating simultaneous activities, maintaining individual trajectories, and identifying participants' roles during interactions. We propose an end-to-end millimetre-wave (mmWave) radar system, RaSTAR (mmWave Radar Sensing, Tracking and Activity Recognition), for continuous person-level activity recognition of multiple moving people. From preprocessed scene-level range-azimuth and range-Doppler maps, we use persistent person queries to form a unified re",
+      "published": "2026-12-07T18:42:01Z",
+      "authors": [
+        "Zichao Shen",
+        "Shuai Yang",
+        "Atar Babgei",
+        "Gregory Davis",
+        "Michael Crisp"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+      "link": "https://arxiv.org/abs/2612.11651v1",
+      "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from 0.8605 to 0.9298 macro F1 for news and from 0.7066 to 0.7988 for sentiment, mostly by CPT. The natural language inference probe remained below baseline. Under prompt",
+      "published": "2026-12-07T18:40:21Z",
+      "authors": [
+        "Mubashir Ali Jamali",
+        "Danish Mahdi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+      "link": "https://arxiv.org/abs/2612.11650v1",
+      "summary": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural Navigation Agent map (SANA-map), a real-time open-vocabulary semantic mapping system that constructs",
+      "published": "2026-12-07T18:39:48Z",
+      "authors": [
+        "Travimadox Webb",
+        "Paul Amayo",
+        "Talifhani Nemaangani"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Case for Synthesizing Dataset-Specific Indexes",
+      "link": "https://arxiv.org/abs/2612.11649v1",
+      "summary": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: ca",
+      "published": "2026-12-07T18:39:25Z",
+      "authors": [
+        "Geoffrey X. Yu",
+        "Ryan Marcus",
+        "Tim Kraska"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI",
+      "link": "https://arxiv.org/abs/2612.11648v1",
+      "summary": "The structural connectome (SC) is a graph of white-matter connections between atlas-defined brain regions. It is altered across neurological and psychiatric disorders, making it a promising biomarker. Diffusion MRI (dMRI) with tractography is the only non-invasive way to estimate the SC in vivo, yet dMRI is prone to motion and acquisition artifacts and often omitted from routine clinical protocols. T1-weighted (T1w) MRI is acquired almost universally. Connectome analysis therefore remains inacce",
+      "published": "2026-12-07T18:37:17Z",
+      "authors": [
+        "Amir Aghdam",
+        "Nikolaos Mouchtouris",
+        "Kevin Hines",
+        "Mahdi Alizadeh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
+      "link": "https://arxiv.org/abs/2612.11647v1",
+      "summary": "The rapid growth of AI has increased data center water consumption, both onsite for cooling and offsite at the power plants that generate data center electricity. Existing estimates of data center water consumption are typically national or regional annual totals, yet water is a local and seasonal resource with limited fungibility: it flows in one direction through a network of subwatersheds. We trace the 2024 onsite and offsite water consumption of 1,451 data centers in the contiguous U.S. to t",
+      "published": "2026-12-07T18:37:06Z",
+      "authors": [
+        "Yuelin Han",
+        "Zhifeng Wu",
+        "Adam Wierman",
+        "Shaolei Ren"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+      "link": "https://arxiv.org/abs/2612.11646v1",
+      "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accurate response, so uniform negative updates penalize supported facts and valid syntax alongside the error span. We introduce Asymmetric-Reread-GRPO (ARG)",
+      "published": "2026-12-07T18:37:06Z",
+      "authors": [
+        "Jinyuan Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "An Efficient 1/4-Competitive Prophet Inequality for Subadditive Combinatorial Allocations",
+      "link": "https://arxiv.org/abs/2612.11643v1",
+      "summary": "In recent years, advancements have been made on the topic of online combinatorial allocation with subadditive buyers in the prophet inequality model. A breakthrough result of Correa and Cristi (STOC 2023) first established the existence of a constant (i.e., $1/6$-) competitive algorithm. This was then lifted by MacRury, Neogi, Pashkovich, Singla, Sundaram and Swamy (SODA 2027) from a purely existential result to an efficient algorithm, leaving the exact, optimal competitive ratio as the main ope",
+      "published": "2026-12-07T18:33:52Z",
+      "authors": [
+        "Twan Kroll",
+        "Calum MacRury",
+        "Rebecca Reiffenhäuser",
+        "Siddharth M. Sundaram"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+      "link": "https://arxiv.org/abs/2612.11642v1",
+      "summary": "H&E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across can",
+      "published": "2026-12-07T18:33:47Z",
+      "authors": [
+        "Alexander Möllers",
+        "Marvin Sextro",
+        "Cornelius Böhm",
+        "Ari Angelo",
+        "Christina Embacher"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+      "link": "https://arxiv.org/abs/2612.11641v1",
+      "summary": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that list chains of records, editing the value at the end of the queried chain reverses the correct binary answer. If the model's answer stays the same, one of the two answers is right only by luck, and confidence can tell it from its wrong twin only through how far the edit moved the score. Bey",
+      "published": "2026-12-07T18:32:17Z",
+      "authors": [
+        "Litao Hu",
+        "Yutong Tang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Fingerprints of local-fields in the two-dimensional four-wave mixing spectra of exciton-trion systems",
+      "link": "https://arxiv.org/abs/2612.11638v1",
+      "summary": "Two-dimensional four-wave-mixing spectra of doped monolayer transition-metal dichalcogenides contain rich exciton-trion features, including strong peak-intensity redistribution and, in some cases, spectral structures not captured by the ordinary optical Bloch equations. We develop an analytical V-system model to describe the two optically active exciton-trion resonances, including local field interactions, and derive its two-pulse 2D FWM response. In the weak-local-field limit, the model yields ",
+      "published": "2026-12-07T18:30:47Z",
+      "authors": [
+        "Aidan Roeters-Van Lennep",
+        "Ortwin Hess"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year",
+      "link": "https://arxiv.org/abs/2612.11637v1",
+      "summary": "Comprehensive Earth System Models (ESMs) take person-millennia to develop and validate, limiting the variety of models available, incorporation of new science, and adaptation to advances in computing. Deep learning neural network models for weather and climate are being developed to speed up these processes, but they have a long way to go before they are trustworthy. Here we demonstrate the creation of a full-fledged physics-based ESM in less than a year by a small team via targeted, systematic ",
+      "published": "2026-12-07T18:30:18Z",
+      "authors": [
+        "Travis A. O'Brien",
+        "Ben Kravitz",
+        "Paul W. Staten",
+        "David A. Lilien",
+        "Chanh Kieu"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
