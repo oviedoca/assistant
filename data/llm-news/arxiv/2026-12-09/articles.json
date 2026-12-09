@@ -1,0 +1,636 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "link": "https://arxiv.org/abs/2612.13701v1",
+      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and th",
+      "published": "2026-12-08T18:59:59Z",
+      "authors": [
+        "Byungjun Kim",
+        "Hyunsoo Cha",
+        "Shengze Wang",
+        "Alex Trevithick",
+        "Shalini De Mello"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "link": "https://arxiv.org/abs/2612.13700v1",
+      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content.",
+      "published": "2026-12-08T18:59:55Z",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "link": "https://arxiv.org/abs/2612.13699v1",
+      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 hum",
+      "published": "2026-12-08T18:59:53Z",
+      "authors": [
+        "Xiaoyu Liu",
+        "Yongdong Luo",
+        "Yuhao Chen",
+        "YiFan Zhang",
+        "Minghua Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "link": "https://arxiv.org/abs/2612.13697v1",
+      "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated cam",
+      "published": "2026-12-08T18:59:35Z",
+      "authors": [
+        "Yunshan Li",
+        "Runyi Yang",
+        "Qiaoyu Zhu",
+        "Zihao Yan",
+        "Zhongang Qi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "link": "https://arxiv.org/abs/2612.13694v1",
+      "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such o",
+      "published": "2026-12-08T18:59:23Z",
+      "authors": [
+        "Tanuj Khattar",
+        "Adam Zalcman",
+        "Martin Ekerå",
+        "Ryan Babbush",
+        "Craig Gidney"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+      "link": "https://arxiv.org/abs/2612.13693v1",
+      "summary": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and ",
+      "published": "2026-12-08T18:59:02Z",
+      "authors": [
+        "Joseph Tindall",
+        "Johnnie Gray",
+        "Siddhant Midha",
+        "Matthew T. Fishman",
+        "Michael P. Zaletel"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Static systems with many black holes and positive cosmological constant",
+      "link": "https://arxiv.org/abs/2612.13691v1",
+      "summary": "We construct static vacuum spacetimes with positive cosmological constant that contain any number of non-degenerate black holes inside a cosmological horizon. In particular, we show that static black hole uniqueness fails in the case of a positive cosmological constant. In de Sitter space, any number of small black holes with arbitrary mass ratios can be placed on a line through the centre of the static patch, with their mutual attraction balanced by the cosmological expansion. The black holes a",
+      "published": "2026-12-08T18:58:46Z",
+      "authors": [
+        "Stephen McCormick"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Baxter's formulas for planar critical FK-percolation with $q>4$ and the isotropic antiferroelectric 6-vertex model",
+      "link": "https://arxiv.org/abs/2612.13690v1",
+      "summary": "We prove that the height at a face of the 6-vertex model on $\\mathbb{Z}^2$ has a discrete Gaussian distribution in the isotropic antiferroelectric regime (corresponding to the choice of parameters $a=b=1$ and $c > 2$). Using the Baxter--Kelland--Wu coupling, we provide a rigorous derivation of Baxter's exact formulas for the critical magnetisation jump of the FK-percolation measure with wired boundary conditions for any $q>4$, as well as for the edge-density jump. The result also has some conseq",
+      "published": "2026-12-08T18:58:28Z",
+      "authors": [
+        "Lucas D'Alimonte"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "link": "https://arxiv.org/abs/2612.13688v1",
+      "summary": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the sim",
+      "published": "2026-12-08T18:58:03Z",
+      "authors": [
+        "Sylvain Marsat"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
+      "link": "https://arxiv.org/abs/2612.13687v1",
+      "summary": "We present the first constrained realization of the Universe based on observations from the Dark Energy Spectroscopic Instrument (DESI), using luminous red galaxies (LRGs) from Data Release 1 (DR1). We run an N-body simulation to gravitationally evolve initial conditions inferred from these galaxies by the Linear Field Transformer (LiFT)--a neural, implicit field-level reconstruction method--to produce constrained matter density and velocity lightcones. We predict cosmic microwave background (CM",
+      "published": "2026-12-08T18:57:46Z",
+      "authors": [
+        "Adrian E. Bayer",
+        "Daniel J. Eisenstein",
+        "Liam Parker"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Classifier two-sample tests for searches for CP violation in multibody decays",
+      "link": "https://arxiv.org/abs/2612.13686v1",
+      "summary": "Charge-Parity (CP) violation is a necessary ingredient to explain the observed matter--antimatter asymmetry of the Universe, yet the known sources within the Standard Model are insufficient to account for its magnitude. This motivates the search for CP-violating effects in a wide range of decay processes. Of particular interest are those where interference effects and other final-state interactions can potentially generate localised asymmetries across the decay phase space, which may be signific",
+      "published": "2026-12-08T18:57:44Z",
+      "authors": [
+        "Felipe Luan Souza de Almeida",
+        "Rafael Silva Coutinho",
+        "Jonas Eschle",
+        "Carla Marín Benito",
+        "A. Rodriguez i Reus"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "link": "https://arxiv.org/abs/2612.13684v1",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+      "published": "2026-12-08T18:56:50Z",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Streaming Speech Generation over CXL Shared Memory",
+      "link": "https://arxiv.org/abs/2612.13683v1",
+      "summary": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for only 2.39% of transfers from the reasoning stage to the audio-code generation stage, yet carry 88.18% of the bytes on that path. We present OmniCXL, a shared-memory transport that uses a Compute Express Link (CXL) memory pool to carry both large initialization objects and small streaming chunks. Consum",
+      "published": "2026-12-08T18:56:01Z",
+      "authors": [
+        "Mujahid Al Rafi",
+        "Lihan Hu",
+        "Younghoon Min",
+        "Jongryool Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Fermi surface topology of bilayer kagome metals AV6Sn6 (A = Sc, Y) revealed by high-field quantum oscillations up to 91 T",
+      "link": "https://arxiv.org/abs/2612.13681v1",
+      "summary": "Kagome lattice materials are known for hosting a variety of correlated electronic states and novel electronic and magnetic phenomena, including geometrically frustrated magnetism, non-trivial band topology, anomalous magnetotransport, charge density wave (CDW), and superconductivity. Here, we present quantum oscillation measurements on the double-layer Kagome metals YV6Sn6 (YVS) and ScV6Sn6 (SVS) in pulsed magnetic fields up to 91 T. In YVS, our high-field data reveal a large electron pocket wit",
+      "published": "2026-12-08T18:55:45Z",
+      "authors": [
+        "Ramakanta Chapai",
+        "Gordon Peterson",
+        "Destiny Davis",
+        "Maxime Leroux",
+        "David Vignolles"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
+      "link": "https://arxiv.org/abs/2612.13680v1",
+      "summary": "The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content. For decades, only the dispersion along the line of sight has been measurable, which leaves the mass largely degenerate with the anisotropy of the stellar orbits. We aim to derive more precise 3D systemic velocities of these galaxies from the proper motions (PMs) of the fourth Gaia data release (DR4) and published spectroscopic catalogs, and to study the v",
+      "published": "2026-12-08T18:55:36Z",
+      "authors": [
+        "Andrés del Pino",
+        "Alberto M. Martínez-García",
+        "Laura L. Watkins",
+        "Roeland P. van der Marel",
+        "José María Arroyo-Polonio"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "link": "https://arxiv.org/abs/2612.13678v1",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+      "published": "2026-12-08T18:55:21Z",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil",
+      "link": "https://arxiv.org/abs/2612.13677v1",
+      "summary": "The LUX-ZEPLIN (LZ) Collaboration has recently reported a single high-energy nuclear recoil event, LZ230616, at $T_\\mathcal{N}= 248 \\pm 23 \\rm{(stat)} \\pm 23 \\rm{(sys)}$ keV, with no accompanying excess at lower recoil energies. We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei. We perform a comprehensive analysis considering the possibility of: 1) elastic, 2) endothermic inelastic and 3) exothermic inelastic scattering. In each case we further consider th",
+      "published": "2026-12-08T18:55:00Z",
+      "authors": [
+        "Ayan Chattaraj",
+        "Anirban Majumdar",
+        "Dimitrios K. Papoulias",
+        "Rahul Srivastava"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "All Gates in the Two-Qutrit Dual-Unitary Hierarchy",
+      "link": "https://arxiv.org/abs/2612.13676v1",
+      "summary": "Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos. A complete parametrization of their gates is only known for qubits, which lack the perfect two-site gates that maximally scramble local quantum information. Here we obtain one for qutrits, proving that, up to local rotations, every two-qutrit dual-unitary gate falls into one or more of three classes: perfect, a SWAP composed with an embedded controlled gate, or sel",
+      "published": "2026-12-08T18:54:30Z",
+      "authors": [
+        "Mateo Cárdenes Wuttig",
+        "John Sous",
+        "Grace M. Sommers"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "link": "https://arxiv.org/abs/2612.13675v1",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction met",
+      "published": "2026-12-08T18:54:25Z",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks",
+      "link": "https://arxiv.org/abs/2612.13674v1",
+      "summary": "Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource costs vary across model scales. More capable VLMs often require larger memory footprints and may not fit on one satellite. Their collaborative execution must also contend with periodic eclipse, instantaneous power caps, and",
+      "published": "2026-12-08T18:53:55Z",
+      "authors": [
+        "Junfei Zhan",
+        "Hanlin Cai",
+        "Tengjiao He",
+        "Ozgur B. Akan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "link": "https://arxiv.org/abs/2612.13673v1",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+      "published": "2026-12-08T18:53:15Z",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Time crystal based on negative moment of inertia",
+      "link": "https://arxiv.org/abs/2612.13670v1",
+      "summary": "We discuss an idealized model in which the fluctuations of quantum fields produce a negative moment of inertia. We show that the thermodynamic ground state of this system corresponds to a spontaneously rotating time-crystalline phase that breaks continuous time-translation symmetry without external driving. Some no-go theorems and their evasion in this model are discussed briefly. A key enabling mechanism is that in quantum theory the energy density need not be positive locally.",
+      "published": "2026-12-08T18:52:11Z",
+      "authors": [
+        "Maxim Chernodub",
+        "Frank Wilczek"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Discovery of nine OB + BH binaries in Gaia DR4",
+      "link": "https://arxiv.org/abs/2612.13669v1",
+      "summary": "We aim to characterise nine OB + BH systems for which radial-velocity measurements confirm the astrometric orbits found in a recently published list of candidate massive binaries formed by an OB star and a black hole (BH). We fit PoWR stellar atmosphere models to combined spectroscopic and photometric data to estimate effective temperatures and luminosities, from which we obtain evolutionary masses for the luminous stars. We adjust the three-dimensional orbital solutions through a joint fit of t",
+      "published": "2026-12-08T18:52:03Z",
+      "authors": [
+        "S. Janssens",
+        "H. Sana",
+        "J. Vrancken",
+        "K. Deshmukh",
+        "D. Takács"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "B-LEgato: Seamless Handover for Wide-Area Auracast",
+      "link": "https://arxiv.org/abs/2612.13668v1",
+      "summary": "Auracast brings connectionless, one-to-many audio to Bluetooth Low Energy (BLE) and enables public announcements and assistive listening in large venues such as airports, stations, and theaters. However, a single broadcaster cannot cover a large venue, and a listener who moves between broadcasters has to rejoin the broadcast, interrupting the audio. Furthermore, a listener cannot play personal audio and still be certain to receive an announcement from its start. This paper presents B-LEgato, a w",
+      "published": "2026-12-08T18:50:35Z",
+      "authors": [
+        "Adelina Giurea",
+        "Jorg Wieme",
+        "Eli De Poorter",
+        "Jeroen Hoebeke"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "link": "https://arxiv.org/abs/2612.13667v1",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premis",
+      "published": "2026-12-08T18:46:57Z",
+      "authors": [
+        "Mina Mikhael"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Probing a TeV-scale scalar decaying to a light quark and dark matter in association with a bottom quark at the LHC",
+      "link": "https://arxiv.org/abs/2612.13665v1",
+      "summary": "A minimal extension of the Standard Model that addresses both dark matter (DM) and the baryon asymmetry is investigated. The model introduces two TeV-scale color-triplet scalars. Each scalar couples to a pair of down-type quarks and to an up-type quark paired with a light Majorana fermion of $\\mathcal{O}$(GeV) mass, which serves as a viable non-thermal DM candidate. We study production of the scalar through $db$ fusion and $sb$ fusion, followed by its decay to an up quark and the DM candidate. S",
+      "published": "2026-12-08T18:46:41Z",
+      "authors": [
+        "Antimo Cagnotta",
+        "Ucheol Jeon",
+        "Amandeep Kaur Kalsi",
+        "Teruki Kamon",
+        "Seulgi Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "K-unstable varieties with large alpha-invariants",
+      "link": "https://arxiv.org/abs/2612.13662v1",
+      "summary": "We answer a question of Liu and Zhuang on the sharpness of Tian's criterion for K-stability: for any integer $n\\geq 2$, there exists a K-unstable $\\mathbb{Q}$-Fano hypersurface $X$ of dimension $n$ in a weighted projective space such that $α(X)\\in \\left( \\frac{n-1}{n},\\frac{n}{n+1}\\right) $.",
+      "published": "2026-12-08T18:42:10Z",
+      "authors": [
+        "Jihao Liu",
+        "Xian Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "link": "https://arxiv.org/abs/2612.13660v1",
+      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested ",
+      "published": "2026-12-08T18:41:26Z",
+      "authors": [
+        "Takuo Hamaguchi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "link": "https://arxiv.org/abs/2612.13658v1",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extracti",
+      "published": "2026-12-08T18:40:24Z",
+      "authors": [
+        "Stephen Kiilu",
+        "Kimberly L. Ray",
+        "Austin J. Leigh",
+        "Franco Pestilli"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "link": "https://arxiv.org/abs/2612.13657v1",
+      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We i",
+      "published": "2026-12-08T18:38:55Z",
+      "authors": [
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "Prashant Singh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A model-independent likelihood for the DES 3x2pt analysis",
+      "link": "https://arxiv.org/abs/2612.13654v1",
+      "summary": "We present a model-independent likelihood for the Dark Energy Survey Year 6 3x2pt analysis, implemented in Cobaya. It queries the theory code only for distances and the spectra of the fields each observable responds to: the Weyl potential for lensing, density and velocity for clustering and the Newtonian potential for intrinsic alignments. Its defaults reproduce the official pipeline and in LCDM the model-independent options leave the posteriors unchanged, while being faster. We show a worked ex",
+      "published": "2026-12-08T18:36:59Z",
+      "authors": [
+        "Marco Raveri",
+        "Rojin Bayati",
+        "Giulia Campailla",
+        "Neel Shah",
+        "Kazuya Koyama"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+      "link": "https://arxiv.org/abs/2612.13651v1",
+      "summary": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate represe",
+      "published": "2026-12-08T18:35:11Z",
+      "authors": [
+        "Zhijie Liu",
+        "Xinyou Huang",
+        "Linxi Jiang",
+        "Haotian Luo",
+        "Zhiqiang Lin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "link": "https://arxiv.org/abs/2612.13650v1",
+      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bia",
+      "published": "2026-12-08T18:35:04Z",
+      "authors": [
+        "Zhe Dong"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "link": "https://arxiv.org/abs/2612.13645v1",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangli",
+      "published": "2026-12-08T18:28:55Z",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Continuous High-Flux Offline Production of $^{229}$ThF$^+$",
+      "link": "https://arxiv.org/abs/2612.13639v1",
+      "summary": "We demonstrate a continuous offline source of $^{229}$ThF$^+$, a radioactive molecular ion with an octupole-enhanced nuclear Schiff moment, for searches for $CP$ violation beyond the standard model. We extract thorium recoil ions from a 100 kBq $^{233}$U source and convert them to $^{229}$ThF$^+$ with fluoromethane (CH$_3$F), reaching a detected rate of 500 s$^{-1}$ at the optimal flow, about 5% of the recoils leaving the source. The molecular ion yields follow successive fluorination near the c",
+      "published": "2026-12-08T18:25:38Z",
+      "authors": [
+        "Huaxu Dan",
+        "Kenji Shu",
+        "Jinyue Jiang",
+        "Atsushi Yamaguchi",
+        "Yudai Shigekawa"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "link": "https://arxiv.org/abs/2612.13637v1",
+      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE",
+      "published": "2026-12-08T18:24:07Z",
+      "authors": [
+        "Donggang Li",
+        "Yifan Zhou",
+        "Peiyuan Zhang",
+        "Mingxin Liu",
+        "Xuanyi Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+      "link": "https://arxiv.org/abs/2612.13635v1",
+      "summary": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundary, with $d\\ge2$. The particles start from independent uniform locations and evolve with independent Brownian noise and bounded drifts that may depend on the history of the entire system. At each time, two particles are joined by an edge if their geodesic distance is at most $r_N$",
+      "published": "2026-12-08T18:23:20Z",
+      "authors": [
+        "Eashvar Srinivasan",
+        "Souvik Dhara",
+        "Harsha Honnappa"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Noise Schedule Tuning for Flow Matching",
+      "link": "https://arxiv.org/abs/2612.13634v1",
+      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work",
+      "published": "2026-12-08T18:23:03Z",
+      "authors": [
+        "Maria-Florina Balcan",
+        "Nicholas M. Boffi",
+        "Andreas Kalavas",
+        "Weina Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "link": "https://arxiv.org/abs/2612.13633v1",
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that",
+      "published": "2026-12-08T18:23:03Z",
+      "authors": [
+        "Derda Kaymak",
+        "Bing Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+      "link": "https://arxiv.org/abs/2612.13629v1",
+      "summary": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer (policy architect), an Artifact (triage scheduling interface), and Users (four parallel clinician archetypes) under the DAU framework across interlo",
+      "published": "2026-12-08T18:15:34Z",
+      "authors": [
+        "Cumhur Erkut",
+        "Daniel Zielasko"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Understanding Uncertainties in Global PDF Fits: Beyond Conventional Error Treatments",
+      "link": "https://arxiv.org/abs/2612.13628v1",
+      "summary": "Experimental data are becoming extremely precise, with the uncertainties in the data now dominated by systematic errors, which in turn play an increasing role in the uncertainties of extracted Parton Distribution Functions (PDFs). However, there is often uncertainty in the magnitude of these errors, the distribution ascribed to these uncertainties and the exact correlation structure. In this work we examine and develop a new framework for incorporating these uncertainties in the errors into our ",
+      "published": "2026-12-08T18:14:42Z",
+      "authors": [
+        "M. Reader",
+        "T. Cridge",
+        "L. A. Harland-Lang",
+        "R. S. Thorne"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "link": "https://arxiv.org/abs/2612.13627v1",
+      "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor.   We present Blaze, a typed loop language (.blz",
+      "published": "2026-12-08T18:14:05Z",
+      "authors": [
+        "Manjeet Singh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Nonlinear Quasinormal Modes of Kerr Black Holes",
+      "link": "https://arxiv.org/abs/2612.13626v1",
+      "summary": "Nonlinear effects of a black hole ringdown become important as ringdown models are extended towards the merger. We develop a perturbative framework for computing nonlinear quasinormal-mode amplitudes of Kerr black holes. The framework predicts each driven nonlinear quasinormal mode amplitude from first principles as a product of the parent linear mode amplitudes and coupling coefficients determined by the mass and spin of the remnant black hole. We apply this framework to third order to compute ",
+      "published": "2026-12-08T18:13:37Z",
+      "authors": [
+        "Neev Khera",
+        "Huan Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+      "link": "https://arxiv.org/abs/2612.13625v1",
+      "summary": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing add",
+      "published": "2026-12-08T18:13:32Z",
+      "authors": [
+        "Yunqi Zhou",
+        "Chengjie Jiang",
+        "Haowen Zheng",
+        "Xitian Wang",
+        "Shouzheng Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Coarse Lodato Proximities",
+      "link": "https://arxiv.org/abs/2612.13624v1",
+      "summary": "In this paper we introduce a coarse (large scale) analog of the extant Lodato proximities. We show that all coarse structures induce coarse Lodato proximities, which stands in contrast to the somewhat surprising fact that coarse structures do not always induce coarse proximities. This work further fills in the landscape of structures in general coarse geometry as well as further describes the duality (or lack thereof) between uniform geometry and coarse geometry.",
+      "published": "2026-12-08T18:13:03Z",
+      "authors": [
+        "Ivy Dey",
+        "Arthur Hawkins",
+        "Mitchell Loh",
+        "Jeremy Siegert"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "link": "https://arxiv.org/abs/2612.13623v1",
+      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. W",
+      "published": "2026-12-08T18:12:27Z",
+      "authors": [
+        "David Hartmann",
+        "Anna Ricarda Luther",
+        "LK Seiling",
+        "Dimitri Staufer",
+        "Manuel Tonneau"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Precision Galaxy Cluster Luminosity Functions: Unveiling a Persistent Faint-End Upturn across Hercules",
+      "link": "https://arxiv.org/abs/2612.13622v1",
+      "summary": "The next generation of wide-area surveys will provide new opportunities to infer the luminosity function of galaxy clusters from broadband data alone. In this work, we develop a formalism for inferring the cluster luminosity function and discuss the key systematics that must be modeled for precision science. We show that variations in the depth, driven by systematics such as the pointing strategy and physical phenomena such as the intracluster light, must be corrected for to carry out an accurat",
+      "published": "2026-12-08T18:12:15Z",
+      "authors": [
+        "Anthony M. Englert",
+        "Ian Dell'Antonio",
+        "Douglas Clowe",
+        "Zacharias Escalante",
+        "Shenming Fu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "link": "https://arxiv.org/abs/2612.13621v1",
+      "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a ",
+      "published": "2026-12-08T18:09:38Z",
+      "authors": [
+        "Quan Meng",
+        "Snehal Jauhri",
+        "Angela Dai"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Analytic solution for non-relativistic freezing-out gas",
+      "link": "https://arxiv.org/abs/2612.13620v1",
+      "summary": "A new analytical solution to the Boltzmann transport equation for a gradually freezing-out non-relativistic gas is presented and discussed. We demonstrate analytically how the number of interacting particles decreases over time while the fraction of frozen-out gas increases, resulting in total freeze-out as $t \\rightarrow \\infty$. This simple analytical model of freeze-out may help researchers in astrophysics and heavy-ion collisions better understand this phenomenon.",
+      "published": "2026-12-08T18:09:33Z",
+      "authors": [
+        "V. Magas"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?",
+      "link": "https://arxiv.org/abs/2612.13615v1",
+      "summary": "The 2025 Ballon d'Or was decided by 321 points and the 2026 edition, under identical rules and jury size, by 28. Points tables cannot show whether the jury became divided or split only over the winner. Answering this requires comparing partial rankings across editions with different nominees and journalists who differ in how closely they follow the consensus. We propose a Bayesian hierarchical generalized Mallows model that represents each ballot as stagewise deviations from an edition-specific ",
+      "published": "2026-12-08T18:06:40Z",
+      "authors": [
+        "Guanyu Hu",
+        "Xiao Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
