@@ -1,0 +1,639 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach",
+      "link": "https://arxiv.org/abs/2612.16128v1",
+      "summary": "Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily information events. In this paper, we introduce an information transmission framework to model and anal",
+      "published": "2026-12-10T04:57:58Z",
+      "authors": [
+        "Yuan Zhao",
+        "Atah Abdi",
+        "Ali Abdi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Cross-fitting for adjusted group comparisons in surveys with one sampled cluster per stratum",
+      "link": "https://arxiv.org/abs/2612.16125v1",
+      "summary": "Holding out a stratum's only sampled cluster leaves no one there to train the outcome and exposure models. The 2015-2018 National Health and Nutrition Examination Survey had 56 such strata. We bound the cross-fitting error when both models must learn from other strata. Under our design and learning conditions, this error is negligible on the standard-error scale. With known inclusion weights, we estimate variance from differences in weighted contributions within fixed pairs of independent blocks",
+      "published": "2026-12-10T04:54:00Z",
+      "authors": [
+        "M. Ehsan Karim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sensor-Aware Proper Orthogonal Decomposition for Sparse Linear Reconstruction of High-Dimensional Fluid Flows",
+      "link": "https://arxiv.org/abs/2612.16124v1",
+      "summary": "We introduce Sensor-Aware Proper Orthogonal Decomposition (SAPOD), a reduced-basis construction for reconstructing high-dimensional flow fields from sparse measurements. A bound on coefficient-estimation error identifies three sources of sensitivity: conditioning of the retained sensor--representation map, sensor-visible unresolved dynamics, and measurement noise. Motivated by this bound, SAPOD selects modes that are orthonormal in the sensor-induced metric and maximize retained sensor-visible v",
+      "published": "2026-12-10T04:53:37Z",
+      "authors": [
+        "Kevin H. Manohar",
+        "Krithika Manohar",
+        "Owen Williams"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+      "link": "https://arxiv.org/abs/2612.16123v1",
+      "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipu",
+      "published": "2026-12-10T04:53:33Z",
+      "authors": [
+        "Ruoyu Wang",
+        "Mingyu Ma",
+        "Xintong Liu",
+        "Shengyao Zhou",
+        "Ying Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+      "link": "https://arxiv.org/abs/2612.16121v1",
+      "summary": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural representation methods, have recently emerged as a promising approach for geophysical inversion. These methods provide implicit regularization effects, that can complement explicit regularization. Previous studies have focused on effective neural network architectures, but how these methods learn during an inversion has received little attention. Drawing on studies of implicit regularizatio",
+      "published": "2026-12-10T04:52:25Z",
+      "authors": [
+        "Anran Xu",
+        "Lindsey J. Heagy",
+        "Kamran Karimi",
+        "Doug Schouten"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+      "link": "https://arxiv.org/abs/2612.16120v1",
+      "summary": "Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human int",
+      "published": "2026-12-10T04:52:13Z",
+      "authors": [
+        "Haoyang Yan",
+        "Zengyang Shao",
+        "Yuan Bai",
+        "Dong Li",
+        "Guanhua Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Signatures of vortex dynamics in Bi$_2$Sr$_2$CaCu$_2$O$_{8+x}$ revealed by multimodal quantum sensing",
+      "link": "https://arxiv.org/abs/2612.16119v1",
+      "summary": "Cuprate superconductors exhibit high superconducting critical temperatures and rich phase diagrams, which have motivated intensive study since their discovery. Despite this long history, a full picture of the nature of superconductivity in these systems remains elusive. In particular, the dynamics in cuprates comprise multiple coexisting physical phenomena that contribute overlapping observational signatures. In this work, we perform spatially resolved, multimodal measurements of Bi$_2$Sr$_2$CaC",
+      "published": "2026-12-10T04:50:35Z",
+      "authors": [
+        "Kai-Hung Cheng",
+        "Zeeshawn Kazi",
+        "Rhine Samajdar",
+        "Yifan F. Zhang",
+        "Hideyuki Watanabe"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "link": "https://arxiv.org/abs/2612.16118v1",
+      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented",
+      "published": "2026-12-10T04:50:07Z",
+      "authors": [
+        "Zhongxiang Xie",
+        "Shuangxi Miao",
+        "Pinzhou Guan",
+        "Yelu Zeng",
+        "Wei Su"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Localized Approximate Eigenfunctions and Fourier Truncation for Incommensurate Schrödinger Operators",
+      "link": "https://arxiv.org/abs/2612.16114v1",
+      "summary": "In this paper, we investigate quantum states of incommensurate Schrödinger operators using the irrational-window-filter projection method (IWFPM) and local effective theory. Theoretically, we establish a connection between the two approaches to provide a mathematical understanding of the localized states computed by IWFPM. We extend the local effective approximation to repeated centers and match its Fourier indices with those of IWFPM. For this extended construction, we establish a residual esti",
+      "published": "2026-12-10T04:48:40Z",
+      "authors": [
+        "Haifan Chen",
+        "Kai Jiang",
+        "Long Meng",
+        "Pingwen Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Affine invariant convergence of Fisher--Rao gradient flows and their discretizations for Gaussian variational inference",
+      "link": "https://arxiv.org/abs/2612.16109v1",
+      "summary": "Gradient flows provide a common geometric approach to sampling and variational inference. We study the Fisher--Rao gradient flow, also known as the natural-gradient flow, for Gaussian variational inference. In addition to the often-quoted invariance under reparameterization of the variational family, the flow is \\emph{affine invariant}: applying an invertible affine map to the target and the initial Gaussian transforms the whole trajectory accordingly, unlike standard Wasserstein gradient flows ",
+      "published": "2026-12-10T04:44:21Z",
+      "authors": [
+        "Zheyuan Lai",
+        "Yifan Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Localized states in degenerate single- and many-body subspaces via constrained $\\ell_1$ minimization",
+      "link": "https://arxiv.org/abs/2612.16108v1",
+      "summary": "Macroscopically degenerate subspaces, most prominently flat bands, host maximally localized eigenstates, the compact localized states (CLS), that diagonalization does not return directly. We formulate their extraction as a constrained $\\ell_1$ minimization over the degenerate subspace and solve it by iteratively reweighted least squares (IRLS), in which each step is a small Hermitian eigenproblem. For interacting particles, where the Fock-space amplitude is not a density, we instead minimize a s",
+      "published": "2026-12-10T04:43:03Z",
+      "authors": [
+        "Matheus de Sousa",
+        "Wei Ku"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Language Denoising Objectives Extend the Value of Limited Data",
+      "link": "https://arxiv.org/abs/2612.16107v1",
+      "summary": "Causal language modeling (CLM) became the dominant pretraining objective when high-quality training data was abundant relative to compute. Now that compute outpaces the supply of unique data, modern training recipes routinely repeat data, and under repetition CLM is prone to overfitting. In this work, we propose to supplement CLM with denoising objectives, such as span masking, which resample corruptions on every pass to resist overfitting. Through a scaling study across model sizes, unique data",
+      "published": "2026-12-10T04:42:31Z",
+      "authors": [
+        "Justin Lovelace",
+        "Christian Belardi",
+        "Srivatsa Kundurthy",
+        "Shriya Sudhakar",
+        "Kilian Q. Weinberger"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+      "link": "https://arxiv.org/abs/2612.16106v1",
+      "summary": "Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illumination, motivating paired visible--thermal (RGBT) sensing. On a size-stratified benchmark, pooled AP can conceal whether an improvement delivers consistent gains across size bins or merely redistributes accuracy among them. In RGBT detectors, recovering detail attenuated by downsampling and deciding how much each stream should be trusted are often coupled in a single cross-modal mod",
+      "published": "2026-12-10T04:40:14Z",
+      "authors": [
+        "Peiran Peng",
+        "Zhenghao Hu",
+        "Shiqi Huang",
+        "Haolin Song",
+        "Runqin Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Predicting the aerodynamic damping error of staggered fluid-structure coupling in turbomachinery aeroelasticity",
+      "link": "https://arxiv.org/abs/2612.16105v1",
+      "summary": "Due to high blade-to-air density ratios, loosely coupled fluid-structure calculations of turbomachinery are generally numerically stable. However, their staggered form introduces a one-step phase lag between the fluid load and the motion, and the resulting damping error in blade rows has rarely been quantified. This paper extends the energy analysis of Piperno and Farhat to blade-row coupling, derives the error in closed form, and isolates it in coupled calculations by comparing blade-motion and",
+      "published": "2026-12-10T04:39:28Z",
+      "authors": [
+        "Guorong Gao",
+        "Siying Zhou",
+        "Rui Wang",
+        "Hui Xu",
+        "Feng Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Möbius symmetries and uniqueness of harmonic extensions of step functions",
+      "link": "https://arxiv.org/abs/2612.16104v1",
+      "summary": "We study harmonic extensions of step functions, whose dilatations are finite Blaschke products, and investigate Möbius symmetries of their dilatations. More precisely, we show that when such a dilatation $B$ admits a non-identity Möbius transformation $μ$ such that $B \\circ μ= B$, this symmetry imposes a coset structure on a particular family of harmonic extensions of step functions that share the dilatation $B$. We use this structure to prove uniqueness results for the harmonic extension of a s",
+      "published": "2026-12-10T04:38:02Z",
+      "authors": [
+        "Jie Huang",
+        "Antti Rasila",
+        "Terry Wallace"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "link": "https://arxiv.org/abs/2612.16102v1",
+      "summary": "Speculative decoding accelerates autoregressive image generation by verifying several proposed tokens in a single forward pass. At the first rejection, standard speculative decoding commits a replacement and ends the pass because predictions for later positions were computed using the rejected token. We introduce Relaxed Resampling Speculative Decoding (RRSD), which uses visual token similarity to decide when verification can continue. RRSD draws replacement candidates from the target distributi",
+      "published": "2026-12-10T04:36:13Z",
+      "authors": [
+        "Juhyung Ha",
+        "Yu Wang",
+        "Frangil M Ramirez",
+        "David J Crandall"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste",
+      "link": "https://arxiv.org/abs/2612.16100v1",
+      "summary": "Construction and demolition waste is one of the largest waste streams, yet on-site sorting remains largely manual. To automate it, a robot must grasp irregular pieces from heaps and recognize their materials. Most sorting robots operate on conveyor belts in recycling plants, and off-the-shelf grasp planners and vision-language models have rarely been evaluated on debris heaps. To bridge this knowledge gap, we propose DebrisBench, which measures grasping of tabletop-scale debris in 1{,}400 held-o",
+      "published": "2026-12-10T04:35:18Z",
+      "authors": [
+        "Jiuyi Xu",
+        "Meida Chen",
+        "Yuhai Wang",
+        "Yang Ye",
+        "Yangming Shi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+      "link": "https://arxiv.org/abs/2612.16098v1",
+      "summary": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebat",
+      "published": "2026-12-10T04:31:18Z",
+      "authors": [
+        "Ke Chen",
+        "Kai Wang",
+        "Boning Xu",
+        "Yi Mao",
+        "Xin Zhu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores",
+      "link": "https://arxiv.org/abs/2612.16096v1",
+      "summary": "Neural network-based mean opinion score (MOS) predictors are increasingly used not only to evaluate speech processing systems but also as training objectives. In this work, we investigate whether optimizing predicted MOS improves perceived speech quality or merely raises the predicted values. We first study the vulnerability of nine MOS predictors using test-time adversarial attacks. We show that perturbations constrained to a minimum local SNR of 40 dB can increase predicted MOS values when tar",
+      "published": "2026-12-10T04:28:56Z",
+      "authors": [
+        "Dominik Klement",
+        "Yoshiki Masuyama",
+        "Christoph Boeddeker",
+        "Julius Richter",
+        "Kohei Saijo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Teaching Masked Diffusion Language Models to Say Nothing",
+      "link": "https://arxiv.org/abs/2612.16095v1",
+      "summary": "Masked diffusion language models (MDLMs) must fill every supplied mask position, even when the target text does not require every position to be filled. Without the ability to abstain from filling unnecessary positions, MDLMs fail almost completely at structured template infilling. Recent work addresses variable-length generation via special <expand> and <delete> tokens to resize the sequence, but dynamic resizing requires sequential edits and struggles when many sparse slots must be filled simu",
+      "published": "2026-12-10T04:27:47Z",
+      "authors": [
+        "Jacob Devasier"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+      "link": "https://arxiv.org/abs/2612.16093v1",
+      "summary": "We present updated constraints on inflationary gravitational waves (IGWs), parameterized by the tensor-to-scalar ratio $r$ and the tensor spectral tilt $n_{\\rm t}$, using the latest cosmic microwave background (CMB) data from Planck, ACT, BICEP/Keck, and SPT. We find 95% confidence limits of $-1.1 < n_{\\rm t} < 1.5$ and $r < 0.033$, providing the tightest CMB-only constraint on $n_{\\rm t}$ to date. The upper limit on the tensor spectral tilt tightens significantly when data from LIGO-Virgo-KAGRA",
+      "published": "2026-12-10T04:27:21Z",
+      "authors": [
+        "Alexandra Nemtinova",
+        "Santiago Agüí Salcedo",
+        "Christian L. Reichardt",
+        "Jessica A. Zebrowski"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Practical Lifted Sampling for Two-Variable Logic with Counting Quantifiers",
+      "link": "https://arxiv.org/abs/2612.16091v1",
+      "summary": "Constrained sampling aims to generate structured objects that satisfy hard global requirements while following a prescribed distribution. First-order logic provides a compact language for expressing such requirements, and weighted first-order model sampling (WFOMS) turns it into a general sampling framework. Although WFOMS is known to be tractable for the two-variable fragment with counting quantifiers $\\mathbf{C}^2$, an expressive syntactic subclass of first-order logic, the previous lifted sam",
+      "published": "2026-12-10T04:23:05Z",
+      "authors": [
+        "Kuncheng Zou",
+        "Václav Kůla",
+        "Yuanhong Wang",
+        "Yuyi Wang",
+        "Yi Chang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "link": "https://arxiv.org/abs/2612.16090v1",
+      "summary": "Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second case: given relevant experience, does a model take the action it implies? Experience often records cases rather than rules, so the model must infer the rule and judge whether it applies. ExperienceReaderBench (ERB) contains 384 pairs of situations ",
+      "published": "2026-12-10T04:23:02Z",
+      "authors": [
+        "Heng Lu",
+        "Gang Liu",
+        "Hengtao Wu",
+        "Yuxuan Hu",
+        "Guoli Ye"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "link": "https://arxiv.org/abs/2612.16089v1",
+      "summary": "Protein Language Models (pLMs) such as Evolutionary Scale Modeling-2 (ESM-2) have become widely used tools to predict how mutations affect protein stability ($ΔΔG$). They are assumed to be uniformly accurate for all mutation types. This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. While stratifying prediction error, the structural and chemical framework reveals that charge-changing mutations cause significantl",
+      "published": "2026-12-10T04:22:27Z",
+      "authors": [
+        "Krish Gopalan",
+        "Sanjay Balaji"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Rethinking Mutation Testing When the Natural Language Specification Is the Program",
+      "link": "https://arxiv.org/abs/2612.16085v1",
+      "summary": "In AI-assisted software development, developers increasingly write, review, and revise natural language (NL) specifications while implementations are regenerated from them. This shift raises a specification-adequacy question: do the tests exercise what the specification says? We propose SpecMut, which injects small faults into an NL specification, regenerates code from each mutated specification, executes the tests, and maps killed mutants back to specification clauses and tests. The resulting c",
+      "published": "2026-12-10T04:15:05Z",
+      "authors": [
+        "Jinhan Kim",
+        "Paolo Tonella"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "link": "https://arxiv.org/abs/2612.16084v1",
+      "summary": "When the expert weights of a mixture-of-experts (MoE) model exceed the combined capacity of CPU and GPU memory, uniformly lowering their precision can degrade model quality, while loading whole experts from SSD on demand can stall inference. The latter problem is particularly pronounced during prefill and concurrent decoding, when a single forward pass may activate more experts than memory can hold. We present APRO-MoE, an adaptive precision offloading system for local MoE inference. Its nested ",
+      "published": "2026-12-10T04:13:41Z",
+      "authors": [
+        "Wei Xiong",
+        "Jie Zhang",
+        "Zitao Wang",
+        "Yang Tian",
+        "Weihang Ouyang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+      "link": "https://arxiv.org/abs/2612.16083v1",
+      "summary": "Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left incomplete, and characters drift from their reference images. The same failure in the clip generated for a shot may stem from different inputs, such as the prompt, the reference images, or the keyframe, and the clip alone does not reveal which input is responsible. Existing appro",
+      "published": "2026-12-10T04:12:21Z",
+      "authors": [
+        "Hyomin Kim",
+        "Seohwan Yun",
+        "Ye Rin Kim",
+        "Donghwan Chi",
+        "Yongjin Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Towards Membership Inference on the Pretraining Data of Diffusion Language Models",
+      "link": "https://arxiv.org/abs/2612.16080v1",
+      "summary": "Diffusion language models (DLMs) generate text through iterative masked-token denoising and have emerged as a promising alternative to autoregressive language models (ARLMs). Like ARLMs, DLMs may memorize sensitive or copyrighted training data, creating an urgent need for practical auditing methods. However, to the best of our knowledge, no prior work has investigated pretraining membership inference for DLMs. To address this gap, we present DL-MIA, the first systematic framework for pretraining",
+      "published": "2026-12-10T04:10:14Z",
+      "authors": [
+        "Yuanhong Huang",
+        "Huili Wang",
+        "Yufeng Ma",
+        "Yi Luo",
+        "Tao Qi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+      "link": "https://arxiv.org/abs/2612.16079v1",
+      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow th",
+      "published": "2026-12-10T04:09:08Z",
+      "authors": [
+        "Jiaxiang Zhou",
+        "HaoRan Wang",
+        "Qiyuan Zhang",
+        "Xiao Liu",
+        "Yiqun Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "link": "https://arxiv.org/abs/2612.16076v1",
+      "summary": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy O",
+      "published": "2026-12-10T04:03:17Z",
+      "authors": [
+        "Yeyao Tao",
+        "Liaoyaqi Wang",
+        "Elias Stengel-Eskin",
+        "Hong Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation",
+      "link": "https://arxiv.org/abs/2612.16075v1",
+      "summary": "Whole-body controllers keep humanoids balanced, but adapting them to precision manipulation typically requires retraining. Retraining lower bodies or learning task-specific residuals is costly and range-limited, whereas directly overriding arm joints alters encoder feedback to the base policy and triggers arm-body conflict. We present OnCue, a deployment-time method that reuses a fixed whole-body policy alongside an independent arm controller and optional torso support. OnCue predicts the comman",
+      "published": "2026-12-10T04:02:41Z",
+      "authors": [
+        "Keqi Zhu",
+        "Zhengyao Wang",
+        "Zixuan Li",
+        "Chenhan Xiong",
+        "Haoyang Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising",
+      "link": "https://arxiv.org/abs/2612.16073v1",
+      "summary": "Real-world raw image denoising is challenging due to camera-dependent and spatially varying sensor noise. Since collecting paired noisy-clean raw images is costly, self-supervised approaches have emerged as promising solutions. Existing self-supervised raw denoising methods rely on fixed noise parameters or offline calibration, limiting their generalization to unseen imaging conditions. We propose a calibration-free test-time adaptation framework named VISTA for raw denoising, which adapts noise",
+      "published": "2026-12-10T04:01:57Z",
+      "authors": [
+        "Mila Xu",
+        "Xiaotong Luo",
+        "Yuan Gao",
+        "Xin Jin",
+        "Wenjun Zeng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+      "link": "https://arxiv.org/abs/2612.16070v1",
+      "summary": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorporate cross-client context during local attention without directly centralizing raw observations. However, full cross-client KV representation exchange is inefficie",
+      "published": "2026-12-10T03:58:08Z",
+      "authors": [
+        "Gaochang Xie",
+        "Xiumei Deng",
+        "Renchao Xie",
+        "Zehui Xiong",
+        "Tao Huang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+      "link": "https://arxiv.org/abs/2612.16069v1",
+      "summary": "Many problems come with expert rules but few labelled examples. We ask what such rules are worth to a neural network, measured in data, parameters and computation. Rules written as AND/OR/m-of-n theories are compiled into a network whose units carry a learned certainty and a possibly non-monotone verdict. The network is trained by abductive local credit: the repair logic of symbolic theory revision assigns targets to its rule units, example by example, and each unit learns toward its target with",
+      "published": "2026-12-10T03:56:45Z",
+      "authors": [
+        "Diego Armando Resendez Prado"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Matching-Based Evaluation for Dynamic Treatment Regimes",
+      "link": "https://arxiv.org/abs/2612.16068v1",
+      "summary": "Dynamic treatment regimes are commonly evaluated by modeling the sequential treatment assignment, the outcome, or both. Such methods can be sensitive to model misspecification and limited empirical support when few individuals with a given history follow the regime. We instead evaluate multiple prespecified regimes from an outcome-blind design perspective. Using treatment and covariate histories alone, we first construct a common matched sample that improves comparability within each treatment-h",
+      "published": "2026-12-10T03:54:59Z",
+      "authors": [
+        "Tianyang Jiang",
+        "Mengxin Yu",
+        "Ying-Qi Zhao",
+        "Dylan Small",
+        "Ruoqi Yu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Geometric Essence of Inertial Motion",
+      "link": "https://arxiv.org/abs/2612.16066v1",
+      "summary": "We investigate the geometric essence of inertial motion by starting from finite actions of kinematical groups rather than from spacetime metrics or Lie algebras. We first derive the finite fractional-linear transformations associated with the de Sitter and anti-de Sitter groups, and obtain their infinitesimal generators and Lie algebras. By reading off the corresponding coset representatives from these finite actions, we construct the Maurer-Cartan forms and determine the associated geometric st",
+      "published": "2026-12-10T03:53:40Z",
+      "authors": [
+        "Hong-Tu Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Certified Rate Allocation for Correlated Gaussian Multiple-Access Channels",
+      "link": "https://arxiv.org/abs/2612.16064v1",
+      "summary": "Statistics-based uplink rates avoid a new rate decision for each fading realization, but a predicted rate need not be feasible in the next channel. We construct a rate box for a finite-dimensional correlated Gaussian multiple-access channel that lies in the instantaneous capacity region with a prescribed joint probability. The user covariances may differ, be singular, and fail to commute. Our main step is a single conditional Laplace bound. It treats the random interference resolvent and the des",
+      "published": "2026-12-10T03:51:04Z",
+      "authors": [
+        "Rubin Zhang",
+        "Ning Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies",
+      "link": "https://arxiv.org/abs/2612.16062v1",
+      "summary": "The nature of dark matter (DM) remains a major open question. Primordial black holes (PBHs) are an intriguing candidate: although excluded as the entirety of the DM over most mass ranges, they could still account for all of it in the asteroid-mass window, from $\\sim10^{17}$ to $\\sim10^{23}$ g. We develop a new approach to constrain PBHs in this window, based on their capture by main-sequence stars and the resulting stellar destruction.   First, we study PBH capture through adiabatic contraction ",
+      "published": "2026-12-10T03:50:22Z",
+      "authors": [
+        "Nicolas Esser"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A step toward Large and Small Quasi-kernel Conjectures",
+      "link": "https://arxiv.org/abs/2612.16059v1",
+      "summary": "A quasi-kernel of a digraph is an independent set from which every vertex can be reached via a directed path of length at most two. Spiro conjectured that every digraph on $n$ vertices has a quasi-kernel whose closed out-neighborhood contains at least $n/2$ vertices. In this paper, we prove that every digraph $D$ on $n$ vertices admits a quasi-kernel $Q$ such that $$|N_D^+[Q]|\\ge c_1 n^{3/4}$$ for some absolute constant $c_1>0$. More generally, the vertex set of $D$ can be covered by the closed ",
+      "published": "2026-12-10T03:49:04Z",
+      "authors": [
+        "Xiaoyi Wang",
+        "Bin Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
+      "link": "https://arxiv.org/abs/2612.16058v1",
+      "summary": "Part grounding requires locating specific object parts while recognizing when they cannot be visually grounded. Even when an object is visible, its queried part may be absent, occluded, or outside the image. However, existing part-pointing benchmarks primarily evaluate localizable parts, with limited assessment of part-level ungroundability. We introduce Open-Presence Part Grounding, requiring models to localize visually groundable parts and abstain otherwise. To support this task, we construct ",
+      "published": "2026-12-10T03:48:59Z",
+      "authors": [
+        "Yelin Heo",
+        "Jin Hyun Kim",
+        "Sungeun Hong",
+        "Daekyum Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
+      "link": "https://arxiv.org/abs/2612.16054v1",
+      "summary": "Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symboli",
+      "published": "2026-12-10T03:47:35Z",
+      "authors": [
+        "Christian Efraín Maldonado-Sifuentes",
+        "Olga Kolesnikova",
+        "Grigori Sidorov",
+        "Alexander Gelbukh",
+        "Ildar Batyrshin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Synthetic-Diagnostic Framework and Neural Network for Local Plasma Profile Reconstruction from X-Ray Crystal Spectra: Validation on EAST",
+      "link": "https://arxiv.org/abs/2612.16053v1",
+      "summary": "X-ray crystal spectra combine emission from different radii along each line of sight (LOS), so reconstruction of a local ion-temperature \\(T_i\\) profile requires an inversion. A synthetic diagnostic for the EAST combines argon transport, local emission and a ray-traced instrument response to generate detector spectra from prescribed plasma profiles. A neural-network surrogate approximates this forward calculation during Bayesian sampling. In a zero-rotation synthetic benchmark, the surrogate and",
+      "published": "2026-12-10T03:43:30Z",
+      "authors": [
+        "Zichao Lin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
+      "link": "https://arxiv.org/abs/2612.16052v1",
+      "summary": "Vision-language judges rank and train image editors. Since a good edit makes the requested changes and no others, a judge must match each change in the output to the request. ReSwap tests this by holding the output fixed and swapping the request, which turns the same change from requested to unrequested. Preservation scores built on one open base model meet four to twelve of ReSwap's twelve conditions. The one that meets all twelve agrees with experts less often than a count of changed pixels. T",
+      "published": "2026-12-10T03:42:44Z",
+      "authors": [
+        "Sihyun Kim",
+        "Sanghyun Jo",
+        "Kyungsu Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GUIDE: Error-Guided Masking for Diffusion Refinement of Autoregressive Drafts",
+      "link": "https://arxiv.org/abs/2612.16051v1",
+      "summary": "A mistake early in a language model's worked math solution can carry through to the final answer. Speculative Refinement (SpecRef), our state-of-the-art baseline, hides parts of the draft so a diffusion model can fill them in and repair the solution. It edits every draft and hides most of each one, which gives the editor room to make repairs and puts correct answers at risk. This raises two questions: which tokens should the editor rewrite, and which drafts should it edit at all? On development ",
+      "published": "2026-12-10T03:41:44Z",
+      "authors": [
+        "Vedanth Ramanathan",
+        "Shiva Soundappan",
+        "Shyamak Singh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Characterization of the anisotropic dust activity of interstellar comet 3I/ATLAS",
+      "link": "https://arxiv.org/abs/2612.16048v1",
+      "summary": "We constrain the activity geometry of the interstellar comet 3I/ATLAS by combining high-resolution Hubble Space Telescope imaging with multi-epoch Zwicky Transient Facility observations and forward dust-dynamical modeling. The isotropic models explored here fail to reproduce the observed sunward structure, which is better matched by anisotropic emission from a rotating nucleus. Under the adopted prograde interpretation, the preferred solution has a high-obliquity spin state, with \\(I\\simeq85^\\ci",
+      "published": "2026-12-10T03:36:34Z",
+      "authors": [
+        "Bin Liu",
+        "Xiaoping Zhang",
+        "Xiaodong Liu",
+        "Man-To Hui"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "LIFT-RAR: A wideband transmission architecture by leveraging integrated field tuning in Rydberg atomic receivers",
+      "link": "https://arxiv.org/abs/2612.16046v1",
+      "summary": "The vision of future communications demands an integrated space-air-ground network with stringent requirements on receiver sensitivity and power consumption. Rydberg atomic receivers (RARs) have emerged as a promising enabler due to their thermal-noise immunity and ultrahigh sensitivity. However, their practical communication potential is fundamentally constrained by limited instantaneous bandwidth. This paper proposes a wideband transmission architecture that exploits spatial advantages to comp",
+      "published": "2026-12-10T03:35:08Z",
+      "authors": [
+        "Jindiao Huang",
+        "Haifan Yin",
+        "Liangcheng Han"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "How to Train Your Recommender: Ensuring Long-term Fairness",
+      "link": "https://arxiv.org/abs/2612.16045v1",
+      "summary": "Recommendation systems shape our online experience by filtering vast item spaces based on our preferences. However, these systems can inadvertently manifest societal biases, especially as user item interactions evolve over time, e.g., as users repeatedly engage with biased recommendations or as exposure patterns shift due to feedback loops. While most research on fair recommendation systems relies on static fairness solutions such as regularization or re-ranking, fairness in recommendations is i",
+      "published": "2026-12-10T03:33:28Z",
+      "authors": [
+        "Tahsin Alamgir Kheya",
+        "Thommen George Karimpanal",
+        "Mohamed Reda Bouadjenek",
+        "Sunil Aryal"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation",
+      "link": "https://arxiv.org/abs/2612.16044v1",
+      "summary": "TextGrad casts prompt optimization as a textual analogue of stochastic gradient descent, and reports strong results under mini-batch optimization on tasks such as question answering and code generation. However, when TextGrad is applied to open-ended text generation with small batch sizes, we observe unstable optimization dynamics, particularly witnessed by the prompt length. A larger batch size may mitigate this instability, but may fail to accumulate the gradient feedback across the many examp",
+      "published": "2026-12-10T03:32:52Z",
+      "authors": [
+        "Bo Yang",
+        "Christopher Malon",
+        "Bing Bai",
+        "Konosuke Temmei",
+        "Masahiro Kubo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Density Power Factor Adjustment for Adaptive False Discovery Rate Control under Factor Dependence",
+      "link": "https://arxiv.org/abs/2612.16043v1",
+      "summary": "In large-scale testing, latent factors shared by test statistics can compromise false discovery rate control and reduce power. Factor adjustment removes a common component fitted by regressing the statistics on the loadings, where non-null signals act as outliers. Ignoring the proportion of null hypotheses makes testing conservative unless signals are rare. We propose density power factor adjustment, which fits an unnormalized null model whose total mass represents the null proportion. Its singl",
+      "published": "2026-12-10T03:31:10Z",
+      "authors": [
+        "Kazuharu Harada"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A magic-based black hole decoder",
+      "link": "https://arxiv.org/abs/2612.16042v1",
+      "summary": "The complexity of quantum states and transformations has been raised several times in the context of understanding deep puzzles surrounding gravity and black holes. A natural object sitting at the interface of state and unitary complexity is the Choi problem, which asks about the relative complexity of an isometry $V$ and its Choi state $| Ψ^V \\rangle = \\mathcal{I}\\otimes V | Ψ^+ \\rangle$. This problem has also appeared under the name of ``restricted vs unrestricted complexity'' in the context o",
+      "published": "2026-12-10T03:29:00Z",
+      "authors": [
+        "Lana Bozanic",
+        "Kenneth Higginbotham",
+        "Alex May",
+        "Chris Waddell"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
