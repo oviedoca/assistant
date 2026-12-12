@@ -1,0 +1,643 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "link": "https://arxiv.org/abs/2612.17347v1",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This",
+      "published": "2026-12-10T18:59:59Z",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "link": "https://arxiv.org/abs/2612.17346v1",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
+      "published": "2026-12-10T18:59:58Z",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "link": "https://arxiv.org/abs/2612.17345v1",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container ",
+      "published": "2026-12-10T18:59:56Z",
+      "authors": [
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu",
+        "Yi-Ruei Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "link": "https://arxiv.org/abs/2612.17344v1",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of ",
+      "published": "2026-12-10T18:59:55Z",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev",
+        "Fabio Pizzati"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "link": "https://arxiv.org/abs/2612.17342v1",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arb",
+      "published": "2026-12-10T18:59:54Z",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor",
+        "Wei-Chiu Ma"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+      "link": "https://arxiv.org/abs/2612.17343v1",
+      "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes ",
+      "published": "2026-12-10T18:59:54Z",
+      "authors": [
+        "Mengyu Yang",
+        "Oriol Nieto",
+        "Johannes Imort",
+        "Anqi Yang",
+        "Zhiwen Cao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+      "link": "https://arxiv.org/abs/2612.17341v1",
+      "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinemen",
+      "published": "2026-12-10T18:59:51Z",
+      "authors": [
+        "Lille Børresen",
+        "Zhenyao Jiang",
+        "Rowena Davies",
+        "Shijie Zhu",
+        "Ishaan Lohia"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "link": "https://arxiv.org/abs/2612.17340v1",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant R",
+      "published": "2026-12-10T18:59:51Z",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas",
+        "Franco Pellegrini",
+        "Debojyoti Das"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "link": "https://arxiv.org/abs/2612.17336v1",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
+      "published": "2026-12-10T18:59:33Z",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "link": "https://arxiv.org/abs/2612.17334v1",
+      "summary": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this miss",
+      "published": "2026-12-10T18:59:32Z",
+      "authors": [
+        "Elvis Hsieh",
+        "Wen-Han Hsieh",
+        "Zu Wang",
+        "Jiahe Pan",
+        "André Gonçalves Gomes"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "link": "https://arxiv.org/abs/2612.17333v1",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM t",
+      "published": "2026-12-10T18:59:30Z",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "Kilian Lieret",
+        "John Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+      "link": "https://arxiv.org/abs/2612.17332v1",
+      "summary": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and width parameter (\\(w\\)). We explore how these gap parameters affect the resulting distribution of planetesimals and planets formed in the bump. Our simulation framework uses DustPy, a dust and gas evo",
+      "published": "2026-12-10T18:59:19Z",
+      "authors": [
+        "Ramadilen Moodelly",
+        "Ralph E. Pudritz",
+        "Tommy Chi Ho Lau",
+        "Timmy N. Delage"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
+      "link": "https://arxiv.org/abs/2612.17330v1",
+      "summary": "Recently, a bosonic string dual to chiral two-dimensional Yang-Mills at large $N_c$ and finite 't Hooft coupling has been put forward as a non-critical generalization of non-relativistic string theory. We propose that the flux-carrying Euclidean D1-branes that wrap the target torus in this string theory describe the instanton sectors of two-dimensional Yang-Mills. Using a target space regularization, the renormalized disc partition function reproduces the quadratic flux dependence of the instant",
+      "published": "2026-12-10T18:59:02Z",
+      "authors": [
+        "Pronobesh Maity"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+      "link": "https://arxiv.org/abs/2612.17328v1",
+      "summary": "On a half-filled bipartite lattice, the tendency of repulsive electrons to develop staggered order depends on the spectral weight near the Fermi energy. We show that the geometric phase a spinor acquires around a plaquette, encoded in the spin connection, can redistribute this weight and thereby determine whether repulsion generates a fermion mass. Within Hartree theory for the Hubbard model on hyperbolic lattices with open boundary conditions (OBC), the spin connection induces Néel order on a $",
+      "published": "2026-12-10T18:58:52Z",
+      "authors": [
+        "Ana Đorđević",
+        "Vladimir Juričić"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "link": "https://arxiv.org/abs/2612.17326v1",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or ",
+      "published": "2026-12-10T18:58:48Z",
+      "authors": [
+        "Nataliya Kosmyna",
+        "Eugene Hauptmann",
+        "Diane Balallo",
+        "Pattie Maes"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+      "link": "https://arxiv.org/abs/2612.17327v1",
+      "summary": "The origin of large scale cosmic and galactic magnetic fields remains a major open question. The Population (Pop) III.1 model for supermassive black hole (SMBH) seeding predicts that progenitor supermassive stars flash ionized the universe at redshifts of $z\\sim20$ via a burst of overlapping R-type HII regions of typical size $\\sim1$ cMpc. We evaluate the implications of this model for the generation of cosmic magnetic ($B-$) fields that would permeate the intergalactic medium (IGM) and early ga",
+      "published": "2026-12-10T18:58:48Z",
+      "authors": [
+        "Jorie McDermott",
+        "Jonathan C. Tan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "An efficient quantum Fourier transform over the symmetric group",
+      "link": "https://arxiv.org/abs/2612.17325v1",
+      "summary": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that u",
+      "published": "2026-12-10T18:58:45Z",
+      "authors": [
+        "Joel Rajakumar",
+        "Dikshant Rathore",
+        "Leo Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "link": "https://arxiv.org/abs/2612.17324v1",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a co",
+      "published": "2026-12-10T18:58:45Z",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "link": "https://arxiv.org/abs/2612.17323v1",
+      "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for lear",
+      "published": "2026-12-10T18:58:24Z",
+      "authors": [
+        "Deheng Zhang",
+        "Letian Shi",
+        "Sayan Deb Sarkar",
+        "Runyi Yang",
+        "Yuqian Fu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "link": "https://arxiv.org/abs/2612.17321v1",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for t",
+      "published": "2026-12-10T18:58:07Z",
+      "authors": [
+        "Rebecca Farina",
+        "Allen Goodman",
+        "Nikita Makarov",
+        "Clara Fannjiang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "link": "https://arxiv.org/abs/2612.17319v1",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of ",
+      "published": "2026-12-10T18:57:36Z",
+      "authors": [
+        "Tommaso Green",
+        "Ava Batchkala",
+        "Henry Conklin",
+        "Seraphina Goldfarb-Tarrant"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+      "link": "https://arxiv.org/abs/2612.17317v1",
+      "summary": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that gover",
+      "published": "2026-12-10T18:57:20Z",
+      "authors": [
+        "Gaoxiang Zhao",
+        "Geng Chen",
+        "Lingjie Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "link": "https://arxiv.org/abs/2612.17316v1",
+      "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth ",
+      "published": "2026-12-10T18:57:09Z",
+      "authors": [
+        "Gayatri Deshmukh",
+        "Onkar Susladkar",
+        "Kiet A. Nguyen",
+        "Muntasir Wahed",
+        "Halil Ertugrul Aktas"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+      "link": "https://arxiv.org/abs/2612.17315v1",
+      "summary": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. The former scales inversely with the spectral gap, which cannot exceed $2/3$ for entangled graph states under separable measurements. We show that nonadaptive Pauli measurements attain this bound for every entangled graph state, and the bound $1/2$ with only $X$ and $Z$ measurements. This resolves two con",
+      "published": "2026-12-10T18:56:55Z",
+      "authors": [
+        "Chaoxu Li",
+        "Yiwen Wu",
+        "Zihao Li",
+        "Huangjun Zhu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+      "link": "https://arxiv.org/abs/2612.17311v1",
+      "summary": "TRAPPIST-1 is the host star of one of the most extensively studied planetary systems, yet stellar contamination remains a major challenge for interpreting its transmission spectra. To better understand stellar contamination, we investigate the long-term near-infrared variability of TRAPPIST-1 using nine epochs of archival Hubble Space Telescope WFC3/G141 spectra spanning 4.2 years. We find a broadband brightness variation of at least 1.06\\%, with TRAPPIST-1 fading from 2016 toward 2017-2019 and ",
+      "published": "2026-12-10T18:55:46Z",
+      "authors": [
+        "Rachael C. Amaro",
+        "Chia-Lung Lin",
+        "Daniel Apai",
+        "Benjamin V. Rackham",
+        "David Berardo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+      "link": "https://arxiv.org/abs/2612.17307v1",
+      "summary": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs i",
+      "published": "2026-12-10T18:55:02Z",
+      "authors": [
+        "Dinura Dissanayake",
+        "Vishal M. Patel"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Universal local decoders for confined quantum LDPC codes",
+      "link": "https://arxiv.org/abs/2612.17305v1",
+      "summary": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder, inspired by the statistical mechanics of cooling, whose computational efficiency follows directly from the energy landscape of the code. The universality is as follows: given any CSS qLDPC code family with linear confinement, local inference provi",
+      "published": "2026-12-10T18:54:26Z",
+      "authors": [
+        "Siddhant Midha",
+        "Sarang Gopalakrishnan",
+        "Dmitry A. Abanin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+      "link": "https://arxiv.org/abs/2612.17304v1",
+      "summary": "Searches for rare events near detector threshold are often limited by instrumental backgrounds that are difficult to model from first principles. This is the case for ionization-only (S2-only) searches for light dark matter in dual-phase liquid xenon time projection chambers, which reach sub-keV nuclear recoil energies and probe light dark matter candidates in the sub-GeV/c$^2$ to a few GeV/c$^2$ mass range. In XENONnT, the S2-only search is limited by instrumental backgrounds such as delayed el",
+      "published": "2026-12-10T18:54:20Z",
+      "authors": [
+        "E. Aprile",
+        "J. Aalbers",
+        "K. Abe",
+        "M. Abu Rmilah",
+        "M. Adrover"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "link": "https://arxiv.org/abs/2612.17303v1",
+      "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calendar time than the interactions it is tested on. A deployed model never has that information. We introduce KT-Timeline, a paired protocol that measures what this does to reported accuracy. On five publi",
+      "published": "2026-12-10T18:53:47Z",
+      "authors": [
+        "Haiwei Yu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Optimal Estimator for the Trispectrum Amplitude Given a Model in the Isotropic Basis",
+      "link": "https://arxiv.org/abs/2612.17301v1",
+      "summary": "In this work, we evaluate the optimal estimator for the trispectrum using the isotropic basis functions, providing a general framework that may be applied to different theoretical trispectrum models. By exploiting the separability of the radial coefficients and the spherical-harmonic representation of the isotropic basis functions, we show that the estimator may be expressed in terms of convolutions of filtered density fields. We investigate two different approaches: a cubic-linear contribution,",
+      "published": "2026-12-10T18:53:36Z",
+      "authors": [
+        "William Ortolá Leonard",
+        "Zachary Slepian"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Gaussian Process Regression with Ordinal Mixed Inputs",
+      "link": "https://arxiv.org/abs/2612.17297v1",
+      "summary": "Regression in science and engineering often involves both quantitative and categorical predictors. Even at fixed quantitative covariates, an ordinal level can conceal how the response depends on a continuous input that varies within that level. Our errors-in-variables Gaussian process (EIV--GP) links the ordinal measurements to individual continuous inputs and models the mean response as a function of those inputs and the quantitative covariates. Exact measurements from a subset of individuals c",
+      "published": "2026-12-10T18:51:58Z",
+      "authors": [
+        "Sheng Jiang",
+        "Penghui Fu",
+        "Xinye Chen",
+        "Jianhua Z. Huang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+      "link": "https://arxiv.org/abs/2612.17296v1",
+      "summary": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level n",
+      "published": "2026-12-10T18:51:29Z",
+      "authors": [
+        "Xinru Tang",
+        "Omprakash Chandra",
+        "Abhikbrata Sarkar",
+        "Ji Zou",
+        "Jelena Klinovaja"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+      "link": "https://arxiv.org/abs/2612.17289v1",
+      "summary": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within matched image sets a",
+      "published": "2026-12-10T18:48:41Z",
+      "authors": [
+        "Navve Wasserman",
+        "Colin Conwell"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Gaussian Fluctuations of Measurable Observables of Stochastic Partial Differential Equations",
+      "link": "https://arxiv.org/abs/2612.17288v1",
+      "summary": "We develop a localization approach to quantitative central limit theorems for spatial averages of measurable observables of solutions to stochastic partial differential equations. We combine spatial localization with Stein's method and impose no regularity assumptions on the observables.   For the one-dimensional stochastic wave equation driven by Gaussian or pure-jump Lévy space-time white noise, we exploit finite propagation of the solution to obtain bounds in Kolmogorov distance of order $R^{",
+      "published": "2026-12-10T18:47:58Z",
+      "authors": [
+        "Dionysis Milesis",
+        "Richard Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "link": "https://arxiv.org/abs/2612.17287v1",
+      "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that ",
+      "published": "2026-12-10T18:47:10Z",
+      "authors": [
+        "Masao Someki",
+        "Samuele Cornell",
+        "Kuang-Da Wang",
+        "Shinji Watanabe"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+      "link": "https://arxiv.org/abs/2612.17286v1",
+      "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe fru",
+      "published": "2026-12-10T18:47:06Z",
+      "authors": [
+        "Arnab Bachhar",
+        "Tushar Kumar Jain",
+        "Raghav G. Jha",
+        "Alexander F. Kemper",
+        "Nicholas J. Mayhall"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "link": "https://arxiv.org/abs/2612.17285v1",
+      "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in pai",
+      "published": "2026-12-10T18:46:30Z",
+      "authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng",
+        "Yuhang Gan",
+        "Xin Eric Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "link": "https://arxiv.org/abs/2612.17284v1",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video c",
+      "published": "2026-12-10T18:46:25Z",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "link": "https://arxiv.org/abs/2612.17277v1",
+      "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework built on this principle with 32k/3.7k/7.6k train/val/test samples. DocTwin spans six public corpora of ",
+      "published": "2026-12-10T18:44:12Z",
+      "authors": [
+        "Qianqi Yan",
+        "Richard Y. Chen",
+        "Chi Zhang",
+        "Daniel Cociorva",
+        "Xin Eric Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+      "link": "https://arxiv.org/abs/2612.17275v1",
+      "summary": "Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions but cannot show which states the data support and which partition a continuum. To locate discrete structure in disease trajectories, we introduce Discreteness Profiling by Guided Perturbation (dPRO). dPRO refits a state model to random subsets and guided subsets enriched for state-like trajectories. Discrete states should recur in",
+      "published": "2026-12-10T18:42:50Z",
+      "authors": [
+        "Susanne Weber",
+        "Clemens Schächter",
+        "Sibylle Frase",
+        "Emiel van den Hoven",
+        "Martin Wolkewitz"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+      "link": "https://arxiv.org/abs/2612.17272v1",
+      "summary": "A dynamics model trained on consistently wrong logs can make MPPI confidently unsafe. When faulty logs form a majority in a regime, the logs alone cannot reliably identify which group matches the deployed robot. FACT (Failure-Anchored Curation of Training logs) uses a short trusted trajectory from that robot, typically a failure, as an attribution target. It removes every log whose mean gradient-alignment score opposes the reference and retrains, with no removal count to tune. On a quadrotor sim",
+      "published": "2026-12-10T18:41:47Z",
+      "authors": [
+        "Apurba Bose",
+        "Soovadeep Bakshi",
+        "Jiachen Li",
+        "Dongmei Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "link": "https://arxiv.org/abs/2612.17271v1",
+      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local i",
+      "published": "2026-12-10T18:41:41Z",
+      "authors": [
+        "Hanav Modasiya",
+        "R. Patrick Xian",
+        "Ahmed Alaa",
+        "Reza Abbasi-Asl"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Massively Parallel Simulation of Peptide Interactions",
+      "link": "https://arxiv.org/abs/2612.17267v1",
+      "summary": "Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica exchange molecular dynamics that enables concurrent simulation of many distinct molecular systems on graphics processing units. Using Replix, we generate ReplixDB, a dataset of 277,886 all-atom implicit-solvent",
+      "published": "2026-12-10T18:38:44Z",
+      "authors": [
+        "Charlie B. Tan",
+        "Sebastian Pujalte Ojeda",
+        "Alex Abrudan",
+        "Saifuddin Syed",
+        "Michele Vendruscolo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations",
+      "link": "https://arxiv.org/abs/2612.17266v1",
+      "summary": "Quasinormal modes (QNMs) describe open optical cavities and, once quantized, enable ab initio quantum optics models. Their use is limited by specialized frequency-domain solvers and by the regularized fields that the quantized theory requires. We show that ordinary finite-difference time-domain (FDTD) simulations remove both limitations. A single dipole run yields the normalized QNMs, by harmonic inversion and Green-function residues, without an eigensolver or a normalization integral, and two s",
+      "published": "2026-12-10T18:36:09Z",
+      "authors": [
+        "S. Hughes"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography",
+      "link": "https://arxiv.org/abs/2612.17264v1",
+      "summary": "We study the relaxation of axial charge in $(1+1)$-dimensions, which is governed by the chiral anomaly: $\\partial_i j^i_A=(q/π)E$ where $E$, the electric field, is the current of a $(-1)$-form symmetry with the $θ$-angle as its background field. This is the sector of the $(3+1)$-dimensional problem which survives in a strong magnetic field, in the lowest Landau level. We construct a minimal holographic model, a compact Maxwell--BF theory in $\\text{AdS}_3$ whose propagating sector is locally a Pr",
+      "published": "2026-12-10T18:35:35Z",
+      "authors": [
+        "Arpit Das",
+        "Samim Ul Islam"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Learning Acoustic Scene Decomposition",
+      "link": "https://arxiv.org/abs/2612.17263v1",
+      "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions. We instead pose it as a single inverse problem and present ASCEND, a diffusion-based framework that recovers all com",
+      "published": "2026-12-10T18:35:09Z",
+      "authors": [
+        "Yiduo Hao",
+        "Zitong Lan",
+        "Mingmin Zhao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+      "link": "https://arxiv.org/abs/2612.17262v1",
+      "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural language whereas decipherments fail. Here, an analysis of a locked single-codex partition leaving 12",
+      "published": "2026-12-10T18:34:50Z",
+      "authors": [
+        "Per E. Kummervold"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+      "link": "https://arxiv.org/abs/2612.17260v1",
+      "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget, despite stale gradients. We introduce PipeTempo, which sets each pipeline stage's accumulation interval from its local ",
+      "published": "2026-12-10T18:34:15Z",
+      "authors": [
+        "Artavazd Maranjyan",
+        "Philip Zmushko",
+        "Dan Alistarh",
+        "Volkan Cevher"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "link": "https://arxiv.org/abs/2612.17256v1",
+      "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate t",
+      "published": "2026-12-10T18:32:30Z",
+      "authors": [
+        "Tatiana Bielakova"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+      "link": "https://arxiv.org/abs/2612.17253v1",
+      "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entro",
+      "published": "2026-12-10T18:30:52Z",
+      "authors": [
+        "Md. Ajwad Hossain"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
