@@ -1,0 +1,630 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs",
+      "link": "https://arxiv.org/abs/2612.22224v1",
+      "summary": "This paper proposes a hybrid architecture for diagnosing cyber-physical systems that decouples structured symptom extraction from large language model (LLM) based reasoning. A timed automaton and deviation analysis produce severity-scored findings anchored in a knowledge graph combining AutomationML plant topology, Sensor, Observation, Sample, and Actuator/Semantic Sensor Network (SOSA/SSN) observation semantics, and behavioral state descriptions expressed via OpenMath. The LLM accesses this gra",
+      "published": "2026-12-14T13:19:06Z",
+      "authors": [
+        "Franz Christopher Kunze",
+        "Felix Leonhard Janzen",
+        "Manjinder Singh",
+        "Tom Westermann",
+        "Alexander Diedrich"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Testing the Limits of a Magnetic Dipole: Cross-Wavelength Predictions for a Rapidly Rotating Massive White Dwarf",
+      "link": "https://arxiv.org/abs/2612.22222v1",
+      "summary": "A physical model that fits one spectral region does not necessarily predict another. In $\\sim 10^2$ MG white dwarfs, field strength, viewing geometry, and radiative transfer are tightly coupled, making cross-wavelength tests especially diagnostic. We identify such a testbed in GALEX J052449.7-302020, a rapidly rotating massive white dwarf with a 13.2-minute period recovered across twelve years of multi-survey photometry. Phase-resolved archival VLT/X-shooter spectroscopy confirms Zeeman-shifted ",
+      "published": "2026-12-14T13:17:51Z",
+      "authors": [
+        "Tao Xiang",
+        "Tianwen Wei"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CoHiKer++: Towards End-to-End Linux Kernel Fault Repair",
+      "link": "https://arxiv.org/abs/2612.22221v1",
+      "summary": "Automated Linux kernel repair remains challenging because identifying faulty code does not directly translate into generating correct patches. Existing approaches largely address fault localization and repair separately, leaving valuable root-cause evidence underutilized. To improve fault localization, we previously proposed CoHiKer, which leverages contrastive reasoning over passing and failing executions to identify faulty code and its underlying causes. However, it stops at localization witho",
+      "published": "2026-12-14T13:17:37Z",
+      "authors": [
+        "Dong Wang",
+        "Yesong Pang",
+        "Haichi Wang",
+        "Yingquan Zhao",
+        "Mei Yu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+      "link": "https://arxiv.org/abs/2612.22219v1",
+      "summary": "Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. We combine it with a hybrid design in which a few real controls correct the risk level of the model. ",
+      "published": "2026-12-14T13:16:44Z",
+      "authors": [
+        "Yunlong Wang",
+        "David Ka-Wai Yung",
+        "Jay Nanavati",
+        "Xinyan Li",
+        "Raja Shankar"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Variable selection with regular vine copulas: Markov blanket recovery by voting over structures",
+      "link": "https://arxiv.org/abs/2612.22211v1",
+      "summary": "We study variable selection through recovery of the Markov blanket of a response $Y$ from regular vine copulas fitted to $(Y,X_1,\\dots,X_p)$. Each pair $\\{Y,X_j\\}$ is the conditioned set of exactly one edge of a regular vine, and $X_j$ is a \\emph{neighbour} of $Y$ when that edge does not carry the independence copula. Under the simplifying assumption and faithfulness to a directed acyclic graph, $X_j$ is a neighbour if and only if the conditioning set of its edge with $Y$ does not d-separate the",
+      "published": "2026-12-14T13:14:11Z",
+      "authors": [
+        "Daniel Garzón Rodríguez",
+        "Mario E. Arrieta-Prieto"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Neural Networks Trained with Gradient Descent Provably Learn Brittle Classifiers on Natural Image Datasets",
+      "link": "https://arxiv.org/abs/2612.22210v1",
+      "summary": "Why do modern architectures trained on natural image datasets learn classifiers that are highly susceptible to small perturbations of the input? In this paper we show that the answer may rely on the interaction between the dynamics of randomly initialized gradient descent and the statistics of natural images. We leverage well-known properties of natural images which imply that natural image datasets approximately lie on a low dimensional linear subspace of the input and we prove that for such tr",
+      "published": "2026-12-14T13:13:50Z",
+      "authors": [
+        "Eitan Rabinovich",
+        "Yair Weiss"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Data-Efficient Control for Office Buildings with Generalized Model-based MPC",
+      "link": "https://arxiv.org/abs/2612.22209v1",
+      "summary": "A Generalized Model (GM) is pretrained on a wide variety of source buildings and requires minimal building expertise and data availability to enable advanced MPC control in target buildings. However, the MPC effectiveness was only tested in restricted building simulations with partially simplified physical properties. This work extends the idea of GM-based MPC to simulated complex multi-zone office buildings, on average yielding at least 51.6% lower overall costs (combination of thermal discomfo",
+      "published": "2026-12-14T13:13:37Z",
+      "authors": [
+        "Felix Koch",
+        "Fabian Raisch",
+        "Benjamin Schäfer",
+        "Benjamin Tischler"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
+      "link": "https://arxiv.org/abs/2612.22208v1",
+      "summary": "Learning from diverse robot embodiments requires VLA models to capture both shared manipulation skills and embodiment-specific kinematics, making effective representations of robot structure important for policy learning and cross-embodiment generalization. We propose KA-VLA, a kinematics-aware vision-language-action model that explicitly conditions action generation on robot morphology. At its core is a structure encoder that uses the Product-of-Exponentials (POE) formulation to encode diverse ",
+      "published": "2026-12-14T13:13:00Z",
+      "authors": [
+        "Bing Huang",
+        "Xin Deng",
+        "Liulong Ma",
+        "Yunfan Fu",
+        "Bo Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI",
+      "link": "https://arxiv.org/abs/2612.22206v1",
+      "summary": "Routine cardiac magnetic resonance (CMR) imaging acquires thick two-dimensional slices separated by large gaps. This leaves the anatomy between imaging planes unobserved, making volumetric reconstruction ill-posed. Continuous representations offer acquisition-aware reconstruction, but conventional implicit and explicit methods require subject-specific optimization and rely on their inductive biases to interpolate missing anatomy. We propose to amortize this inverse problem across a population by",
+      "published": "2026-12-14T13:12:42Z",
+      "authors": [
+        "Niklas Bubeck",
+        "Nil Stolt-Anso",
+        "Daniel Rueckert"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree",
+      "link": "https://arxiv.org/abs/2612.22204v1",
+      "summary": "A total coloring of a graph assigns colors to its vertices and edges so that adjacent vertices, adjacent edges, and each edge and its ends receive different colors. The Total Coloring Conjecture of Behzad and Vizing asserts that every simple graph of maximum degree \\(Δ\\) has a total coloring with \\(Δ+2\\) colors. It is known for \\(Δ\\le5\\), and for larger \\(Δ\\) the results confirming it for general graphs require \\(Δ\\) to be at least about half the number of vertices. Molloy and Reed showed that \\",
+      "published": "2026-12-14T13:10:39Z",
+      "authors": [
+        "Guantao Chen",
+        "Frederic Folz",
+        "Songling Shan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams",
+      "link": "https://arxiv.org/abs/2612.22203v1",
+      "summary": "Multimodal early depression detection (MEDD) from social media streams aims to identify depressed users as early as possible by chronologically observing their posted videos. Unlike static video-level depression detection, MEDD requires models to handle noisy longitudinal multimodal signals and dynamically decide whether to issue an alert or wait for further evidence. Existing methods usually rely on simple feature concatenation and timestep-wise supervised classification, leading to weak tempor",
+      "published": "2026-12-14T13:10:32Z",
+      "authors": [
+        "Yixin Sun",
+        "Bichen Wang",
+        "Yufei Hou",
+        "Weixiang Zhao",
+        "Yu Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "BloqSeed: a matched-control hardware test of a quantum seeding stage for low-autocorrelation binary sequences up to N = 67",
+      "link": "https://arxiv.org/abs/2612.22202v1",
+      "summary": "BloqSeed is a hybrid method for the low-autocorrelation binary sequence (LABS) problem in which a shallow, problem-encoded quantum circuit supplies candidate sequences to a classical memetic tabu search. We test its quantum stage on two IBM Heron processors for odd lengths $N = 21$--$67$, using 10--33 qubits (one per free spin of a skew-symmetric encoding), and pair every encoded circuit with a gate-for-gate control whose coefficients carry random signs. The encoded circuit gives a lower mean en",
+      "published": "2026-12-14T13:10:29Z",
+      "authors": [
+        "Karthikeya Machiraju",
+        "Sreekuttan L S"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Anomalous Klein-type sub-barrier transmission in fractional quantum mechanics",
+      "link": "https://arxiv.org/abs/2612.22201v1",
+      "summary": "Fractional quantum mechanics generalizes standard quantum theory to systems whose kinetic operator is a fractional Laplacian of order $0<α<2$. This makes the Schrödinger equation spatially nonlocal and replaces the Wiener paths in the path integral with Lévy motion trajectories. In this work, we show that fractional quantum dynamics gives rise to a Klein-type effect, in which the anomalous quantum transparency of potential barriers is caused by spatial nonlocality rather than by relativistic eff",
+      "published": "2026-12-14T13:09:12Z",
+      "authors": [
+        "R. T. Sibatov",
+        "Z. Z. Alisultanov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+      "link": "https://arxiv.org/abs/2612.22199v1",
+      "summary": "A pretrained vision-language-action (VLA) policy may propose transporting an object even when the preceding grasp fails. A robot-use agent therefore needs to check what happened before deciding how to execute the next action. We introduce RUA-ICL, a framework that uses reference examples and the robot's execution history to guide these decisions. Its unified interaction context records what the robot observes, what action is proposed, what is executed, and what happens afterward. Reference examp",
+      "published": "2026-12-14T13:09:00Z",
+      "authors": [
+        "Ziyang Chen",
+        "Longfei Li",
+        "Fan Du",
+        "Qingchi Yu",
+        "Xinrun Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Stability of dyonic hairy black holes in $U(1)$ gauge-invariant scalar-vector-tensor theories with cubic and quartic interactions",
+      "link": "https://arxiv.org/abs/2612.22197v1",
+      "summary": "We investigate the linear stability of static and spherically symmetric dyonic hairy black holes in $U(1)$ gauge-invariant scalar-vector-tensor theories including quadratic, cubic, and quartic interactions. We restrict the quartic couplings to those yielding second-order covariant field equations and retain the mixing between odd- and even-parity perturbations in the quadratic action. For the five propagating modes in the $\\ell\\geq2$ sector, we derive the no-ghost and high-frequency radial and a",
+      "published": "2026-12-14T13:08:36Z",
+      "authors": [
+        "Shunta Nishimura",
+        "Masaki Kitagawa",
+        "Naoki Tsukamoto",
+        "Ryotaro Kase"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Posterior Tail Indices and the Existence of Posterior Moments in Binary Regression under Separation",
+      "link": "https://arxiv.org/abs/2612.22195v1",
+      "summary": "Under complete or quasi-complete separation, the likelihood of a binary regression model fails to decay along a polyhedral cone of coefficient directions, and the posterior tails are inherited from the prior. With independent heavy-tailed priors, such as Cauchy and Student-$t$ defaults, the posterior is proper, yet posterior means, variances and Monte Carlo standard errors may not exist. Existing results characterise only the posterior mean. For the logit, probit and other light-tailed links, an",
+      "published": "2026-12-14T13:07:46Z",
+      "authors": [
+        "Oktay Karakuş",
+        "Can Eyüpoğlu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Stability Theory of Cross-Validation: Bias and Variance in High Dimensions",
+      "link": "https://arxiv.org/abs/2612.22189v1",
+      "summary": "Cross-validation estimates prediction risk using models trained on subsets of the available observations. In the proportional high dimensional regime, where both the number of observations $n$ and dimension of parameter $p$ grow to infinity with $γ_n=n/p\\toγ\\in(0,\\infty)$, the resulting discrepancy in training sample size can substantially affect its accuracy as an estimator of the prediction risk of the full-data fit. We develop a general, non-asymptotic stability framework that characterizes t",
+      "published": "2026-12-14T13:06:15Z",
+      "authors": [
+        "Haolin Zou",
+        "Kamiar Rahnama Rad",
+        "Arian Maleki"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling",
+      "link": "https://arxiv.org/abs/2612.22185v1",
+      "summary": "Accurate multi-zone indoor temperature prediction supports energy-efficient building operation, but requires capturing thermal interactions whose effective behavior is difficult to specify in real buildings. Building topology identifies which zones exchange heat, while outdoor conditions, solar radiation, HVAC systems, and occupancy contribute through distinct physical mechanisms. Representing a building as a graph captures its connectivity, but does not by itself describe how different sources ",
+      "published": "2026-12-14T13:03:53Z",
+      "authors": [
+        "Leandro Von Krannichfeldt",
+        "Vinay Sharma",
+        "Ján Drgoňa",
+        "Kristina Orehounig",
+        "Olga Fink"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid",
+      "link": "https://arxiv.org/abs/2612.22184v1",
+      "summary": "Conversational agents based on LLMs are increasingly used as interfaces to organizational knowledge. In many deployments, however, such architectures rely on centralized data repositories, creating a tension between technical convenience and data sovereignty, particularly in federated organizational settings, where knowledge is inherently distributed across organizational units and governed by fine-grained access rights.   This paper presents a decentralized chatbot architecture based on Solid t",
+      "published": "2026-12-14T13:03:38Z",
+      "authors": [
+        "Vanessa Frohn",
+        "Florian Hölken",
+        "André Pomp"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Constraining the radio spectral energy distribution of active and star-forming galaxies in the COSMOS field",
+      "link": "https://arxiv.org/abs/2612.22183v1",
+      "summary": "We construct the average radio spectral energy distribution (RSED) for active galactic nuclei (AGN) and star-forming galaxies (SFGs) in the COSMOS field, using new LOFAR observations at 144 MHz (rms ~100 uJy/beam, resolution 15\" x 6\"), together with GMRT 325/610 MHz and VLA-COSMOS 1.4/3 GHz data. The AGN sample comprises radio-excess AGN (RxAGN, 0<=z<=4, 24<=log10(L_1.4GHz [W/Hz])<=26), while the SFG sample consists of highly star-forming galaxies (HSFGs, SFR>=100 Msun/yr, 0.3<=z<=4). We build a",
+      "published": "2026-12-14T13:03:22Z",
+      "authors": [
+        "Loukas Doukas",
+        "Eleni Vardoulaki",
+        "Timothy Shimwell",
+        "Shuowen Jin",
+        "Krešimir Tisanić"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication",
+      "link": "https://arxiv.org/abs/2612.22179v1",
+      "summary": "Correctly predicting the channel is crucial for tackling the issue of channel aging in mobile communications, where channels change quickly over time. Current methods for predicting channels mostly rely on processing signals in sequence, meaning the channel for the upcoming frame is predicted one at a time. Consequently, as frames progress, the precision of these predictions tends to decline because errors tend to accumulate during the sequential prediction process. For preliminary research aime",
+      "published": "2026-12-14T13:00:03Z",
+      "authors": [
+        "Qiuheng Zhou",
+        "Sergiy Melnyk",
+        "Donglin Wang",
+        "Hans D. Schotten"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+      "link": "https://arxiv.org/abs/2612.22178v1",
+      "summary": "Vision-Language-Action (VLA) models trained on task-level demonstrations must jointly capture task intentions and diverse local manipulation behaviors, making it difficult to explicitly organize, invoke, and selectively improve individual skills.We propose Skill4Harness, a Robot Use Agent (RUA) system that organizes robot capabilities into callable, skill-specific harnesses, each backed by a dedicated VLA expert. Central to our approach is restructuring task-level demonstrations into skill segme",
+      "published": "2026-12-14T12:59:22Z",
+      "authors": [
+        "Peixuan Song",
+        "Qingchi Yu",
+        "Yezhen Wang",
+        "Ruping Chen",
+        "Samith Va"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Charge-resolved spectral sum rule and relaxation control in dissipative XXZ spin systems",
+      "link": "https://arxiv.org/abs/2612.22177v1",
+      "summary": "We derive an exact spectral sum rule for spin-1/2 networks with pairwise XXZ interactions and correlated excitation-raising and lowering Lindblad jumps. The mean decay rate, including the stationary zero where present, is identical in every excitation-number-difference sector and depends only on the trace of the full Kossakowski matrices. The identity fixes the finite-time volume contraction in each physical charge subspace. At a common faithful stationary state and fixed Kossakowski trace, impr",
+      "published": "2026-12-14T12:57:19Z",
+      "authors": [
+        "Alireza Nourmandipour",
+        "Roohollah Aliabadi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Wireless Foundation Model with Low-Rank Masking Strategy",
+      "link": "https://arxiv.org/abs/2612.22174v1",
+      "summary": "Wireless foundation models (WFMs) have demonstrated strong generalization ability across multiple wireless tasks. Existing WFMs typically adopt masked autoencoder (MAE) architectures originally designed for natural images, where random masking is used during pretraining. However, due to characteristics of wireless propagation, the random masking strategy is generally suboptimal for WFMs, since the stable and dominant channel information is mainly concentrated in the low-rank subspace. To address",
+      "published": "2026-12-14T12:55:39Z",
+      "authors": [
+        "Wuxia Hu",
+        "Caili Guo",
+        "Yang Yang",
+        "Yuanhao Cui",
+        "Dong Wei"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Structure-Aware Exact Peeling for the Minimum Birkhoff Decomposition, with a Controlled Test of QAOA Proposals",
+      "link": "https://arxiv.org/abs/2612.22172v1",
+      "summary": "We study the Minimum Birkhoff Decomposition problem: writing a doubly stochastic matrix as a convex combination of the fewest permutation matrices. Our solver builds every decomposition by exact peeling: for sparse matrices, a frequent-value rule that infers likely weights from repeated residual values, with a consistency cost and an ownership penalty that excludes cells belonging to other terms; for dense matrices, a max-min rule with a residual tie-break. Large neighbourhood search and exact M",
+      "published": "2026-12-14T12:55:12Z",
+      "authors": [
+        "Karthikeya Machiraju",
+        "Sreekuttan L S"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Clock Remembers What the Horizon Forgets: Displacement Memory of Two Nearly-AdS$_2$ Black Holes",
+      "link": "https://arxiv.org/abs/2612.22171v1",
+      "summary": "Gravitational memory is the permanent offset that a burst of radiation leaves on distant clocks and rulers, even though spacetime returns to its original state. We ask whether a nearly-AdS$_2$ black hole can keep such a record. We couple two SYK systems with independent disorder by a bilinear link that is switched on and later off. The bulk dual is two disconnected Jackiw--Teitelboim black holes whose matter fields are joined only at their boundaries, by a time-dependent double-trace condition. ",
+      "published": "2026-12-14T12:54:34Z",
+      "authors": [
+        "Ali Vahedi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise",
+      "link": "https://arxiv.org/abs/2612.22169v1",
+      "summary": "We present Nowsemble, a multimodal graph neural network that generates distinct precipitation scenarios every five minutes for two hours over the Nordic radar domain. The model uses raw radar and station observations as separate inputs and a station-adjusted radar archive as its precip- itation target. Nowsemble blends these observations with recent lightning strike counts and the latest analysis from the MetCoOp Ensemble Prediction System (MEPS). This paper extends our earlier multimodal nowcas",
+      "published": "2026-12-14T12:54:11Z",
+      "authors": [
+        "Oph{é}lia Miralles",
+        "Håvard Homleid Haugen",
+        "M{á}t{é} Mile",
+        "Christoffer Artturi Elo",
+        "Ivar Seierstad"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Large harmonic functions for the fractional \\(p\\)-Laplacian",
+      "link": "https://arxiv.org/abs/2612.22168v1",
+      "summary": "We study large harmonic functions for the fractional \\(p\\)-Laplacian in bounded \\(C^2\\) domains, that is, solutions of   \\[   (-Δ_p)^su=0\\quad\\text{in }Ω,\\qquad u=0\\quad\\text{in }\\R^N\\setminusΩ,   \\]   that blow up at \\(\\partialΩ\\). Their natural boundary scale is \\(d^{\\bs}\\), where \\(d(x)=\\mathrm{dist}(x,\\partialΩ)\\) and \\(\\bs=\\bs(s,p)<0\\) is the exponent for which \\((x_N)_+^{\\bs}\\) is \\((s,p)\\)-harmonic in the half space. Every solution which is \\(o(d^{\\bs})\\) at the boundary vanishes identica",
+      "published": "2026-12-14T12:53:34Z",
+      "authors": [
+        "Leandro M. Del Pezzo",
+        "Alexander Quaas"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+      "link": "https://arxiv.org/abs/2612.22166v1",
+      "summary": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present an innovative specification-driven framework organized around three pillars: understand before modernizing, modernize with AI, and validate with confidence. It combines evidence-linked reverse engineering, explicit rules",
+      "published": "2026-12-14T12:53:19Z",
+      "authors": [
+        "Enkhzol Dovdon",
+        "Marc Hutten",
+        "Cor Stienstra",
+        "Marco Boeve"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Invariant Distributional Prediction: A Generative Approach under Exogenous Shifts",
+      "link": "https://arxiv.org/abs/2612.22164v1",
+      "summary": "We study prediction under distribution shifts induced by an exogenous variable, which is observed during training time but unavailable at test time. Under hidden confounding, such shifts change both the marginal distribution of the covariates and the conditional distribution of the target given the covariates, causing predictors optimized for the training distribution to generalize poorly. In this setting, our aim is to learn a stable predictor even when the structural outcome function is not id",
+      "published": "2026-12-14T12:52:05Z",
+      "authors": [
+        "Anastasiia Holovchak",
+        "Sorawit Saengkyongam",
+        "Nicolai Meinshausen",
+        "Xinwei Shen",
+        "Nicola Gnecco"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Clustered Supernovae in a Two-Phase Interstellar Medium",
+      "link": "https://arxiv.org/abs/2612.22163v1",
+      "summary": "Supernovae often explode in spatially and temporally clustered environments, producing superbubbles that evolve differently from isolated remnants. Using the GPU-accelerated Eulerian hydrodynamics code GAMER-2, we perform three-dimensional hydrodynamic simulations of superbubbles in a two-phase interstellar medium, focusing on the effects of the explosion interval and spatial distribution of explosion sites. Based on shell-formation scales from our single-supernova simulations, we derive piecewi",
+      "published": "2026-12-14T12:51:58Z",
+      "authors": [
+        "Mutian Zhang",
+        "Yuri Oku",
+        "Kentaro Nagamine"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Weighted Monophonic-Convex Optimization on Chordal Graphs via Clique-Tree Dynamic Programming",
+      "link": "https://arxiv.org/abs/2612.22162v1",
+      "summary": "We study the count-constrained maximum-weight monophonic-convex set problem on a chordal graph $H$ with $n$ vertices. Given a designated vertex set $A\\subseteq V(H)$ and vertex weights, the goal is to compute the maximum weight of a monophonically convex set at every possible intersection size with $A$. We give an exact dynamic program on a rooted clique tree. Its boundary-compressed states retain only vertices that appear in parent or child separators; private vertices are optimized through cou",
+      "published": "2026-12-14T12:51:40Z",
+      "authors": [
+        "Tian Zhang",
+        "Xiaonan Fang",
+        "Zhirong Su"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
+      "link": "https://arxiv.org/abs/2612.22161v1",
+      "summary": "Acceptance testing checks whether software behaves as its stakeholders intended and, like any testing, needs an oracle: a trustworthy reference for correct behaviour. For acceptance testing, this oracle is the requirements and design, not the implementation, because the implementation is the artifact under test, and consulting its behaviour during generation can turn a defect into the expected result. Lacking this signal, single-pass LLM generators produce generic steps that miss requirements-sp",
+      "published": "2026-12-14T12:51:29Z",
+      "authors": [
+        "Fanyu Wang",
+        "Chetan Arora",
+        "Yonghui Liu",
+        "Chakkrit Tantithamthavorn",
+        "Aldeida Aleti"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+      "link": "https://arxiv.org/abs/2612.22157v1",
+      "summary": "Long-form multimodal generation can drift from visual evidence once an unsupported premise enters the context and later tokens elaborate on it. This propagation is consequential in detailed captions, accessibility descriptions, and agentic pipelines, where generated text becomes evidence for subsequent reasoning. We introduce Counterfactual-Oriented Hallucination Propagation Blocking (COHPB), a decoding framework that targets object-level hallucination before a false premise seeds a longer chain",
+      "published": "2026-12-14T12:49:08Z",
+      "authors": [
+        "Juncong Xiang",
+        "Qingmei Tang",
+        "Xiulei Wang",
+        "Mengmeng Wang",
+        "Jiahao Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Correlated Rayleigh Fading Modeling and Evaluation of Near-Field XL-MIMO Systems",
+      "link": "https://arxiv.org/abs/2612.22156v1",
+      "summary": "Traditional wireless communication systems have predominantly operated in the far-field region of antenna arrays. However, the deployment of extremely large multiple-input multiple-output (XL-MIMO) arrays is expected to shift future wireless communication toward the radiative near-field, which may extend over distances of several hundred meters. This transition introduces new challenges and opportunities for improving wireless network capacity. One major challenge is the absence of stochastic ch",
+      "published": "2026-12-14T12:48:33Z",
+      "authors": [
+        "Mahmoud Zaher",
+        "Emil Björnson"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FUSED: An electron-density foundation model for large-scale materials",
+      "link": "https://arxiv.org/abs/2612.22153v1",
+      "summary": "For large-scale materials, including twisted, incommensurate, and disordered systems, unit cells containing thousands of atoms make density functional theory computationally expensive and sometimes difficult even to reach self-consistency. Machine-learning electronic models have so far generally reached such cells one material at a time, whereas universal models have been benchmarked on small cells. To overcome this limitation, one needs a learned quantity that is sufficiently local to transfer ",
+      "published": "2026-12-14T12:45:40Z",
+      "authors": [
+        "Ning Mao",
+        "Gen Zu",
+        "Claudia Felser",
+        "Yang Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Identifying groups and recovering their member galaxies in cluster infall regions",
+      "link": "https://arxiv.org/abs/2612.22152v1",
+      "summary": "Galaxy groups in cluster infall regions are key laboratories for studying \"pre-processing\", whereby the group environment influences galaxy evolution before accretion into the cluster. However, identifying systems in this regime remains challenging due to projection effects and redshift-space distortions near massive clusters. We present a two-stage framework to identify and recover galaxy groups around clusters using mock spectroscopic observations derived from TheThreeHundred cosmological simu",
+      "published": "2026-12-14T12:45:32Z",
+      "authors": [
+        "Rhys Jordan",
+        "Meghan E. Gray",
+        "Alfonso Aragón-Salamanca",
+        "Steven P. Bamford",
+        "Frazer R. Pearce"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Finite-time singularities in the non-cutoff Boltzmann equation with very hard potentials",
+      "link": "https://arxiv.org/abs/2612.22151v1",
+      "summary": "We consider the inhomogeneous non-cutoff Boltzmann equation with $γ\\in (\\sqrt{3},2]$, $ν\\in (0, 2)$ and construct smooth, strictly positive initial data that develop a finite-time asymptotically self-similar singularity. The $C^α$-norm of the distribution function blows up for every $α>0$, and the associated hydrodynamic fields develop an imploding singularity. We introduce a systematic splitting method to decompose the equation and perturbation around the local Maxwellian with large temperature",
+      "published": "2026-12-14T12:44:12Z",
+      "authors": [
+        "Jiajie Chen",
+        "Maria Pia Gualdani",
+        "Sehyun Ji",
+        "Weiran Sun",
+        "Jincheng Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Stability and Thermodynamic Limit of $N+M$ Fermion Systems with Point Interactions",
+      "link": "https://arxiv.org/abs/2612.22150v1",
+      "summary": "We study a system of $N$ fermions of one species and $M$ fermions of another species, with equal mass, interacting via a zero-range potential between the two species. For the quadratic form associated with the so-called Skornyakov-Ter-Martirosyan extension, we show the following. First, we prove stability in two and three dimensions in the sense that the ground state energy is bounded below by $-C(N+M)$. Second, we establish the existence of the thermodynamic limit in three dimensions. For posit",
+      "published": "2026-12-14T12:44:04Z",
+      "authors": [
+        "Yukimi Goto"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Restoring propagation-resilient spatial entanglement in SPDC: detection and certification",
+      "link": "https://arxiv.org/abs/2612.22146v1",
+      "summary": "Quantum correlations of SPDC photons in the transverse spatial basis is a valuable high dimensional resource. However, accessing this resource has remained a challenge beyond the exit surface of the nonlinear crystal as free propagation results in a shear among the spatial coordinates due to fresnel diffraction. We demonstrate the retrieval of quantum correlation in an appropriate generalized coordinate, made accessible through fractional Fourier transform. This direct access further allows the ",
+      "published": "2026-12-14T12:40:53Z",
+      "authors": [
+        "Anit Ranjan Roy",
+        "Sourav Kesharee Sahoo",
+        "Harshawardhan Wanare"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders",
+      "link": "https://arxiv.org/abs/2612.22145v1",
+      "summary": "Concept localization aims to identify where a vision encoder implements a target concept, enabling mechanistic understanding and targeted interventions. Existing methods attribute the concept to predefined units, such as neurons or attention heads, but under superposition these units contribute to multiple concepts, so editing them entirely risks interfering with unrelated computations. To overcome this, we propose LoCUS (Locating Concepts Under Superposition), which lets the concept itself guid",
+      "published": "2026-12-14T12:40:46Z",
+      "authors": [
+        "Francesco Gentile",
+        "Francesco Tonini",
+        "Massimiliano Mancini",
+        "Lorenzo Vaquero",
+        "Elisa Ricci"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Correlated Rayleigh Fading Modeling for Near-Field Channels with Uniform Planar Arrays",
+      "link": "https://arxiv.org/abs/2612.22141v1",
+      "summary": "Conventional wireless networks have always operated in the far-field region of antenna arrays. The emergence of extremely large aperture arrays suggests that future communication will also occur in the radiative near-field, which may extend for hundreds of meters. Near-field mobile communications concurrently pose several challenges and opportunities for the design of wireless networks. Among these challenges is the lack of stochastic channel models that can accurately describe performance using",
+      "published": "2026-12-14T12:38:36Z",
+      "authors": [
+        "Mahmoud Zaher",
+        "Emil Björnson"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
+      "link": "https://arxiv.org/abs/2612.22140v1",
+      "summary": "Planning floating offshore wind farms requires jointly optimizing annual energy production, balance of system (BoS) cost, and damage equivalent load (DEL) under mooring and site constraints. However, existing wake solvers are CPU-bound without differentiable floating coupling, discrete cable routing blocks gradients, and evolutionary algorithms converge slowly in high dimensions. This study develops a GPU-accelerated differentiable floating wake library (\\texttt{WakeX}) and a reinforcement learn",
+      "published": "2026-12-14T12:38:21Z",
+      "authors": [
+        "Guodan Dong",
+        "Jianhua Qin",
+        "Chang Xu",
+        "Wenzhong Shen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Bioreactor state estimation from fluorescence measurements with unknown resource allocation",
+      "link": "https://arxiv.org/abs/2612.22139v1",
+      "summary": "This paper addresses online estimation of microbial growth dynamics in bioreactors from sampled, noisy measurements of a fluorescent reporter protein. A nonlinear growth model is considered, in which the allocation of cellular resources between biomass growth and fluorescent protein synthesis is unknown and time-varying, as induced by optogenetic activation. A non-identifiability result is first established when the growth kinetics are unknown. Assuming then such kinetics as known, the system's ",
+      "published": "2026-12-14T12:38:10Z",
+      "authors": [
+        "Rand Asswad",
+        "Gildas Besancon"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation",
+      "link": "https://arxiv.org/abs/2612.22138v1",
+      "summary": "Physical models offer interpretability and principled extrapolation but are often incomplete. Hybrid models augment a physical component with a flexible data-driven one, yet suffer from equifinality: many distinct decompositions fit the data near-optimally, leading to unstable parameter inference and unreliable extrapolation. We formalize this through the geometry of Rashomon sets over physical parameters and, viewing regularization as a restriction of the auxiliary hypothesis class, prove that ",
+      "published": "2026-12-14T12:37:15Z",
+      "authors": [
+        "Kai-Hendrik Cohrs",
+        "Gherardo Varando",
+        "Christian Reimers",
+        "Gustau Camps-Valls"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
+      "link": "https://arxiv.org/abs/2612.22137v1",
+      "summary": "World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically rely on large pretrained video generation models, resulting in high parameter counts and inference costs. We therefore ask whether a compact 3D semantic scene representation can provide more direct information about world ",
+      "published": "2026-12-14T12:36:27Z",
+      "authors": [
+        "Sibing Yang",
+        "Haoang Lu",
+        "Zhenye Wang",
+        "Junnan Qi",
+        "Jianbo Zhao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Shared specification makes biological interactions traceable across scales in AI-generated crop models",
+      "link": "https://arxiv.org/abs/2612.22135v1",
+      "summary": "A crop model developed with generative artificial intelligence (AI) may reproduce a reference calculation even when the program relies on physiological assumptions the scientist did not intend. We examine what information a scientist needs to distinguish alternative formulations of a physiological process and which independent checks reveal unintended changes in formulation during code generation. We propose Purpose-Driven Development (PDD), in which the scientist and the coding agent share a sp",
+      "published": "2026-12-14T12:35:50Z",
+      "authors": [
+        "Sun Woo Chung"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net",
+      "link": "https://arxiv.org/abs/2612.22134v1",
+      "summary": "Automated renal tubule segmentation could facilitate quantitative histomorphometry, but robustness across biological domains remains challenging. Whether parameter-efficient adaptation of foundation models can address this challenge remains unclear. We evaluated parameter-efficient adaptation of Segment Anything Model 3 (SAM-3) using Low-Rank Adaptation (LoRA) and compared it with nnU-Net for segmentation of periodic acid-Schiff-stained renal tissue. Models were trained on 76 porcine image crops",
+      "published": "2026-12-14T12:35:28Z",
+      "authors": [
+        "Aryo Zare",
+        "Emil Mededovic",
+        "Jan-Theile Suhren",
+        "Johannes Stegmaier",
+        "René H. Tolba"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
+      "link": "https://arxiv.org/abs/2612.22133v1",
+      "summary": "As generative AI models produce increasingly realistic imagery, detecting synthetic content has become a critical research objective. However, existing benchmarks often introduce semantic biases or miss modern, high-resolution multi-stage manipulation pipelines. We introduce FakeFlickr, a benchmark of 349,613 fully generated or locally edited images paired with 31,783 real photographs from Flickr30k. Every synthetic image shares the captions of its real counterpart, enabling controlled analyses ",
+      "published": "2026-12-14T12:35:23Z",
+      "authors": [
+        "Marek Lechowicz",
+        "Jacek Mańdziuk"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Probing the DistPFN methods for mitigating label shift",
+      "link": "https://arxiv.org/abs/2612.22130v1",
+      "summary": "In the ICML 2026 paper 'Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment', the methods DistPFN and DistPFN-T were proposed for mitigating the effect of label shift on the predictions of posterior class probabilities by tabular foundation and other models. Both methods combine the estimation of prior class probabilities for the test dataset with an application of the posterior correction formula for label shift to the estimates of the training posterior cla",
+      "published": "2026-12-14T12:32:26Z",
+      "authors": [
+        "Dirk Tasche"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
