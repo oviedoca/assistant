@@ -1,0 +1,639 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+      "link": "https://arxiv.org/abs/2612.27230v1",
+      "summary": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonance between two qualitatively distinct microscopic pairing channels: magnetic-pola",
+      "published": "2026-12-16T18:59:56Z",
+      "authors": [
+        "Tizian Blatz",
+        "Pit Bermes",
+        "Hannah Lange",
+        "Ulrich Schollwöck",
+        "Fabian Grusdt"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "link": "https://arxiv.org/abs/2612.27231v1",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noi",
+      "published": "2026-12-16T18:59:56Z",
+      "authors": [
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding",
+        "Wei Peng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "link": "https://arxiv.org/abs/2612.27229v1",
+      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi",
+      "published": "2026-12-16T18:59:53Z",
+      "authors": [
+        "Xiuyu Yang",
+        "Haoyu Zhen",
+        "Yuncong Yang",
+        "Junyi Cao",
+        "Xueyang Yu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "link": "https://arxiv.org/abs/2612.27228v1",
+      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted ",
+      "published": "2026-12-16T18:59:37Z",
+      "authors": [
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "link": "https://arxiv.org/abs/2612.27227v1",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using w",
+      "published": "2026-12-16T18:59:34Z",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin",
+        "Marquita Ellis",
+        "Leshem Choshen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "link": "https://arxiv.org/abs/2612.27226v1",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
+      "published": "2026-12-16T18:59:31Z",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Co-Design Games: Strategic Interaction in Compositional, Multi-Objective, Multi-Stakeholder Design",
+      "link": "https://arxiv.org/abs/2612.27225v1",
+      "summary": "Engineered systems such as mobility networks, power systems, ports and data centers are designed by several companies or teams, each choosing some components and pursuing its own goals. Monotone co-design models such a system as an interconnection of design problems, with a single designer interested only in system-level performance. We introduce co-design games, which add to a co-design diagram the players who design its components, the functionalities and resources that interest each player, a",
+      "published": "2026-12-16T18:59:29Z",
+      "authors": [
+        "Yujun Huang",
+        "Meshal Alharbi",
+        "Gioele Zardini"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
+      "link": "https://arxiv.org/abs/2612.27221v1",
+      "summary": "We have submitted to the Barbara A. Mikulski Archive for Space Telescopes (MAST) the final imaging data release for the {\\it JWST} PRIMER (Public Release IMaging for Extragalactic Research) project (\\jwst{} program GO-1837) covering the central (i.e. {\\it HST} CANDELS) regions of the equatorial COSMOS and UDS extragalactic survey fields. The release combines exposures from \\jwst{}'s Near Infrared Camera (NIRCam) and its Mid-Infrared Instrument (MIRI), taken between July 2022 and July 2024. The P",
+      "published": "2026-12-16T18:59:02Z",
+      "authors": [
+        "Daniel K. Magee",
+        "Pablo G. Perez-Gonzalez",
+        "Garth D. Illingworth",
+        "James S. Dunlop",
+        "Norman A. Grogin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "link": "https://arxiv.org/abs/2612.27220v1",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the tas",
+      "published": "2026-12-16T18:59:00Z",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A dark matter halo in NGC 6397? The role of tides and stellar distances",
+      "link": "https://arxiv.org/abs/2612.27219v1",
+      "summary": "Whether globular clusters (GCs) formed within their own dark matter halo remains an open question. One possible signature of a surviving halo is an elevated velocity dispersion in the cluster outskirts. We test this for NGC 6397, the second-closest GC, whose Gaia proper motion dispersion rises beyond $\\approx5$ effective radii ($R_{\\rm e}$). We introduce, in MAMPOSSt-PM, a proper motion space formulation of spherical Jeans modelling that forward models each star's raw proper motion, marginalises",
+      "published": "2026-12-16T18:58:55Z",
+      "authors": [
+        "Tariq Yasin",
+        "Gary A. Mamon",
+        "Eduardo Vitral"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Depth-Size Tradeoffs for the Walsh-Hadamard Transform",
+      "link": "https://arxiv.org/abs/2612.27217v1",
+      "summary": "The Walsh-Hadamard transform of order $N=2^n$ is a Kronecker power, and the classical algorithm computes it with $d$ layers of $N^{1+1/d}$ wires each when $d$ divides $n$. We show that linear circuits of depth $d$ need far fewer wires: $d^{O(1)}N^{1+O(1/d^2)}$ suffice, with integer coefficients. Together with the recent lower bound $dN^{1+1/(2d^2)}$ of Obuchi, this determines the tradeoff between depth and size: the cost per layer and per coordinate is $2^{Θ(n/d^2)}$, up to a factor polynomial i",
+      "published": "2026-12-16T18:58:41Z",
+      "authors": [
+        "Lixi Ye"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "link": "https://arxiv.org/abs/2612.27215v1",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for qualit",
+      "published": "2026-12-16T18:58:10Z",
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "link": "https://arxiv.org/abs/2612.27214v1",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly ",
+      "published": "2026-12-16T18:58:06Z",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Optimal complex eigenvalue shrinkage for cleaning asymmetric covariance matrices and time-series data",
+      "link": "https://arxiv.org/abs/2612.27209v1",
+      "summary": "Obtaining the best estimate of the temporal correlations of fluctuating variables is a central problem across the quantitative sciences. However, in the study of complex systems of many correlated components (e.g. complex ecosystems, gene regulatory networks, neural networks, or financial markets) the number of measured quantities often rivals the number of samples, and inference efforts become prone to the `curse of dimensionality', whereby sampling noise obscures underlying patterns in the dat",
+      "published": "2026-12-16T18:56:20Z",
+      "authors": [
+        "Joseph W. Baron",
+        "Pietro Valigi",
+        "Tim Rogers"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+      "link": "https://arxiv.org/abs/2612.27210v1",
+      "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, in which coding agents generate images through structured scene construction, physical rendering, and",
+      "published": "2026-12-16T18:56:20Z",
+      "authors": [
+        "Jiacheng Cui",
+        "Xinyue Bi",
+        "Jiacheng Liu",
+        "Xiaohan Zhao",
+        "Zhiqiang Shen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift",
+      "link": "https://arxiv.org/abs/2612.27207v1",
+      "summary": "JWST observations of high-redshift supermassive black holes challenge models of black hole (BH) seeding and growth. We develop a semi-numerical model tracking light, heavy and primordial BH (PBH) seeds through accretion and mergers along Shin-Uchuu halo merger trees. Gas accretion follows a log-normal Eddington-ratio distribution. We constrain its mean, redshift evolution, and stochastic scatter with Markov Chain Monte Carlo. The fit uses BH masses and bolometric/X-ray luminosities from $\\sim 40",
+      "published": "2026-12-16T18:55:41Z",
+      "authors": [
+        "Maulik Bhatt",
+        "Simona Gallerani",
+        "Andrea Pallottini",
+        "Daniel Roberts",
+        "Francesco Shankar"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "link": "https://arxiv.org/abs/2612.27206v1",
+      "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: ",
+      "published": "2026-12-16T18:55:19Z",
+      "authors": [
+        "Anastasiia Lelekova",
+        "Alexandra Ovsyannikova",
+        "Anastasiia Leskova",
+        "Daniil Baryshev",
+        "Maksim Petukhov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Planted measures and planar Ising interfaces: Reconstruction, random-field limits, and quenched singularity",
+      "link": "https://arxiv.org/abs/2612.27205v1",
+      "summary": "We couple pure critical Ising spins to an external field whose law is a partition-function tilt of Gaussian disorder. Given the field, the spins follow the random-field Ising model (RFIM). Given the spins, the field is a spin-dependent shift of independent Gaussian noise.   Using the conditional spin law, we show that the planar critical Ising magnetization field determines the full nested ensemble of spin interfaces, answering a question of Cahen, Garban, and Sepúlveda, who proved the converse.",
+      "published": "2026-12-16T18:55:14Z",
+      "authors": [
+        "Fenglin Huang",
+        "Aoteng Xia"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Constant-Factor Approximation for Generalized Max-Min Degree Arborescence in Quasi-Polynomial Time",
+      "link": "https://arxiv.org/abs/2612.27203v1",
+      "summary": "We give a constant-factor approximation for max--min degree arborescence (MMDA) in expected $n^{O(\\log n)}$ time, improving the $(\\log\\log n)^{O(1)}$-approximation of Bamas and Rohwedder. In MMDA, a special case of the Santa Claus problem, we seek vertex-disjoint arborescences rooted at prescribed sources in an $n$-vertex directed graph. We maximize the minimum out-degree among selected vertices that are not sinks in the input graph.   In generalized MMDA (GMMDA), edges are weighted and we choos",
+      "published": "2026-12-16T18:54:50Z",
+      "authors": [
+        "Wenzheng Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Conformal uniformization of the CLE carpet",
+      "link": "https://arxiv.org/abs/2612.27200v1",
+      "summary": "For $8/3 < κ\\leq 4$, $\\mathrm{CLE}_κ$ is a random collection of loops giving a geometric description of scaling limits of several 2D statistical mechanics models at criticality. The set of points that do not lie inside any loop forms a Sierpiński carpet, i.e. the complement of the interiors of a countable dense collection of pairwise disjoint Jordan loops $(\\ell_i)_{i \\geq 1}$ whose diameters shrink to zero. We revisit the problem of uniformizing this carpet onto a round carpet (a carpet with ci",
+      "published": "2026-12-16T18:53:53Z",
+      "authors": [
+        "Juhan Aru",
+        "Philémon Bordereau",
+        "Steffen Rohde",
+        "Brent Werness"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A rank on order-$4$ tensors and exponentially small density for subsets of $\\mathbb{Z}_4^n$ without 4-term progressions",
+      "link": "https://arxiv.org/abs/2612.27199v1",
+      "summary": "We establish that if a subset $A$ of $\\mathbb{Z}_4^n$ contains no arithmetic progressions of length $4$ with pairwise distinct terms then $|A| \\le 3 e^{-n/200} 4^n$, overcoming the exponential barrier for this problem. The main auxiliary tool is a notion of rank on order-$4$ tensors defined by considering projections of that tensor. Here, this collection is chosen to satisfy a multilinear degree criterion, adjusted so that the indicator tensor of a progression-free subset of $\\mathbb{Z}_4^n$ sim",
+      "published": "2026-12-16T18:53:42Z",
+      "authors": [
+        "Thomas Karam"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "link": "https://arxiv.org/abs/2612.27198v1",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on ",
+      "published": "2026-12-16T18:53:39Z",
+      "authors": [
+        "Tom Hickling",
+        "Justin Sirignano",
+        "Jonathan MacArt"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "On the Erdős matching conjecture and its rainbow version",
+      "link": "https://arxiv.org/abs/2612.27190v1",
+      "summary": "We prove the rainbow Erdős matching conjecture (REMC) whenever $k+t$ is sufficiently large. We show that there is an absolute constant $K$ such that for all integers $k,t\\ge2$ with $k+t\\ge K$ and all $n\\ge kt$, if $\\mathcal{F}_1,\\ldots,\\mathcal{F}_t\\subseteq\\binom{[n]}k$ have no rainbow matching, then $\\min_i|\\mathcal{F}_i|\\le\\max\\{\\binom{kt-1}k,\\binom nk-\\binom{n-t+1}k\\}$. We characterise all equality cases and, for $t\\ge3$, establish uniform linear stability of REMC. Taking all colours equal g",
+      "published": "2026-12-16T18:52:00Z",
+      "authors": [
+        "Zhi Ling"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "link": "https://arxiv.org/abs/2612.27189v1",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained mode",
+      "published": "2026-12-16T18:51:33Z",
+      "authors": [
+        "Renjitha Kulavil",
+        "Hari Prasad"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Flexible Item Response Theory Framework for Analysis of Clinical Rating Scales using Gaussian Processes",
+      "link": "https://arxiv.org/abs/2612.27186v1",
+      "summary": "Standard Item Response Theory (IRT) models used for the design and analysis of clinical rating scales assume a linear mapping from the latent subject-specific variables to the latent continuous response values, where the observational model transforms these continuous responses to the observed discrete, ordered item responses. Using Gaussian Processes (GP), a nonparametric Bayesian approach to function estimation, the linearity assumption can be relaxed, enabling more flexible estimation of Item",
+      "published": "2026-12-16T18:50:52Z",
+      "authors": [
+        "Fiona Murphy",
+        "Fabiola La Gamba",
+        "Konstantinos Sechidis",
+        "Alessio Benavoli"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Nonlocal integrable equations from string worldsheet symmetries",
+      "link": "https://arxiv.org/abs/2612.27183v1",
+      "summary": "The nonlinear Schrödinger equation has one local and three nonlocal reductions. We show that all four come from one complexified string sigma model on $\\mathbb R_t\\times S^3$. It has a $\\mathbb Z_2^4$ symmetry generated by worldsheet reflections, complex conjugation and transposition. At large spin, four fixed sets give the four reductions of the AKNS hierarchy, and the third string flow gives the Korteweg-de Vries and the local and nonlocal modified Korteweg-de Vries equations. After the Pohlme",
+      "published": "2026-12-16T18:49:32Z",
+      "authors": [
+        "Ilmar Gahramanov",
+        "Ali Pazarci"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation",
+      "link": "https://arxiv.org/abs/2612.27176v1",
+      "summary": "Interpolating splines are used in many domains, from industrial robotics to boundary value problems. While higher degree splines are smoother and have more degrees of freedom, they are well known to be numerically unstable. We show, that the de facto standard for computing interpolating splines, B-spline collocation, can become inaccurate already at low spline degrees. Instead, we set up the linear system in knot-derivative (KD) coordinates, with the even-order derivatives at the knots as unknow",
+      "published": "2026-12-16T18:46:59Z",
+      "authors": [
+        "Philipp Hartmann",
+        "Felix Störck",
+        "Jannick Stranghöner",
+        "Barbara Hammer",
+        "Klaus Neumann"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Directed 4-Cycle Decompositions of Eulerian Bipartite Tournaments",
+      "link": "https://arxiv.org/abs/2612.27174v1",
+      "summary": "Brualdi and Shen [\\emph{J. Combin. Theory Ser. B}, 2002] conjectured that every Eulerian bipartite tournament admits a decomposition into directed $4$-cycles.   We establish this conjecture asymptotically by showing that every Eulerian orientation of $K_{m,n}$ contains a collection of pairwise arc-disjoint directed $4$-cycles covering all but $o(mn)$ arcs when $\\min\\{m,n\\}$ is sufficiently large.   Moreover, we prove the conjecture for sufficiently unbalanced bipartite tournaments, namely, whene",
+      "published": "2026-12-16T18:46:27Z",
+      "authors": [
+        "Danni Li",
+        "Bin Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Dynamical heterogeneity as quasiparticle spectroscopy",
+      "link": "https://arxiv.org/abs/2612.27172v1",
+      "summary": "Dynamical heterogeneity, in which different regions of a system relax at different rates, is widely regarded as a hallmark of glass formation and incipient dynamical arrest. Here we present a fully microscopic model in which it is equilibrium quasiparticle density fluctuations alone -- in the absence of quenched disorder, metastability, incipient dynamical arrest or a broad hierarchy of microscopic relaxation times -- which generate the peak in the four-point dynamical susceptibility characteris",
+      "published": "2026-12-16T18:45:11Z",
+      "authors": [
+        "Malte Bieringer",
+        "Gianluca Teza",
+        "Claudio Castelnovo",
+        "Roderich Moessner"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+      "link": "https://arxiv.org/abs/2612.27171v1",
+      "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photos, and news reports), thereby raising serious privacy concerns. In this context, the existing anti-facial recognition methods aim to protect user privacy by mod",
+      "published": "2026-12-16T18:44:08Z",
+      "authors": [
+        "Dong Han",
+        "Yong Li",
+        "Joachim Denzler"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "link": "https://arxiv.org/abs/2612.27170v1",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising to one-pass prediction. L1FT ",
+      "published": "2026-12-16T18:43:51Z",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Efficient Nonorthogonal Configuration Interaction via Active-Space Hamiltonian Precontraction and Polynomial Determinant-Derivative Contraction",
+      "link": "https://arxiv.org/abs/2612.27168v1",
+      "summary": "Nonorthogonal configuration interaction (NOCI) captures state-specific orbital relaxation with independently optimized orbitals, but requires evaluating many nonorthogonal determinant-pair matrix elements. Here we introduce active-space Hamiltonian precontraction NOCI for fragments (AHPC-NOCI-F), which moves the expensive full-orbital-space Hamiltonian contractions from the determinant-pair level to the many-electron basis function (MEBF)-pair level. For each MEBF pair, a Schur-complement reduct",
+      "published": "2026-12-16T18:43:32Z",
+      "authors": [
+        "Teng-Shuo Zhang",
+        "Yu Huang",
+        "Dong-Yi Xiao",
+        "Chang-Le Wen",
+        "Yuan-Bin She"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "link": "https://arxiv.org/abs/2612.27167v1",
+      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given objec",
+      "published": "2026-12-16T18:43:22Z",
+      "authors": [
+        "Jiaxing Wu",
+        "Wenqi Zhang",
+        "Yucheng Wang",
+        "Rui Lin",
+        "Guancheng Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+      "link": "https://arxiv.org/abs/2612.27166v1",
+      "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inherent to multimodal data, where many tokens do not require multimodal information and so contribute little to cross-modal alignment. To strengthen the training s",
+      "published": "2026-12-16T18:42:21Z",
+      "authors": [
+        "Alexander Agroskin",
+        "Hilde Kühne"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Spin coherent eigenstates in anisotropic Heisenberg models",
+      "link": "https://arxiv.org/abs/2612.27165v1",
+      "summary": "Eigenstates of quantum magnets are generically highly entangled and evade simple descriptions. However, certain models accommodate eigenstates that factorize into individual spin states. We present a classification of such product eigenstates in Heisenberg models with anisotropic exchange, including XXZ and Dzyaloshinskii-Moriya interactions such that the model retains its $U(1)$ rotational symmetry. We extend earlier results for uniform spin-$1/2$ systems to systems with non-uniform interaction",
+      "published": "2026-12-16T18:41:05Z",
+      "authors": [
+        "Felix Gerken",
+        "Thore Posske"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Depth-resolved characterization of charge-cloud transport in a CdTe-Timepix3 detector for Compton imaging and gamma-ray polarimetry",
+      "link": "https://arxiv.org/abs/2612.27164v1",
+      "summary": "Charge sharing in pixelated semiconductor detectors affects the reconstruction of gamma-ray interactions in Compton imaging and polarimetry. The initial ionization track and subsequent cloud expansion determine how deposited charge spreads across neighboring pixels. Herein, we investigate charge transport in a 2.0 mm-thick CdTe-Timepix3 detector laterally irradiated with linearly polarized, monochromatic synchrotron gamma-ray microbeams at 200 and 300 keV. Centroid-aligned charge projections and",
+      "published": "2026-12-16T18:40:54Z",
+      "authors": [
+        "D. S. Rodrigues",
+        "J. M. Maia",
+        "A. M. F. Trindade",
+        "R. M. Curado da Silva",
+        "P. G. H. Carmo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Simulating Electron-Phonon Coupled Systems with Neural Quantum States",
+      "link": "https://arxiv.org/abs/2612.27158v1",
+      "summary": "While the single-band Hubbard model is widely used to describe the electronic physics of the cuprates, it remains an open question how lattice vibrations modify the emerging physics. Resolving it requires treating strong electronic correlations and electron-phonon coupling simultaneously in two dimensions, which is difficult with established numerical methods. We address this challenge with a novel neural quantum state ansatz based on a phonon-dependent neural backflow, where the orbitals depend",
+      "published": "2026-12-16T18:39:02Z",
+      "authors": [
+        "Julian Blasek",
+        "Hannah Lange",
+        "Tizian Blatz",
+        "Annabelle Bohrdt"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations",
+      "link": "https://arxiv.org/abs/2612.27156v1",
+      "summary": "By tracing the ionized gas density, fast radio burst (FRB) dispersion measures (DMs) open a new window on baryonic feedback models in cosmological simulations. Forward modeling the FRB host and cosmic web DMs in TNG, Illustris, and Simba, we show that the shape of the DM distribution is a sensitive diagnostic of feedback. Stronger feedback, as in Illustris and Simba, removes baryons from halos more efficiently and results in a smaller cosmic DM variance and a lower host DM than the moderate feed",
+      "published": "2026-12-16T18:38:19Z",
+      "authors": [
+        "Ralf M. Konietzka",
+        "Daniel J. Eisenstein",
+        "Vadim A. Semenov",
+        "Oliver Zier",
+        "Liam Connor"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Quantifying the Violin Channel of Minima to Assess Potential Length Reduction",
+      "link": "https://arxiv.org/abs/2612.27155v1",
+      "summary": "Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to dimensional standards that emerged during the 18th century. Identifying such alterations is of major interest for organology, yet length reduction in particular remains difficult to detect: the modifications are subtle, instruments have aged and deformed over centuries, and no quantitative geometric ",
+      "published": "2026-12-16T18:37:58Z",
+      "authors": [
+        "Philémon Beghin",
+        "Anne-Emmanuelle Ceulemans",
+        "François Glineur"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+      "link": "https://arxiv.org/abs/2612.27153v1",
+      "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a two-view 3D reconstruction network. We further feed the trained network's correspondences back into the solver to close the loop. Crucially, we show that the resu",
+      "published": "2026-12-16T18:36:31Z",
+      "authors": [
+        "Junyu Xie",
+        "Tengda Han",
+        "Viorica Pătrăucean",
+        "Maks Ovsjanikov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration",
+      "link": "https://arxiv.org/abs/2612.27150v1",
+      "summary": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many pairs can be registered from a short prefix, although the required number of correspondences varies from pair to pair. We propose Correspondence-Adaptive Budgets (CAB), a plug-and-play wrapper around existing estimators that chooses the budget for each pair. A lightweight gate sends hard pairs directly t",
+      "published": "2026-12-16T18:34:59Z",
+      "authors": [
+        "Aleix Francia Albert",
+        "Neil De La Fuente"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "link": "https://arxiv.org/abs/2612.27149v1",
+      "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the b",
+      "published": "2026-12-16T18:34:52Z",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Amar Sra",
+        "Yiming Luo",
+        "Qiaomin Xie"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Specifying and Verifying Properties of Numerical Schemes",
+      "link": "https://arxiv.org/abs/2612.27144v1",
+      "summary": "We present a specification language for claims about numerical schemes. A claim template fixes the quantifiers, parameters and admissible inputs for a named property. Given an update formula, our checker uses exact rational arithmetic to verify or refute a claim and reports when it cannot decide. We consider a universal claim verified only if its domain is nonempty and the claim holds for every admissible input. Lean checks selected proofs. For the local-speed Rusanov flux on Burgers' equation, ",
+      "published": "2026-12-16T18:31:35Z",
+      "authors": [
+        "Aditya Rastogi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC",
+      "link": "https://arxiv.org/abs/2612.27142v1",
+      "summary": "Despite the large population of confirmed transiting exoplanets, currently there are no known transiting planets younger than 3 Myr. Moreover, no transiting companions to substellar hosts have been discovered. However, the discovery of the STORM 58 transiting exomoon candidates in the JWST NIRCam light curves of the Orion Nebula Cluster (ONC) suggests that transit searches can be extended to younger, lower-mass hosts than previously explored. Here we conduct a transit search of over one hundred ",
+      "published": "2026-12-16T18:31:21Z",
+      "authors": [
+        "Brooke Kotten",
+        "Madyson G. Barber",
+        "Mary Anne Limbach",
+        "Yao Tang",
+        "Andrew Vanderburg"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "High-redshift cosmic voids traced by DESI quasars: Statistical and CMB lensing analysis",
+      "link": "https://arxiv.org/abs/2612.27141v1",
+      "summary": "We study the gravitational lensing of the cosmic microwave background (CMB) by cosmic voids traced by the 706,723 quasars of the first data release (DR1) of the Dark Energy Spectroscopic Instrument (DESI) at $1<z<2$, close to the peak of the lensing kernel. Since quasars are sparse tracers, many voids arise from Poisson fluctuations, and we calibrate this population with random catalogs and eight DR1 mocks. The refined Popcorn finder provides 1245 voids, $583\\pm35$ of them in excess of random co",
+      "published": "2026-12-16T18:31:04Z",
+      "authors": [
+        "Martín G. Richarte",
+        "Diego G. Lambas",
+        "Andrés N. Ruiz",
+        "Facundo Toscano"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Maternal Education, Birth Spacing, and Under-5 Mortality in 77 Low- and Middle-Income Countries: A Joint Counterfactual Analysis of Attributable Burden",
+      "link": "https://arxiv.org/abs/2612.27140v1",
+      "summary": "Background: Attributable under-5 mortality is usually estimated one risk factor at a time, while policy acts on several. We estimated the burden attributable to maternal education and birth spacing together, its wealth patterning, and its sensitivity to conventional modelling choices. Methods: We harmonised 215 Demographic and Health Surveys and Multiple Indicator Cluster Surveys from 79 low-income and middle-income countries, 2000-2024; 193 surveys from 77 countries had a household wealth index",
+      "published": "2026-12-16T18:30:47Z",
+      "authors": [
+        "Md Muhtasim Munif Fahim",
+        "M. Monimul Huq",
+        "M. Sabiruzzaman",
+        "Md Rezaul Karim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Integrability of the Floquet-PXP model",
+      "link": "https://arxiv.org/abs/2612.27138v1",
+      "summary": "We consider the deterministic Floquet-PXP model, also known as `Rule 201'. In the Rydberg-constrained sector the model cyclically flips between three vacuum states, and domain walls between these states behave as interacting quasiparticles with integrable pairwise scattering. However, besides this observation, the integrability of the model has not been further explored. In this paper, we show that the model can be diagonalised with coordinate Bethe ansatz. We first introduce a perturbation, whi",
+      "published": "2026-12-16T18:30:17Z",
+      "authors": [
+        "Thomas M. Edge",
+        "Katja Klobas"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
+      "link": "https://arxiv.org/abs/2612.27137v1",
+      "summary": "Underwater acoustic reconfigurable intelligent surfaces (UARISs) have recently emerged as a promising approach to alleviate the limited coverage, severe attenuation, and low data rates inherent in underwater acoustic systems. While significant progress has been made in UARIS hardware design, the optimal operating impedance range of each reflecting element-critical for achieving efficient acoustic reflection-remains largely unexplored. This tutorial presents a framework for modeling, analyzing, a",
+      "published": "2026-12-16T18:29:59Z",
+      "authors": [
+        "Robert Antwi",
+        "Omar Maraqa",
+        "Ahmed A. Al-Habob",
+        "Sylvester Aboagye",
+        "Octavia A. Dobre"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Spin-discriminating prospects of Higgs portal dark matter at future muon colliders: Beyond the single-component WIMP scenario",
+      "link": "https://arxiv.org/abs/2612.27135v1",
+      "summary": "Single-component models of weakly interacting massive particle (WIMP) dark matter (DM) are stringently constrained by direct detection experiments and the observed DM relic density. These constraints can be partly relaxed or completely avoided if the dark sector has a richer structure beyond the single-component DM model. To illustrate this possibility, we introduce two non-minimal models that are renormalizable and gauge invariant, and discuss how they can evade these constraints. We then show ",
+      "published": "2026-12-16T18:29:00Z",
+      "authors": [
+        "Jinheung Kim",
+        "Xu Deng",
+        "Jeong Han Kim",
+        "Pyungwon Ko",
+        "Jinmian Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Magic gates below the color code threshold",
+      "link": "https://arxiv.org/abs/2612.27134v1",
+      "summary": "Large-scale quantum computation requires suppressing logical error rates, which can be done by increasing the distance of an error correcting code as long as physical error rates are below a certain threshold. Universal quantum computation further requires suppressing logical errors across a universal gate set, which includes non-Clifford (magic) gates with real-time feedback. We study the performance of the distance-3 and the distance-5 color codes on the 4.8.8 and 6.6.6 lattices for both Stean",
+      "published": "2026-12-16T18:27:37Z",
+      "authors": [
+        "Sivaprasad Omanakuttan",
+        "Anthony Alexiades Armenakas",
+        "Joseph Sullivan",
+        "Yuwei Jin",
+        "Zichang He"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
