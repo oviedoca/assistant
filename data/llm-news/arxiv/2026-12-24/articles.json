@@ -1,0 +1,609 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "link": "https://arxiv.org/abs/2612.39769v1",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed t",
+      "published": "2026-12-23T18:59:57Z",
+      "authors": [
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "link": "https://arxiv.org/abs/2612.39768v1",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
+      "published": "2026-12-23T18:59:52Z",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "link": "https://arxiv.org/abs/2612.39765v1",
+      "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fift",
+      "published": "2026-12-23T18:59:41Z",
+      "authors": [
+        "Junchao Huang",
+        "Shengju Qian",
+        "Zixin Zhang",
+        "Zhuoran Zhao",
+        "Guian Fang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "link": "https://arxiv.org/abs/2612.39766v1",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "published": "2026-12-23T18:59:41Z",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Bond disorder and vacancies on hyperbolic lattices",
+      "link": "https://arxiv.org/abs/2612.39763v1",
+      "summary": "The nearest-neighbor tight-binding model on a two-dimensional (2D) hyperbolic $\\{10, 3\\}$ (Schläfli symbol) lattice exhibits an emergent bipartite structure, belonging to the chiral orthogonal (BDI) symmetry class for spinless fermions. Under open boundary conditions, the plaquette-centered $\\{10, 3\\}$ lattice on a Poincaré disk also features a quadratically vanishing density of states (DOS) near zero energy, contrasting with the linear vanishing DOS in the Euclidean honeycomb $\\{6, 3\\}$ lattice",
+      "published": "2026-12-23T18:59:30Z",
+      "authors": [
+        "Christopher A. Leong",
+        "Bitan Roy"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+      "link": "https://arxiv.org/abs/2612.39761v1",
+      "summary": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points. We prove that every zero-error randomized data structure with word size $Θ(\\log n)$ and polylogarithmic amortized insertion time needs $Ω((\\log n/\\log\\log n)^2)$ expected query time in the cell-probe model. This is tight. The bound comes from a lower bound for dynamic path parity on butterfly graphs, a variant of",
+      "published": "2026-12-23T18:59:26Z",
+      "authors": [
+        "Young Kun Ko"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
+      "link": "https://arxiv.org/abs/2612.39760v1",
+      "summary": "JWST provides unprecedented weak lensing (WL) capability for studying galaxy clusters. Here we present an optimised pipeline that inverts JWST image distortions into a model-independent map of the projected matter distribution using the Kaiser & Squires technique. The pipeline is particularly well suited to JWST imaging, whose high angular resolution enables more accurate shape measurements, while its depth allows a larger population of faint background sources to be used for the analysis, enhan",
+      "published": "2026-12-23T18:59:16Z",
+      "authors": [
+        "Miriam Golubchik",
+        "Ron Peled",
+        "Adi Zitrin",
+        "Rogier A. Windhorst",
+        "Rafael Ortiz"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
+      "link": "https://arxiv.org/abs/2612.39759v1",
+      "summary": "Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost. We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework. By encoding Pauli operators directly rather than their term indices, we reduce the SELECT oracle to two Clifford layers and exploit the structure of the fermionic Hamiltonian for efficient ancilla state prepa",
+      "published": "2026-12-23T18:59:09Z",
+      "authors": [
+        "Filippo Della Chiara",
+        "Yizhi Shen",
+        "Martina Nibbi",
+        "Roel Van Beeumen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "link": "https://arxiv.org/abs/2612.39758v1",
+      "summary": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains lar",
+      "published": "2026-12-23T18:58:51Z",
+      "authors": [
+        "Jiawei Shan",
+        "Chi-Shian Dai",
+        "Jiwei Zhao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "link": "https://arxiv.org/abs/2612.39754v1",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks",
+      "published": "2026-12-23T18:58:02Z",
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Tight examples for the Szemerédi--Trotter theorem",
+      "link": "https://arxiv.org/abs/2612.39750v1",
+      "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation.   We show that this construction is part of a 2-dimensional family of tight ",
+      "published": "2026-12-23T18:57:00Z",
+      "authors": [
+        "József Solymosi",
+        "Jonathan Tidor"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "link": "https://arxiv.org/abs/2612.39749v1",
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to ",
+      "published": "2026-12-23T18:56:11Z",
+      "authors": [
+        "Shang Li",
+        "Muheng Li",
+        "Mohan Jiang",
+        "Dequan Wang",
+        "Wenlong Mou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Prescribing the shortest trade in a simple game",
+      "link": "https://arxiv.org/abs/2612.39748v1",
+      "summary": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C>0$ and all sufficiently large $N$, every integer $q$ with $2\\le q\\le\\exp(Φ(N)-\\sqrt{N}\\exp(C\\sqrt{\\log N}))$ occurs as the shortest t",
+      "published": "2026-12-23T18:55:04Z",
+      "authors": [
+        "Bing Han"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "link": "https://arxiv.org/abs/2612.39747v1",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
+      "published": "2026-12-23T18:54:28Z",
+      "authors": [
+        "Kamrul Hasan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "An asymptotically tight bound on the defect in the list version of Hadwiger's conjecture",
+      "link": "https://arxiv.org/abs/2612.39746v1",
+      "summary": "A coloring has defect at most $d$ if each vertex has at most $d$ neighbors of its own color. For an integer $t\\ge2$, let $λ(t)$ be the least integer $d$ such that every $K_{t+1}$-minor-free graph has a $t$-coloring of defect at most $d$. Define $λ_\\ell(t)$ analogously, requiring each vertex to receive a color from an arbitrary list of $t$ colors assigned to it. Clearly, $λ(t)\\leλ_\\ell(t)$. Edwards, Kang, Kim, Oum and Seymour \\hyperlink{cite.EKKOS2015}{\\mbox{[\\emph{SIAM J. Discrete Math.}, 2015]}",
+      "published": "2026-12-23T18:54:24Z",
+      "authors": [
+        "Yangyan Gu",
+        "Rongxing Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Dirac operators of non-metric connections on SU(3)",
+      "link": "https://arxiv.org/abs/2612.39743v1",
+      "summary": "Consider the manifold $K= \\mathrm{SU}(3)$ equipped with an arbitrary Riemannian metric. Using the exceptional triality isometries $TK \\simeq S^+ \\simeq S^-$ constructed in previous work, we show that every affine connection $\\nabla$ on $TK$ has three natural lifts to the spinor bundles $S^\\pm$. In two of these lifts, spinors only see the Weyl form of $\\nabla$. The third lift is the most interesting, as the whole non-metricity tensor acts on spinors. Each spinorial lift of a non-metric $\\nabla$ a",
+      "published": "2026-12-23T18:53:42Z",
+      "authors": [
+        "Joao Baptista"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "link": "https://arxiv.org/abs/2612.39741v1",
+      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, an",
+      "published": "2026-12-23T18:53:21Z",
+      "authors": [
+        "Hongbo Zhao",
+        "Fanhu Zeng",
+        "Mingkun Yang",
+        "Fei Zhu",
+        "Zhibo Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "link": "https://arxiv.org/abs/2612.39740v1",
+      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a sha",
+      "published": "2026-12-23T18:52:55Z",
+      "authors": [
+        "Huachen Gao",
+        "Xin Zhang",
+        "Youjia Zhang",
+        "Sibo Wu",
+        "Wending Zhou"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "link": "https://arxiv.org/abs/2612.39739v1",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodimen",
+      "published": "2026-12-23T18:52:51Z",
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models",
+      "link": "https://arxiv.org/abs/2612.39738v1",
+      "summary": "Designing microstructures with prescribed effective properties requires generative models that produce realistic structures on demand. Such generative models are usually trained on tens of thousands of microstructures labeled with their properties. For a new material system, however, the data for the new microstructure family is limited, i.e., a set of microstructures that share a characteristic morphology may be known only from a few tens of images. Large pretrained image generators, trained on",
+      "published": "2026-12-23T18:52:37Z",
+      "authors": [
+        "Kai Feng",
+        "Nikolaos N. Vlassis"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Edwards-Anderson model in large dimension",
+      "link": "https://arxiv.org/abs/2612.39737v1",
+      "summary": "We compare the free energy of the Edwards-Anderson spin glass with no external field with that of the Sherrington-Kirkpatrick model. For the nearest-neighbor model on the discrete torus $(\\mathbb{Z}/L\\mathbb{Z})^D$ with $D \\ge 3$ at inverse temperature $β$, we show that the two free energies differ by at most $(\\frac 3 2 + 6 β^2) \\sqrt{\\log D/D}$, uniformly over $L \\ge 3$. For every finite vertex-transitive graph of degree $z$, we also show that the two free energies differ by at most $(\\frac 3 ",
+      "published": "2026-12-23T18:51:57Z",
+      "authors": [
+        "Enzo Marinari",
+        "Jean-Christophe Mourrat",
+        "Giorgio Parisi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "link": "https://arxiv.org/abs/2612.39734v1",
+      "summary": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and diverse modeling styles, totaling 1,104 tasks with paired 3D ground truth under Multi-view-to-3D (MV-",
+      "published": "2026-12-23T18:50:51Z",
+      "authors": [
+        "Qinfeng Xiao",
+        "Chenhan Jiang",
+        "Wenyi Li",
+        "Xinyuan Zhang",
+        "Bo Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Sharper Erdős-Turán Inequality",
+      "link": "https://arxiv.org/abs/2612.39733v1",
+      "summary": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this method, we give a simple proof of the re",
+      "published": "2026-12-23T18:50:08Z",
+      "authors": [
+        "Emanuel Carneiro",
+        "Micah B. Milinovich"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Neural Vecchia Processes",
+      "link": "https://arxiv.org/abs/2612.39732v1",
+      "summary": "Learning non-Gaussian and nonstationary stochastic processes from a single realization is challenging because the dependence structure and distributional shapes must be estimated from the same dependent observations. We introduce neural Vecchia processes (NVPs), a class of scalable models that represent joint densities as products of local univariate conditional densities parameterized by a neural network. For data-efficient learning, we develop residual NVP models that use a Gaussian process as",
+      "published": "2026-12-23T18:50:02Z",
+      "authors": [
+        "Fabio Sigrist"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
+      "link": "https://arxiv.org/abs/2612.39731v1",
+      "summary": "Background: Sinus venosus atrial septal defects (SVASD) with partial anomalous pulmonary venous return (PAPVR) present complex anatomy that challenges repair strategy planning. A workflow introducing physics-informed modeling to medical image segmentation and device placement may enhance procedural evaluation. Methods: We developed a multimodality workflow using cardiac magnetic resonance (CMR) or computed tomography (CT) for patient-specific 3D model segmentation, and virtual placement of defor",
+      "published": "2026-12-23T18:49:50Z",
+      "authors": [
+        "Ashley Koluda",
+        "Allison L. Tsao",
+        "Danish Vaiyani",
+        "Seda Aslan",
+        "Jalaj Maheshwari"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "link": "https://arxiv.org/abs/2612.39729v1",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet inte",
+      "published": "2026-12-23T18:48:25Z",
+      "authors": [
+        "Chihan Cui",
+        "Yang Zhou",
+        "Ming Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "link": "https://arxiv.org/abs/2612.39727v1",
+      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensi",
+      "published": "2026-12-23T18:47:43Z",
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Cauchy Distribution of Fixed-Denominator Dedekind Sums",
+      "link": "https://arxiv.org/abs/2612.39726v1",
+      "summary": "Let $a$ be chosen uniformly from the reduced residue classes modulo $Q$. We prove that the normalized Dedekind sum $2πD(a/Q)/\\log Q$ converges in distribution to the standard Cauchy law. This refines Vardi's limit theorem (IMRN, 1993) by removing the averaging over denominators. We show that the point processes associated with the large digits in the continued fraction expansion converge to a Poisson point process. The key arithmetic tool is a power-saving estimate for bilinear forms in Klooster",
+      "published": "2026-12-23T18:47:08Z",
+      "authors": [
+        "Daniel El-Baz",
+        "Andreas Strömbergsson",
+        "Hao Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Axisymmetry-informed Neural Operators",
+      "link": "https://arxiv.org/abs/2612.39725v1",
+      "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system re",
+      "published": "2026-12-23T18:46:55Z",
+      "authors": [
+        "Hao Tang",
+        "Jianwei Chen",
+        "Jiongyu Zhu",
+        "Hao Chen",
+        "Chao Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "link": "https://arxiv.org/abs/2612.39723v1",
+      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden stat",
+      "published": "2026-12-23T18:46:32Z",
+      "authors": [
+        "Konstantinos Sarantinos",
+        "Gregory Sarantinos"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+      "link": "https://arxiv.org/abs/2612.39718v1",
+      "summary": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the pho",
+      "published": "2026-12-23T18:44:38Z",
+      "authors": [
+        "Jorge Serrano",
+        "Sandeep Kumar",
+        "Andrés Hidalgo",
+        "Ludger Wirtz"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Differentiable evolution of agile agents",
+      "link": "https://arxiv.org/abs/2612.39717v1",
+      "summary": "It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to continuous modeling, they are generally slower, weaker, and less interesting in terrestrial environments. Here we demonstrate end-to-end differentiable evolution of articulated agents capable of agile legged locomotion. Starting from a primordial cap",
+      "published": "2026-12-23T18:43:16Z",
+      "authors": [
+        "Yuchen Cao",
+        "Sam Kriegman"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Surface spin currents and the magnetoelectric effect",
+      "link": "https://arxiv.org/abs/2612.39711v1",
+      "summary": "A generalization of the spin current model of the polarization formation due to the spin current is suggested. The generalization appears via account of additional relativistic effects. One term appears in addition to combination of two factors $P^μ =\\fracγ{c}\\varepsilon^{μαβ}J^{αβ}$, where $P^μ$ is the electric polarization vector, $J^{αβ}$ is the spin current second rank tensor, $γ$ is the gyromagnetic ratio, $\\varepsilon^{μαβ}$ is the Levi-Civita symbol, $c$ is the speed of light. Novel term ",
+      "published": "2026-12-23T18:39:05Z",
+      "authors": [
+        "Pavel A. Andreev",
+        "V. Khvoshchinskaya"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "link": "https://arxiv.org/abs/2612.39708v1",
+      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to",
+      "published": "2026-12-23T18:37:52Z",
+      "authors": [
+        "Yosef Sokol"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "link": "https://arxiv.org/abs/2612.39707v1",
+      "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $",
+      "published": "2026-12-23T18:37:43Z",
+      "authors": [
+        "Muhammad Fazlur Rahman",
+        "Kemas Zakaria",
+        "Joost Ellerbroek",
+        "Jacco Hoekstra"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "link": "https://arxiv.org/abs/2612.39703v1",
+      "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding a",
+      "published": "2026-12-23T18:36:21Z",
+      "authors": [
+        "Vijayaraghavan Murali",
+        "Shubham Ugare",
+        "Pengcheng Yin",
+        "Satish Chandra"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "link": "https://arxiv.org/abs/2612.39702v1",
+      "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently, and a judge scores each answer against the paper's derivation beneath it. Two measurements follow. ",
+      "published": "2026-12-23T18:35:56Z",
+      "authors": [
+        "Zechen Zhang",
+        "Yikun Ding",
+        "Junkai Wang",
+        "Junyuan Hong",
+        "Jingjia Peng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "link": "https://arxiv.org/abs/2612.39699v1",
+      "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure during pretraining while leaving cross-channel aggregation to downstream adaptation, where labeled d",
+      "published": "2026-12-23T18:34:36Z",
+      "authors": [
+        "Mohammad Hosseini",
+        "Enes Burak Bilgin",
+        "Eray Erturk",
+        "Alireza Habibzadeh",
+        "Alper Ozdemir"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "link": "https://arxiv.org/abs/2612.39698v1",
+      "summary": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the labels, and that predicts a different pattern of gains for each. We tested these patterns on ESM-2 (8",
+      "published": "2026-12-23T18:34:03Z",
+      "authors": [
+        "Ramayanam Naga Achyuth",
+        "Hitaeshi Sehgal",
+        "Tirtharaj Dash",
+        "Nilanjana Maji"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Why 4D? Anomaly Cancellation and Grand Unification",
+      "link": "https://arxiv.org/abs/2612.39697v1",
+      "summary": "In superstring theory, cancellation of the worldsheet Weyl anomaly fixes the critical dimension at ten. In this paper, we study what the observed charges of the quarks and leptons imply for the dimensionality of spacetime. We show that if the Weyl fermions of a Standard Model (SM) generation have the same chirality, they cancel their pure hypercharge anomaly only in four dimensions (4D). If we choose the chirality of each SM multiplet independently and allow Green-Schwarz fields, anomaly cancell",
+      "published": "2026-12-23T18:33:31Z",
+      "authors": [
+        "Wen Yin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Asymptotic analysis of breathers of the $φ^4$ equation near the constant solution",
+      "link": "https://arxiv.org/abs/2612.39696v1",
+      "summary": "In the small-energy limit, we study the asymptotic behavior of sequences of breathers of the nonlinear Klein-Gordon model \\[ \\partial_t^2 η= \\partial_x^2 η- 2 η+ a η^2 + b η^3, \\quad (t,x)\\in {\\bf R}\\times{\\bf R}, \\] depending on the constants $a$ and $b$. This applies to breathers close to the constant solution $φ=1$ of the classical $φ^4$ model, which corresponds to the case $a=-3$ and $b=-1$.",
+      "published": "2026-12-23T18:33:27Z",
+      "authors": [
+        "Michał Kowalczyk",
+        "Yvan Martel"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Canonical Analysis of a Two-Oscillator Representation of the Reissner-Nordström Black Hole T-Region",
+      "link": "https://arxiv.org/abs/2612.39694v1",
+      "summary": "The T-region of a nonextremal Reissner-Nordström black hole, whose geometry can be described by a homogeneous Kantowski-Sachs metric, is considered. Starting from the Einstein-Maxwell action with appropriate boundary terms, the Lagrangian of the model is derived and canonical analysis is carried out in the six-dimensional phase space for a fixed auxiliary integration interval and at fixed charge. Following an initial point canonical transformation, a non-point canonical transformation is constru",
+      "published": "2026-12-23T18:32:22Z",
+      "authors": [
+        "Darko Radovančević",
+        "Ljubiša Nešić"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The random wave conjecture for the fourth moment of Hecke-Maass forms",
+      "link": "https://arxiv.org/abs/2612.39693v1",
+      "summary": "We establish an asymptotic formula for the fourth moment of Hecke-Maass cusp forms on the modular surface as the Laplace eigenvalue tends to infinity. This asymptotic holds for every fixed bounded continuous weight and confirms the fourth moment prediction of Berry's random wave model.",
+      "published": "2026-12-23T18:32:15Z",
+      "authors": [
+        "Tengyou Zhu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "link": "https://arxiv.org/abs/2612.39690v1",
+      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions",
+      "published": "2026-12-23T18:30:34Z",
+      "authors": [
+        "Leszek Sliwko"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Value of Information and the Distributionally Robust Solution",
+      "link": "https://arxiv.org/abs/2612.39687v1",
+      "summary": "Distributionally robust optimization (DRO) minimizes the worst-case expected cost over an ambiguity set. Solving it can be expensive, and whether its decision improves on the nominal decision, which is optimal for an estimated distribution, is unclear beforehand. We ask how much replacing the nominal decision lowers its worst-case expected cost, and how much knowing the true distribution is worth. We formulate DRO versions of classical quantities of stochastic programming and arrange them in a t",
+      "published": "2026-12-23T18:30:11Z",
+      "authors": [
+        "Kevin-Martin Aigner",
+        "Martin Betz",
+        "Florian Rösel",
+        "Lars Weidner"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Singularities of Cohomogeneity-One Lagrangian Mean Curvature Flow",
+      "link": "https://arxiv.org/abs/2612.39686v1",
+      "summary": "We characterise singularities of almost-calibrated cohomogeneity-one Lagrangian mean curvature flow in arbitrary Calabi-Yau manifolds with a compact Lie group action, under bounded geometry, area growth and curvature growth assumptions.   We show that finite-time singularities can only occur along a singular orbit belonging to a discrete family of singular orbits in the moment map level set containing the initial Lagrangian submanifold. Furthermore, we show that after a continuous rescaling cent",
+      "published": "2026-12-23T18:29:38Z",
+      "authors": [
+        "Ben Lambert",
+        "Albert Wood"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Clogging-free particle separation in a deterministic lateral displacement device",
+      "link": "https://arxiv.org/abs/2612.39684v1",
+      "summary": "The deterministic lateral displacement (DLD) method has demonstrated high efficiency in separating colloids and bio-cells across a wide range of sizes -- from nanometers to millimeters -- as well as shapes and flexibilities. Despite its outstanding advantages, such as continuous operation, high throughput, and enhanced resolution, the drawback of clogging remains a major challenge that restricts the technique performance. Clogging can adversely impact separation efficiency, particularly in the p",
+      "published": "2026-12-23T18:29:30Z",
+      "authors": [
+        "Vyacheslav R. Misko",
+        "Wim De Malsche",
+        "Marianne Fillet",
+        "Elahe Naghdi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+      "link": "https://arxiv.org/abs/2612.39682v1",
+      "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions",
+      "published": "2026-12-23T18:28:40Z",
+      "authors": [
+        "Talal Ashraf Butt",
+        "Muhammad Iqbal"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Covariate-Driven Branching Process Model with Sibling Dependence",
+      "link": "https://arxiv.org/abs/2612.39681v1",
+      "summary": "Traditional branching processes often rely on the assumption of sibling independence, ignoring critical familial correlations driven by shared genetic and environmental influences. To address this limitation, we introduce a novel branching process model that simultaneously incorporates individual covariates and accounts for dependency among siblings. We evaluate the model's statistical performance using synthetic simulations and apply it to two empirical datasets, family data on high blood press",
+      "published": "2026-12-23T18:28:37Z",
+      "authors": [
+        "Nancy L. Garcia",
+        "Alex Rodrigo dos S. Sousa",
+        "Luz Marina Gomez",
+        "Pablo M. Rodriguez"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
+      "link": "https://arxiv.org/abs/2612.39678v1",
+      "summary": "Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons. The typical scaling laws derived for the inverse cascade and nonlinear evolution of kinetic and magnetic energy spectra no longer hold. In this work, we demonstrate that the conservation of ideal MHD invariants gives rise to new scaling laws and an ",
+      "published": "2026-12-23T18:26:58Z",
+      "authors": [
+        "Jonathan Schiff",
+        "Axel Brandenburg"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
