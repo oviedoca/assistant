@@ -1,0 +1,624 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "link": "https://arxiv.org/abs/2612.41457v1",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey exami",
+      "published": "2026-12-24T18:59:57Z",
+      "authors": [
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "link": "https://arxiv.org/abs/2612.41456v1",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti",
+      "published": "2026-12-24T18:59:56Z",
+      "authors": [
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "link": "https://arxiv.org/abs/2612.41455v1",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world",
+      "published": "2026-12-24T18:59:54Z",
+      "authors": [
+        "Kiymet Akdemir",
+        "Yusuf Dalva",
+        "Pinar Yanardag"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "link": "https://arxiv.org/abs/2612.41454v1",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA a",
+      "published": "2026-12-24T18:59:52Z",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+      "link": "https://arxiv.org/abs/2612.41452v1",
+      "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which rend",
+      "published": "2026-12-24T18:59:52Z",
+      "authors": [
+        "Stefan Đorđ ević"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
+      "link": "https://arxiv.org/abs/2612.41451v1",
+      "summary": "We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. On the decantic threefold, a compact $(0,4)$ trace gives the primitive elliptic genus. For several branes the relative currents predict the energy at which a linear open-string matrix can contribute. At three branes a matrix that passes the gauge stability test leaves a bulk mode unpaired. Removing it changes the index by one and determin",
+      "published": "2026-12-24T18:59:43Z",
+      "authors": [
+        "Zhi-Zhen Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "link": "https://arxiv.org/abs/2612.41450v1",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+      "published": "2026-12-24T18:59:37Z",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+      "link": "https://arxiv.org/abs/2612.41449v1",
+      "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to those in intrinsic maps, as different intrinsic properties exhibit distinct geometric, material, and",
+      "published": "2026-12-24T18:59:34Z",
+      "authors": [
+        "George Z. Wei",
+        "Michael Fischer",
+        "Krishna Kumar Singh",
+        "Jae Shin Yoon"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Motion World Models for Robot Control",
+      "link": "https://arxiv.org/abs/2612.41448v1",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geome",
+      "published": "2026-12-24T18:59:23Z",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert",
+        "Michael S. Ryoo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "link": "https://arxiv.org/abs/2612.41447v1",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is ",
+      "published": "2026-12-24T18:59:21Z",
+      "authors": [
+        "Shengqu Cai",
+        "Jiuhai Chen",
+        "Zhiyang Xu",
+        "Hansheng Chen",
+        "Boyang Deng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Calabi's Conjectures for Hypersurfaces",
+      "link": "https://arxiv.org/abs/2612.41446v1",
+      "summary": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $Σ^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$, later known as the Calabi-Yau problem for hypersurfaces. For surfaces, $n=2$, Jorge-Xavier in 1980 and Nadirashvili in 1996 gave counterexamples, via holomorphic functions, but the general hypersurface case has remained open.   For all $n \\ge 3$, in this paper we construct compl",
+      "published": "2026-12-24T18:59:11Z",
+      "authors": [
+        "Niels Martin Møller"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "link": "https://arxiv.org/abs/2612.41443v1",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to g",
+      "published": "2026-12-24T18:59:08Z",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Hanlin Chen",
+        "Dixuan Lin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "link": "https://arxiv.org/abs/2612.41441v1",
+      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a",
+      "published": "2026-12-24T18:58:34Z",
+      "authors": [
+        "Wei Cao",
+        "Hao Zhang",
+        "Jiapeng Tang",
+        "Yuxuan Xue",
+        "Yulun Wu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
+      "link": "https://arxiv.org/abs/2612.41440v1",
+      "summary": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, allowing us to recover cuts lost under contraction. Our approach yields deterministic linear-time algo",
+      "published": "2026-12-24T18:58:22Z",
+      "authors": [
+        "Mu-Xia Sun"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "link": "https://arxiv.org/abs/2612.41439v1",
+      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and e",
+      "published": "2026-12-24T18:58:21Z",
+      "authors": [
+        "Jonguk Cheon",
+        "Jeonghwa Heo",
+        "Seokjin Park",
+        "Yeonsoo Park",
+        "Gyeongrak Choe"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "link": "https://arxiv.org/abs/2612.41437v1",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone ",
+      "published": "2026-12-24T18:58:11Z",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "link": "https://arxiv.org/abs/2612.41435v1",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a ",
+      "published": "2026-12-24T18:57:07Z",
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "link": "https://arxiv.org/abs/2612.41434v1",
+      "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi use",
+      "published": "2026-12-24T18:57:01Z",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "link": "https://arxiv.org/abs/2612.41432v1",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, tr",
+      "published": "2026-12-24T18:56:31Z",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+      "link": "https://arxiv.org/abs/2612.41431v1",
+      "summary": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.",
+      "published": "2026-12-24T18:55:37Z",
+      "authors": [
+        "Şölen Balman"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "link": "https://arxiv.org/abs/2612.41429v1",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing ",
+      "published": "2026-12-24T18:55:20Z",
+      "authors": [
+        "Wanqiong Deng",
+        "Zixiang Xu",
+        "Yue Zhao"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "link": "https://arxiv.org/abs/2612.41428v1",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candid",
+      "published": "2026-12-24T18:55:17Z",
+      "authors": [
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Eikonals, Saddles and Observables",
+      "link": "https://arxiv.org/abs/2612.41427v1",
+      "summary": "We revisit the subject of eikonal exponentiation. We show that the exponentiation achieved using worldline quantum field theory (WQFT) rules has a subtle point. The Fourier transform of the scattering amplitude cannot simply be written as the exponentiation of the eikonal phase computed according to WQFT rules which naturally introduce a dependence on the averaged momentum of a given scattering particle. Nonetheless the scattering amplitude in momentum space can be written as an integral over th",
+      "published": "2026-12-24T18:55:15Z",
+      "authors": [
+        "Yuchen Du",
+        "Siddarth Ajith",
+        "Ravisankar Rajagopal",
+        "Diana Vaman"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+      "link": "https://arxiv.org/abs/2612.41425v1",
+      "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target cir",
+      "published": "2026-12-24T18:54:45Z",
+      "authors": [
+        "Zian Wang",
+        "Himanshu Gupta"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Finite groups as full automorphism groups of holomorphic vertex operator algebras",
+      "link": "https://arxiv.org/abs/2612.41424v1",
+      "summary": "For every finite group $G$ and every sufficiently large integer $m$, we construct a strongly rational holomorphic vertex operator algebra $V$ of central charge $3456m$ with $V_1=0$ and $\\dim V_2=m$. The full automorphism group of $V$ is isomorphic to $G$ and acts faithfully on $V_2$. To each nonempty finite simple graph $Γ$ of minimum degree at least three we associate such an algebra with $m=|E(Γ)|$ and $G={\\rm Aut}(Γ)$. The weight-two subspace $V_2$ is the permutation module on the edges of $Γ",
+      "published": "2026-12-24T18:54:35Z",
+      "authors": [
+        "Chongying Dong",
+        "Li Ren",
+        "Haowu Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "link": "https://arxiv.org/abs/2612.41423v1",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut",
+      "published": "2026-12-24T18:54:27Z",
+      "authors": [
+        "Mika Littor",
+        "Aakanksha Naik",
+        "Eric Horvitz",
+        "Tom Hope"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Degree fluctuations in the dense regime of dynamic scale-free percolation",
+      "link": "https://arxiv.org/abs/2612.41422v1",
+      "summary": "We study two stationary dynamic versions of a long-range inhomogeneous random graph on $\\mathbb Z^d$. The two models have the same distribution at each fixed time but differ fundamentally in their temporal dynamics. In the first model, the vertex labels and all edges are refreshed simultaneously at the epochs of a Poisson process. In the second model, the vertex labels remain fixed. Conditional on these labels, the edges evolve independently as stationary two-state Markov chains. We study the de",
+      "published": "2026-12-24T18:52:52Z",
+      "authors": [
+        "Rajat Subhra Hazra",
+        "Nikolai Kriukov",
+        "Michel Mandjes",
+        "Moritz Otto"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "link": "https://arxiv.org/abs/2612.41421v1",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy le",
+      "published": "2026-12-24T18:52:48Z",
+      "authors": [
+        "Humzah Merchant",
+        "Bradford Levy",
+        "Randall Balestriero"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Classical Obfuscation of Quantum Channels",
+      "link": "https://arxiv.org/abs/2612.41419v1",
+      "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses.   Prior obfuscators for general quantum circuits output a quantum state holdi",
+      "published": "2026-12-24T18:51:44Z",
+      "authors": [
+        "Atul Mantri"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Worldsheet constructions and multiplet splitting in MSW theory",
+      "link": "https://arxiv.org/abs/2612.41418v1",
+      "summary": "An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states. We construct compact $(0,4)$ worldsheet models whose protected traces reproduce this genus for one unit of D4 charge on the quintic, sextic, octic and decantic. Locally the harmonic fields split into a universal multiplet, one hypermultiplet per complex deformation of the hyperplane, and left-moving chiral bosons. An auxiliary level-",
+      "published": "2026-12-24T18:51:18Z",
+      "authors": [
+        "Zhi-Zhen Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+      "link": "https://arxiv.org/abs/2612.41417v1",
+      "summary": "Quantum Fisher information (QFI) has emerged as a key quantum information tool to characterize multi-partite entanglement in condensed matter systems. In this work, we investigate the properties of QFI in ground states with spontaneously broken continuous symmetries. We derive a rigorous lower bound of the QFI, relating it directly to the dispersion of Goldstone modes. We show how this nonperturbative bound guides numerical calculations on finite-size clusters. This is done using two exemplary a",
+      "published": "2026-12-24T18:50:37Z",
+      "authors": [
+        "Fang Xie",
+        "Yuan Fang",
+        "Michael Arshawsky",
+        "Nicolas Pardave",
+        "Xiangyi Meng"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+      "link": "https://arxiv.org/abs/2612.41416v1",
+      "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six tas",
+      "published": "2026-12-24T18:50:09Z",
+      "authors": [
+        "Tafheem Ul Islam Malik",
+        "Iram Naseer",
+        "Tajamul Ashraf",
+        "Janibul Bashir"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+      "link": "https://arxiv.org/abs/2612.41413v1",
+      "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, s",
+      "published": "2026-12-24T18:46:06Z",
+      "authors": [
+        "Dong Bui-Huu",
+        "Thang Trinh-Cao",
+        "Vinh Pham-An",
+        "Tan Le-Nhat",
+        "Khuong Nguyen-An"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GeoPlan: Geometric Foundation Model as a Planner",
+      "link": "https://arxiv.org/abs/2612.41410v1",
+      "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recover",
+      "published": "2026-12-24T18:44:36Z",
+      "authors": [
+        "Zanming Huang",
+        "Zixun Huang",
+        "Cho-Ying Wu",
+        "Jinsu Yoo",
+        "Hengyuan Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "link": "https://arxiv.org/abs/2612.41406v1",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it ",
+      "published": "2026-12-24T18:43:14Z",
+      "authors": [
+        "Mehmet Iscan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "link": "https://arxiv.org/abs/2612.41405v1",
+      "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual ",
+      "published": "2026-12-24T18:42:00Z",
+      "authors": [
+        "Om Govind Jha",
+        "Manoj Bamniya",
+        "Ayon Borthakur"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "link": "https://arxiv.org/abs/2612.41404v1",
+      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies. The method maximizes separation in the original feature space by comparing within-class and bet",
+      "published": "2026-12-24T18:41:13Z",
+      "authors": [
+        "Aljosa Marjanovic",
+        "Annika Betken",
+        "Catharina Gerarda Maria Groothuis-Oudshoorn",
+        "Johan de Rooij",
+        "Katharina Proksch"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Possibilities and Actuality",
+      "link": "https://arxiv.org/abs/2612.41398v1",
+      "summary": "Humberstone's classic paper, \"From Worlds to Possibilities,\" proposes a possibility semantics for classical modal logic that allows models in which every possibility can be further refined, so there are no possible worlds. In this paper, we consider an argument due to Fine for what has been called the Fundamental Theorem of World Theory: if $\\Diamond p$ is true, then there is a possible world at which $p$ is true, contrary to Humberstone's worldless picture. Fine's argument makes use of an actua",
+      "published": "2026-12-24T18:37:34Z",
+      "authors": [
+        "Yifeng Ding",
+        "Wesley H. Holliday"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "link": "https://arxiv.org/abs/2612.41397v1",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together ",
+      "published": "2026-12-24T18:37:23Z",
+      "authors": [
+        "Muchan Deng",
+        "Xiaoyu Zhang",
+        "Shuai Wang",
+        "Chao Shen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
+      "link": "https://arxiv.org/abs/2612.41396v1",
+      "summary": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q>2$. For $q>2$ and odd $t\\ge5$ we construct scattered pentanomials whose graphs are not semilinearly equivalent to the graph of any polynomial with at most",
+      "published": "2026-12-24T18:36:04Z",
+      "authors": [
+        "Alessandro Giannoni"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+      "link": "https://arxiv.org/abs/2612.41394v1",
+      "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We build the first, mining a subtitled news channel over several rounds. In each round, a backbone, initia",
+      "published": "2026-12-24T18:34:59Z",
+      "authors": [
+        "Sumit Chaturvedi",
+        "Suvrat Chaturvedi",
+        "Julie Dorsey"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "link": "https://arxiv.org/abs/2612.41392v1",
+      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a ",
+      "published": "2026-12-24T18:33:29Z",
+      "authors": [
+        "Dick Arends",
+        "Pim Otte",
+        "Mikołaj Pujanek",
+        "Jim Portegies"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+      "link": "https://arxiv.org/abs/2612.41389v1",
+      "summary": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the mom",
+      "published": "2026-12-24T18:32:53Z",
+      "authors": [
+        "Jingtao You",
+        "Linghao Song",
+        "Hong-Jian He",
+        "Xingang Chen",
+        "Yi Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Evaluating LLMs on Formal Models Coursework",
+      "link": "https://arxiv.org/abs/2612.41384v1",
+      "summary": "The use of Large Language Models (LLMs) is increasing in educational settings. This includes applications such as the creation of teaching material, assistance with assignments, or solving exercises. At the same time these new possibilities bring new challenges in regards to the understanding of the capabilities of LLMs for solving exercises directly. To gather insights on how efficiently LLMs can solve our coursework, we developed a set of questions from our Bachelor's course Formal Models, whi",
+      "published": "2026-12-24T18:31:49Z",
+      "authors": [
+        "Simone Heisinger",
+        "Katharina Blaimschein"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
+      "link": "https://arxiv.org/abs/2612.41382v1",
+      "summary": "Beyond-diagonal reconfigurable intelligent surfaces (BD-RISs) interconnect their elements through a tunable impedance network, which gives them more degrees of freedom than diagonal RISs. Since a passive surface reflects everything that reaches it, a BD-RIS in a dense deployment also re-radiates electromagnetic interference (EMI) from external sources and inter-RIS reflections (IRR) from neighboring surfaces. This paper studies the joint impact of EMI and IRR on a reciprocal multi-BD-RIS downlin",
+      "published": "2026-12-24T18:29:50Z",
+      "authors": [
+        "Ishan Rangajith Koralege",
+        "Nhan Nguyen",
+        "Prathapasinghe Dharmawansa",
+        "Nurul Huda Mahmood"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "GUINEA-PIG X: GPU-Accelerated Beam-Beam Simulation for Future Colliders",
+      "link": "https://arxiv.org/abs/2612.41377v1",
+      "summary": "Accurate beam-beam simulations are essential for predicting the luminosity and beam-induced backgrounds of future lepton colliders, yet they are often accompanied by long runtimes, which limit the ability to obtain high-statistics simulations. In this work, we present GUINEA-PIG X (GPX), a GPU implementation of the GUINEA-PIG Particle-In-Cell (PIC) program. GPX maintains the same physics model as GUINEA-PIG, while porting most simulation processes to the GPU. We validate GPX against GUINEA-PIG f",
+      "published": "2026-12-24T18:26:59Z",
+      "authors": [
+        "Dimitrios Ntounis",
+        "Caterina Vernieri",
+        "Daniel Schulte"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism",
+      "link": "https://arxiv.org/abs/2612.41375v1",
+      "summary": "Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresponding unit-by-unit dependency analysis. Direct traversal performs volume-proportional work and follows sequential dependency chains, whereas conventional pointer jumping exchanges these long chains for repeated parallel accesses to volume-sized metadata. We present a compressed planner for arbitrary lists of contiguous buffer relocations with overlapping source ",
+      "published": "2026-12-24T18:26:32Z",
+      "authors": [
+        "Naoki Shibata"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian",
+      "link": "https://arxiv.org/abs/2612.41373v1",
+      "summary": "In this work, we introduce a spectator-oscillator formalism to study the spectral gap problem for fractional quantum Hall parent Hamiltonians. Specifically, we apply this formalism in detail to the parent Hamiltonian of the bosonic Moore-Read state at filling $ν=1$. We show how the permutation symmetry of the many-body wave function can be exploited to establish a spectral gap without requiring explicit knowledge of the zero-mode space. In units of the three-particle gap, we obtain a lower bound",
+      "published": "2026-12-24T18:23:48Z",
+      "authors": [
+        "Alexander Seidel",
+        "Xiang Tang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Disease Foundation",
+      "link": "https://arxiv.org/abs/2612.41372v1",
+      "summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Diseas",
+      "published": "2026-12-24T18:23:35Z",
+      "authors": [
+        "Pedro R. A. S. Bassi",
+        "Szymon Płotka",
+        "Wenxuan Li",
+        "Fabian Ozga",
+        "Ignacy Kolton"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Complete photonic band gap in silica glass",
+      "link": "https://arxiv.org/abs/2612.41370v1",
+      "summary": "A complete photonic band gap forbids light propagation in all directions and for both polarizations. So far the lowest refractive index for which such a gap has been calculated is 1.55. For a photonic crystal of silica glass (index 1.444) and air we calculate a complete gap of 0.31% in frequency. Even at index 1.40 a gap remains. Many weak Bragg gratings in the large unit cell together block all directions. We also show that at weak contrast the gap width of any structure with features on the sc",
+      "published": "2026-12-24T18:22:53Z",
+      "authors": [
+        "Hyoseok Park"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
