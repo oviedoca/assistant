@@ -1,0 +1,621 @@
+{
+  "source": "arxiv",
+  "article_count": 50,
+  "articles": [
+    {
+      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+      "link": "https://arxiv.org/abs/2612.45393v1",
+      "summary": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) ",
+      "published": "2026-12-28T18:59:52Z",
+      "authors": [
+        "Arjun D. Shettigar",
+        "Sourin Das"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "link": "https://arxiv.org/abs/2612.45392v1",
+      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given",
+      "published": "2026-12-28T18:59:52Z",
+      "authors": [
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen",
+        "Andrew Zisserman"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "link": "https://arxiv.org/abs/2612.45391v1",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a",
+      "published": "2026-12-28T18:59:43Z",
+      "authors": [
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji",
+        "Kaifei Wang",
+        "Xiaodi Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "link": "https://arxiv.org/abs/2612.45387v1",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, ",
+      "published": "2026-12-28T18:59:09Z",
+      "authors": [
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "link": "https://arxiv.org/abs/2612.45388v1",
+      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invariant and equivariant features. Building on DINOv3, we learn scalar, vector, and tensor features that transform according to different represen",
+      "published": "2026-12-28T18:59:09Z",
+      "authors": [
+        "Ashley Leung",
+        "Jerred Chen",
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "link": "https://arxiv.org/abs/2612.45386v1",
+      "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plotting code. The model observes each rendered figure before continuing its derivation. We construct Math-VR, a bilingual dataset and benchmark",
+      "published": "2026-12-28T18:59:05Z",
+      "authors": [
+        "Chengqi Duan",
+        "Kaiyue Sun",
+        "Rongyao Fang",
+        "Ke Wang",
+        "Zhekai Chen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "link": "https://arxiv.org/abs/2612.45385v1",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexic",
+      "published": "2026-12-28T18:59:05Z",
+      "authors": [
+        "Woomin Song",
+        "JB Kim",
+        "Daewon Choi",
+        "Saket Dingliwal",
+        "Jinwoo Shin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Theory of Collective Communications",
+      "link": "https://arxiv.org/abs/2612.45381v1",
+      "summary": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, maki",
+      "published": "2026-12-28T18:58:18Z",
+      "authors": [
+        "Ryan Yang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "link": "https://arxiv.org/abs/2612.45380v1",
+      "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoint",
+      "published": "2026-12-28T18:58:01Z",
+      "authors": [
+        "Kinga Tshering",
+        "Sumon Das",
+        "Shahriyar Zaman Ridoy",
+        "Md. Samiul Alim",
+        "Azmine Toushik Wasi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials",
+      "link": "https://arxiv.org/abs/2612.45378v1",
+      "summary": "We constructed a new exactly solvable model of the non-relativistic quantum linear harmonic oscillator with a position-dependent mass $M(x) = m_{0}\\exp( - αx)$. For this model, we solved the Schrödinger equation in the absence and presence of a deformed external homogeneous field. It is shown that, in both cases, the wave functions of the bound states are expressed in terms of Laguerre polynomials, and the corresponding energy spectra are equidistant. It is also demonstrated that, in the limit $",
+      "published": "2026-12-28T18:57:23Z",
+      "authors": [
+        "Shakir M. Nagiyev",
+        "Rashid Hafizov",
+        "Sevda Suleymanova",
+        "Narmin Nasibova",
+        "Mirbaba M. Babayev"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "link": "https://arxiv.org/abs/2612.45377v1",
+      "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs",
+      "published": "2026-12-28T18:57:20Z",
+      "authors": [
+        "Chongyu Fan",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Sijia Liu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "link": "https://arxiv.org/abs/2612.45376v1",
+      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can separate them again and see what was really rewarded.   The clearest case: we tr",
+      "published": "2026-12-28T18:56:44Z",
+      "authors": [
+        "Ely Sheikh"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Singular Jónsson cardinals from an extendible cardinal",
+      "link": "https://arxiv.org/abs/2612.45374v1",
+      "summary": "Relative to an extendible cardinal, it is consistent with ZFC + GCH that the infinite Jónsson cardinals are exactly the singular cardinals. In the same model, both $\\aleph_ω$ and the least fixed point of the aleph function are Rowbottom.",
+      "published": "2026-12-28T18:56:23Z",
+      "authors": [
+        "Gabriel Fernandes"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "link": "https://arxiv.org/abs/2612.45373v1",
+      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall p",
+      "published": "2026-12-28T18:56:11Z",
+      "authors": [
+        "Yilun Hua",
+        "Yoav Artzi"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Inferring Purpose from Visual Gaze",
+      "link": "https://arxiv.org/abs/2612.45369v1",
+      "summary": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought processes. He did not go so far as to characterizing their nature. We took up the challenge of exploring this assertion further. Why do we look at the world with particular sequences of eye movements? He",
+      "published": "2026-12-28T18:54:54Z",
+      "authors": [
+        "John K. Tsotsos",
+        "Markus D. Solbach",
+        "Tiffany Wu",
+        "Paria Mehrani",
+        "Mohit Goyal"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
+      "link": "https://arxiv.org/abs/2612.45368v1",
+      "summary": "TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle. The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside. In this paper, we show how this ambiguity can, and in practice does, lead to security vulnerabilities in the TDISP lifecycle. We first observe that public TDISP implementations split lifecycle state and",
+      "published": "2026-12-28T18:54:32Z",
+      "authors": [
+        "Abishek Thirunavukkarasu",
+        "Quinn Burke",
+        "Aruna Jayasena"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
+      "link": "https://arxiv.org/abs/2612.45367v1",
+      "summary": "We study domain walls in three-dimensional adjusted higher gauge theories. In three dimensions, the electric flux of a two-form potential is a quantised constant, which labels superselection sectors. We show that the adjustment turns this flux into a dynamical Chern-Simons level: a single theory contains Yang-Mills-Chern-Simons theories at an infinite series of levels as its sectors; the theta angle of the two-form potential selects the one of lowest energy. A charged wall is therefore both a Br",
+      "published": "2026-12-28T18:54:07Z",
+      "authors": [
+        "Hyungrok Kim"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Accelerated Gauss-Newton Methods: Uniform Optimality with Inexact, Sketched and Stochastic Linearizations",
+      "link": "https://arxiv.org/abs/2612.45365v1",
+      "summary": "Gauss-Newton methods minimize a composition of a convex loss with a smooth map by linearizing the map. The plain method is optimal for stationary points and near nondegenerate solutions, where it converges quadratically, and the accelerated method is optimal when the linearized model lies below the objective. We show that one comparison of two objective values per iteration unites the two: the accelerated step is taken whenever the extrapolated point is at least as good as the current iterate, a",
+      "published": "2026-12-28T18:52:22Z",
+      "authors": [
+        "Nikita Yudin",
+        "Alexander Gasnikov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "link": "https://arxiv.org/abs/2612.45362v1",
+      "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations",
+      "published": "2026-12-28T18:50:51Z",
+      "authors": [
+        "Arnesh Batra",
+        "Karthik Gaur",
+        "Paras Balani",
+        "Ashutosh Ojha",
+        "Mywish Anand"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "link": "https://arxiv.org/abs/2612.45361v1",
+      "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force mat",
+      "published": "2026-12-28T18:50:34Z",
+      "authors": [
+        "Winfried Ripken",
+        "Michael Plainer",
+        "Gregor Lied",
+        "J. Thorben Frank",
+        "Max Eissler"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "link": "https://arxiv.org/abs/2612.45358v1",
+      "summary": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the library with a learned world model. Finding drift needs only full-clip forward rollouts, and correcting it only short-window gradients: the state t",
+      "published": "2026-12-28T18:49:14Z",
+      "authors": [
+        "Yufei Jia",
+        "Zhanxiang Cao",
+        "Simiao Wang",
+        "Zifan Wang",
+        "Meng Li"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "link": "https://arxiv.org/abs/2612.45357v1",
+      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines dis",
+      "published": "2026-12-28T18:49:10Z",
+      "authors": [
+        "Jeremias Shadbolt",
+        "Henri Hansen",
+        "Juho Kanniainen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "link": "https://arxiv.org/abs/2612.45354v1",
+      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continua",
+      "published": "2026-12-28T18:48:13Z",
+      "authors": [
+        "Jiakun Fan",
+        "Min Xiao",
+        "Jiahao Liu",
+        "Zhichao Liu",
+        "Neiwen Ling"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Neutrino Mass Spectrum Pointing to Gauge-Flavor Unification",
+      "link": "https://arxiv.org/abs/2612.45352v1",
+      "summary": "We classify neutrino mass spectra in normal ordering that respect the standard Planck+BAO cosmological bound $\\sum m_ν< 120~\\mathrm{meV}$ while satisfying root-free analogs of the Koide relation. Out of 46 combinatorially possible nontrivial realizations, only 14 are phenomenologically viable. Considering the representative candidate $(m_1^2 + m_2^2 + m_3^2)/(m_2 + m_3)^2 = 2/3$, we obtain $(m_1, m_2, m_3) \\simeq (16.9, 19.0, 52.9)~\\mathrm{meV}$ ($\\sum m_ν\\simeq 88.8~\\mathrm{meV}$) and prove tha",
+      "published": "2026-12-28T18:47:57Z",
+      "authors": [
+        "Ibragim Alikhanov"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "link": "https://arxiv.org/abs/2612.45350v1",
+      "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawing with the painted surface requires precise alignment, which is challenging because cross-modal contrast differences make conventional featur",
+      "published": "2026-12-28T18:47:21Z",
+      "authors": [
+        "Alex Saraev",
+        "John K. Delaney",
+        "Martin C. Fischer",
+        "Shira Faigenbaum-Golovin"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "link": "https://arxiv.org/abs/2612.45349v1",
+      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete ",
+      "published": "2026-12-28T18:46:47Z",
+      "authors": [
+        "Li Weigang",
+        "Felipe Ofugi Hara",
+        "Ana Sofia Schweizer Silvestre",
+        "Jaqueline Vasconcelos Braga",
+        "Claudio Reis Rodrigues"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "link": "https://arxiv.org/abs/2612.45348v1",
+      "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows whi",
+      "published": "2026-12-28T18:46:40Z",
+      "authors": [
+        "Yunqiao Yang",
+        "Yuhao Liu",
+        "Jiale Yuan",
+        "Rongjin Guo",
+        "Dong Liang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "On a two-way TRIP: triply robust interaction estimation with proxies for panel data",
+      "link": "https://arxiv.org/abs/2612.45346v1",
+      "summary": "We show that a large class of existing estimators for panel data, including synthetic control, synthetic difference-in-differences and the triply robust panel estimator of Athey, Imbens, Qu and Viviano, is of the form of a multiply robust estimating equation due to Vansteelandt, VanderWeele, Tchetgen Tchetgen and Robins for an additive interaction between two independent binary exposures, with specific unit and time weights in place of exposure odds. Among estimators of this form we propose TRIP",
+      "published": "2026-12-28T18:45:56Z",
+      "authors": [
+        "Eric Tchetgen Tchetgen"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "link": "https://arxiv.org/abs/2612.45343v1",
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that",
+      "published": "2026-12-28T18:43:47Z",
+      "authors": [
+        "Erfan Darzi",
+        "Aliasghar Pourghani",
+        "Shahab Rahimirad",
+        "Sheng He"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "link": "https://arxiv.org/abs/2612.45342v1",
+      "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE freq",
+      "published": "2026-12-28T18:43:22Z",
+      "authors": [
+        "Suyu Zhang",
+        "Pengtao Ma",
+        "Jinlin Yu",
+        "Junhao Feng",
+        "Yakun Hu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+      "link": "https://arxiv.org/abs/2612.45341v1",
+      "summary": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that are difficult to store and stream. To bridge this gap, we encode a scene as a bitstream of triplanes, anchors, and MLPs. We propose a tracked ",
+      "published": "2026-12-28T18:40:53Z",
+      "authors": [
+        "Vinayak Gupta",
+        "Dae Yeol Lee",
+        "Ashish Tiwari",
+        "Guan-Ming Su",
+        "Jia-Bin Huang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Three-body corrections to the contact-force viscosity of Brownian spheres with weak hydrodynamic interactions",
+      "link": "https://arxiv.org/abs/2612.45340v1",
+      "summary": "In a dilute suspension of Brownian hard spheres, particle contacts contribute to the low-shear viscosity at second and third order in the volume fraction. Without hydrodynamic interactions, the three contributions obtained by superposing pair responses cancel exactly at third order. The three-body coefficient then comes entirely from the correction that restores the no-flux condition at contact. We ask how weak hydrodynamic interactions change this balance and whether the pair response predicts ",
+      "published": "2026-12-28T18:39:22Z",
+      "authors": [
+        "Zijian Liu",
+        "Julian Olszewski",
+        "Jie Xu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Order-optimal recovery of derivatives on the half-line from noisy function values in Sobolev-Laguerre classes",
+      "link": "https://arxiv.org/abs/2612.45338v1",
+      "summary": "We consider the problem of recovering, in the uniform norm with weight $e^{-t/2}$, the derivative $f^{(r)}$ of a function $f(t),\\, 0<t<\\infty,$ from the unit ball $F_μ$ of the Sobolev--Laguerre class $W_{2}^μ$ (with Laguerre parameter $α=0$) from the values of $f$ at no more than $n$ points of the half-line, given with absolute error at most $δ$. For integers $μ\\ge1$ and $0\\le r\\leμ-1$ (for $r=0$ the function itself is recovered) we prove that the minimal worst-case error $E_{n,μ,r}(δ)$ on this ",
+      "published": "2026-12-28T18:38:03Z",
+      "authors": [
+        "S. G. Solodky",
+        "Y. A. Volynets"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+      "link": "https://arxiv.org/abs/2612.45337v1",
+      "summary": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronunciation, a cost per stored unit, and a cost per link that rises with deficit severity. A link joins ",
+      "published": "2026-12-28T18:37:24Z",
+      "authors": [
+        "Adam Y. Shavit"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees",
+      "link": "https://arxiv.org/abs/2612.45336v1",
+      "summary": "Mean-field control defines a control law for large populations by considering the continuum model. In practice, however, only the agents are observed, whereas the law designed on this model uses their density. We study how to implement the control law for noisy interacting agents on a periodic domain whose mean-field limit is a Wasserstein gradient flow, using a finite-rank feedback control that locally stabilizes a chosen stationary state of the McKean-Vlasov equation at any prescribed rate $δ>",
+      "published": "2026-12-28T18:36:19Z",
+      "authors": [
+        "Dante Kalise",
+        "Lucas M. Moschen",
+        "Grigorios A. Pavliotis"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "link": "https://arxiv.org/abs/2612.45335v1",
+      "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional",
+      "published": "2026-12-28T18:35:53Z",
+      "authors": [
+        "Maxwell Nickell",
+        "Zhi Tu",
+        "Jimson Huang",
+        "Tianyi Zhang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "A Mathematical Model of Cell Navigation Through Confining Matrix via Protrusion-Based Mechanosensing",
+      "link": "https://arxiv.org/abs/2612.45331v1",
+      "summary": "Matrix walls confine the body of a migrating cell but not its protrusions, which generate traction and sense the matrix. We model each protrusion as a motor contracting against an adhesion that releases under load. The cell turns toward the mean direction of its protrusions, each weighted by a mechanosensor such as its force, contraction speed or power. The selectivity sets how strongly the cell favors the protrusions with the largest mechanosensor. From the mean field of the protrusion populati",
+      "published": "2026-12-28T18:34:24Z",
+      "authors": [
+        "Andreas Buttenschön",
+        "Paul van Liedekerke",
+        "Dirk Drasdo"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+      "link": "https://arxiv.org/abs/2612.45329v1",
+      "summary": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on trainable parameters acting as an implicit regularizer. We revise the VTAB-1K FFT baselines of four published pipelines. Without restricting train",
+      "published": "2026-12-28T18:34:11Z",
+      "authors": [
+        "Hadi Alsibassi",
+        "Nawaf Ahmed",
+        "Hassan Ismail"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+      "link": "https://arxiv.org/abs/2612.45328v1",
+      "summary": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the accelerated $O(1/K^2)$ rate for smooth convex objectives, while the diagonal-AdaGrad clipped-LMO training variant admits local $μ$-Kurdyka-Lojasiewic",
+      "published": "2026-12-28T18:34:09Z",
+      "authors": [
+        "Hanka Goralija",
+        "Francesco Tonin",
+        "Kimon Antonakopoulos",
+        "Alp Yurtsever",
+        "Volkan Cevher"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Radiation reaction in locally-constant, locally-monochromatic, locally-local and locally-general fields",
+      "link": "https://arxiv.org/abs/2612.45324v1",
+      "summary": "We study quantum radiation reaction experienced by high-energy electrons passing through a pulsed plane wave background field $F_{μν}(t+z)$. Most existing methods are based on a locally-constant-field (LCF) approximation, where the plane wave is approximated as a constant-crossed field during each photon emission. A few methods are based on different types of locally-monochromatic-field (LMF) approximations, where the plane wave is approximated as monochromatic during each photon emission. We sh",
+      "published": "2026-12-28T18:32:49Z",
+      "authors": [
+        "Greger Torgrimsson"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "CoDiet: What went wrong? A methodological retrospective",
+      "link": "https://arxiv.org/abs/2612.45322v1",
+      "summary": "CoDiet undertook to develop causal models from its initial study and use them to guide personalised nutrition. A search through 28 December 2026 found no paper identifying the effect of a specified dietary change on a biological or disease endpoint from the observational pilot. The project's own reports explain the failure. The investigators fitted graphical models to 16 sleep, activity and food-recall variables in 30 five-day records from fewer than 30 people. They interpreted an arrow from sle",
+      "published": "2026-12-28T18:32:30Z",
+      "authors": [
+        "Vyacheslav Kungurtsev"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "link": "https://arxiv.org/abs/2612.45318v1",
+      "summary": "Learning manipulation policies that generalize across objects and environments requires diverse interaction data at scale. Real-world data collection is costly due to the substantial robot time, skilled labor, and repeated scene setup involved. Simulation offers a scalable alternative through the reuse and reconfiguration of virtual environments, but effective policy transfer depends on how well these environments capture task-relevant visual and physical characteristics. We introduce Abot Sim 0",
+      "published": "2026-12-28T18:29:30Z",
+      "authors": [
+        "Yumin Liu",
+        "Zeyu Shen",
+        "Zhiming Sun",
+        "Luyang Tang",
+        "Zijian Wang"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "$η_0$-RL Towards General Embodied Intelligence",
+      "link": "https://arxiv.org/abs/2612.45317v1",
+      "summary": "Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied capability extends a general model alongside its broad intelligence. We introduce $η_0$-RL, a general Robot-Use Agent (RUA) trained from Qwen3.8-27",
+      "published": "2026-12-28T18:29:10Z",
+      "authors": [
+        "OpenETA Team"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+      "link": "https://arxiv.org/abs/2612.45316v1",
+      "summary": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which is a factor of $\\sqrt{dH}$ larger than the lower bound $Ω(d\\sqrt{H^3K})$. In single-agent linear Markov decision processes, this gap has been c",
+      "published": "2026-12-28T18:27:41Z",
+      "authors": [
+        "Xuheng Li",
+        "Qiwei Di",
+        "Qingyue Zhao",
+        "Quanquan Gu"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "An irreducible Markov chain on most parsimonious reversal sorting scenarios with large Metropolis--Hastings ratio",
+      "link": "https://arxiv.org/abs/2612.45314v1",
+      "summary": "Sampling the most parsimonious reversal sorting scenarios of a signed permutation is a basic step in statistical studies of genome rearrangement. The Markov chain based on partial importance sampling can mix torpidly, because its Metropolis--Hastings ratio can decay exponentially with the size of the genome. For signed permutations arising in the infinite site model, the most parsimonious reversal sorting scenarios are in bijection with the successful pressing sequences of a black-and-white grap",
+      "published": "2026-12-28T18:26:56Z",
+      "authors": [
+        "Bowen Li",
+        "Istvan Miklos"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Large deviation principles for neighborhood empirical measures of stochastic block models with Polish marks",
+      "link": "https://arxiv.org/abs/2612.45313v1",
+      "summary": "Given a sequence of stochastic block model graphs on $n$ vertices with independent connection probabilities $κ_{ij}/n$ between vertices of type $i$ and $j$, $i, j = 1, \\ldots, q,$ endowed with independent and identically distributed (i.i.d.) vertex and edge marks taking values in Polish spaces, we prove large deviation principles for the corresponding sequence of neighborhood empirical measures, viewed as random probability measures on marked unlabeled star graphs. Significantly, we show that th",
+      "published": "2026-12-28T18:26:36Z",
+      "authors": [
+        "I-Hsun Chen",
+        "Kavita Ramanan",
+        "Sarath Yasodharan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Special birational transformations of the smooth quadric fourfold",
+      "link": "https://arxiv.org/abs/2612.45312v1",
+      "summary": "We classify special birational transformations of smooth quadrics of dimension four into sufficiently regular prime Fano varieties.",
+      "published": "2026-12-28T18:26:27Z",
+      "authors": [
+        "Jordi Hernandez Gomez"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Euclid and Hubble Recover the Missing Size Gradient of Globular Clusters in Fornax",
+      "link": "https://arxiv.org/abs/2612.45308v1",
+      "summary": "Tides should make globular clusters (GCs) larger farther from the center of their galaxy, as in the Milky Way. The standard Hubble catalog of the Fornax galaxy cluster shows almost no such trend. We show that a measurement error hid it. We re-measured more than 8300 GCs in 71 galaxies of the Fornax and Virgo galaxy clusters from the original Hubble exposures, with the point-spread function corrected and tested on real stars. The half-light radius of GCs grows with projected radius as $r_h\\propto",
+      "published": "2026-12-28T18:24:55Z",
+      "authors": [
+        "Sayantan Bhattacharya",
+        "Sudip Bhattacharyya"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "link": "https://arxiv.org/abs/2612.45306v1",
+      "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which a",
+      "published": "2026-12-28T18:23:32Z",
+      "authors": [
+        "Sabrine Ennaji",
+        "Daria Smirnova",
+        "Maddie Gibbons",
+        "Peter Garraghan"
+      ],
+      "section": "arxiv-cs.CL"
+    },
+    {
+      "title": "Stochastic Copolymerization with Finite Memory and Block Reactions",
+      "link": "https://arxiv.org/abs/2612.45304v1",
+      "summary": "Copolymer growth often depends on the local sequence near the growing tip, which influences both attachment and detachment event probabilities. We study a class of stochastic copolymerization models in which blocks of $b$ monomers attach or detach at rates depending on the block involved and the $a$ monomers immediately preceding it. We introduce an overlapping-block representation and formulate the dynamics as a continuous-time Markov chain on an infinite rooted tree with finitely many cone typ",
+      "published": "2026-12-28T18:23:11Z",
+      "authors": [
+        "Jingyi Ma",
+        "Praful Gagrani"
+      ],
+      "section": "arxiv-cs.CL"
+    }
+  ]
+}
